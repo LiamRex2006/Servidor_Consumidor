@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Cuál es el resultado del comando `include.php` en un contexto web?",
+        "opciones": {
+            "A": "Un archivo PHP se incluye y se ejecuta en el scope.",
+            "B": "Un script de código JavaScript se ejecuta.",
+            "C": "Una variable externa se puede acceder.",
+            "D": "Eso no es lo que hace `include.php`."
+        },
+        "respuesta": "A",
+        "explicacion": "El comando `include.php` incluye archivos PHP y los ejecuta en el contexto de la página.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo incluir funciones PHP en un archivo?",
+        "opciones": {
+            "A": "Usar la función include",
+            "B": "Usar la función require",
+            "C": "Uso de archivos externos",
+            "D": "Comentario directo"
+        },
+        "respuesta": "A",
+        "explicacion": "El método `include` se utiliza para incluir archivos PHP en el código.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo requerir un archivo de PHP?",
+        "opciones": {
+            "A": "Usar la función require",
+            "B": "Usar la función include",
+            "C": "Comentario directo",
+            "D": "No incluir el archivo"
+        },
+        "respuesta": "B",
+        "explicacion": "El método `require` se utiliza para requerir archivos de PHP en el código.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo utilizar funciones PHP dentro de un programa?",
+        "opciones": {
+            "A": "Usar la función $this->variable",
+            "B": "Usar la variable global php",
+            "C": "Uso de variables locales",
+            "D": "No utilizar funciones"
+        },
+        "respuesta": "C",
+        "explicacion": "Las funciones PHP se pueden usar directamente dentro del código.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cómo verificar la existencia de un archivo PHP?",
+        "opciones": {
+            "A": "Usar la función file_exists",
+            "B": "Usar la función is_file",
+            "C": "Usar la función fopen",
+            "D": "Comentario directo"
+        },
+        "respuesta": "A",
+        "explicacion": "El método `file_exists` se utiliza para verificar la existencia de un archivo PHP.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo puedo incluir y requerir archivos PHP en mi proyecto?",
+        "opciones": {
+            "A": "Utilizando el include_once directive.",
+            "B": "Utilizando la require directive.",
+            "C": "Utilizando la function require_once.",
+            "D": "Utilizando el autoloader."
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es la B, ya que la require directive permite incluir archivos PHP en tiempo de ejecución y es más eficiente que include_once.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo puedo hacer que un archivo PHP se cargue automáticamente cuando sea encontrado?",
+        "opciones": {
+            "A": "Utilizando la función require_once.",
+            "B": "Utilizando la función include_once.",
+            "C": "Utilizando el autoloader.",
+            "D": "Utilizando la directiva autoloading del framework."
+        },
+        "respuesta": "C",
+        "explicacion": "La respuesta correcta es la C, ya que el autoloader permite cargar archivos PHP en tiempo de ejecución y mejorar la velocidad del sistema.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre Include y Require en PHP?",
+        "opciones": {
+            "A": "Una función que permite incluir archivos de otro archivo.",
+            "B": "Una función que requiere los archivos para funcionar correctamente.",
+            "C": "Uso incorrecto de una función.",
+            "D": "Uso correcto de una función."
+        },
+        "respuesta": "A",
+        "explicacion": "Incluye se utiliza para incluir archivos de otro archivo, mientras que Require se utiliza para requerir los archivos para funcionar correctamente.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Qué es el include/require en PHP?",
+        "opciones": {
+            "A": "Un archivo externo que se incluye en un script PHP para realizar acciones o solicitar datos.",
+            "B": "Una función personalizada implementada por el usuario para realizar una tarea específica dentro de un script PHP.",
+            "C": "Un parámetro de tipo NULL a utilizar como clave en las funciones de PHP.",
+            "D": "Un bloque de código que se ejecuta automáticamente según ciertas condiciones."
+        },
+        "respuesta": "A",
+        "explicacion": "El include/require es un mecanismo de incluir archivos externos en el código PHP, permitiéndole utilizar contenidos del archivo de manera sencilla. Esto permite a los desarrolladores escribir scripts más claros y eficientes.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Qué es la diferencia entre Include y Require en PHP?",
+        "opciones": {
+            "A": "Ambas son técnicas de incluir archivos PHP, pero una es más flexible que la otra.",
+            "B": "Include se utiliza para incluir archivos pequeños, mientras que Require se utiliza para incluir archivos grandes o no necesarios.",
+            "C": "Una es una técnica de autenticación y la otra es una técnica de autorización.",
+            "D": "Ambas son técnicas de inyección de scripts maliciosos."
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es la opción A, ya que Include se utiliza para incluir archivos pequeños y Require se utiliza para incluir archivos grandes o no necesarios.",
+        "dificultad": "medio"
+    }
+]

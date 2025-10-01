@@ -1,0 +1,37 @@
+{
+  "tema": "python",
+  "subtema": "Diccionarios",
+  "dificultad": "medio",
+  "contenido": {
+    "introduccion": "La función `dict()` en Python es una forma conveniente de crear diccionarios.\n\nCada clave se convierte en un elemento del dictionario, y cada valor se convierte en otro elemento del dictionario. Es como un libro con dos capítulos, la primera línea define el título y luego la segunda línea define los párrafos.",
+    "conceptos_clave": [
+      "La función `dict()`",
+      "Crear diccionarios"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "d = dict(name='John', age=30)",
+        "explicacion": "Crea un diccionario con dos keys, name y age. Los valores son True para el nombre y 30 para la edad."
+      },
+      {
+        "codigo": "fruits = dict(orange=True, apple=False)",
+        "explicacion": "Crea un diccionario con dos keys, orange y apple. El valor orange es True y el valor apple es False."
+      }
+    ],
+    "errores_comunes": [
+      "No se deben introducir puntuaciones ni colchetes alrededor del código",
+      "El código debe estar dentro de comillas simples"
+    ],
+    "buenas_practicas": [
+      "Usa la función `get()` para leer valores que no estén definidos",
+      "Usa la función `len()` para contar el número de elementos en un diccionario"
+    ],
+    "aplicaciones": [
+      "El uso de diccionarios en la lógica de programación, como encontrar personas según su nombre o edad",
+      "La creación de funciones personalizadas que se pueden utilizar en aplicaciones reales"
+    ],
+    "ejemplos_extra_texto": [
+      "\n\ndef greet(self, name):\n  print(f'Hello, {name}!')\n\ngreet('John')"
+    ]
+  }
+}

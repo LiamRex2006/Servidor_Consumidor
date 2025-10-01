@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Qué tipo de dato es \"número decimal\"?",
+        "opciones": {
+            "A": "Un número entero",
+            "B": "Un número fractional (decimales)",
+            "C": "Un número alfabético",
+            "D": "Ninguno"
+        },
+        "respuesta": "B",
+        "explicacion": "El tipo de dato \"número decimal\" es un número que contiene fracciones y decimales.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué es un tipo de dato primitivo en JavaScript?",
+        "opciones": {
+            "A": "Un valor numerico",
+            "B": "Un caracter",
+            "C": "Una cadena de texto",
+            "D": "Un array o estructura de datos"
+        },
+        "respuesta": "C",
+        "explicacion": "La respuesta correcta es \"C\" porque los tipos de dato primitivos en JavaScript son valores que no requieren ni manipular, como números, caracteres y cadenas.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué tipo de dato es \"null\" en JavaScript?",
+        "opciones": {
+            "A": "Un objeto que no tiene valor",
+            "B": "Un valor falso que indica el estado inicial de un objeto o variable",
+            "C": "Un número que representa la cantidad total de elementos en una lista",
+            "D": "Un valor de cadena que representa la palabra 'null'"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A. Un objeto que no tiene valor, ya sea porque no se ha inicializado ni se le ha asignado ningún valor, o porque simplemente no tiene valor.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué tipo de dato es un número entero?",
+        "opciones": {
+            "A": "Un número decimal",
+            "B": "Un número fraccionario",
+            "C": "Un número entero",
+            "D": "No pertenece a los tipos de datos primitivos"
+        },
+        "respuesta": "C",
+        "explicacion": "El número entero es un tipo de dato que se refiere al valor que no cambia con el cambio del orden de las entradas en la tabla.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué es un tipo de dato primitivo en JavaScript?",
+        "opciones": {
+            "A": "Un tipo de dato primitivo es una variable que no contiene ningún valor adicional",
+            "B": "Un tipo de dato primitivo son los valores más simples y básicos para representar números, cadenas y booleanos",
+            "C": "No hay opciones correctas",
+            "D": "Un tipo de dato primitivo es un objeto con propiedades vacías"
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es B. Un tipo de dato primitivo es una variable que no contiene ningún valor adicional, como números, cadenas y booleanos.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué tipo de dato es el número entero?",
+        "opciones": {
+            "A": "Un número decimal",
+            "B": "El nombre del subtema (javascript)",
+            "C": "El valor booleano",
+            "D": "La cantidad de caracteres"
+        },
+        "respuesta": "A",
+        "explicacion": "El número entero es un tipo de dato que se representa mediante una representación numérica, como -1, 0, 1, etc. Se utiliza para almacenar datos numéricos en la mayoría de las aplicaciones.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué es un tipo de dato primitivo en JavaScript?",
+        "opciones": {
+            "A": "Un objeto",
+            "B": "Una cadena",
+            "C": "Un número entero",
+            "D": "Una lista o array"
+        },
+        "respuesta": "D",
+        "explicacion": "En JavaScript, los tipos de datos primitivos son simples y no incluyen características adicionales como propiedades o métodos. Estos tipos de datos son útiles cuando se necesita almacenar solo un valor básico.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué tipo de dato es \"number\" en JavaScript?",
+        "opciones": {
+            "A": "Un cadena",
+            "B": "Un número entero",
+            "C": "Un objeto",
+            "D": "Una función"
+        },
+        "respuesta": "A",
+        "explicacion": "\"Number\" es un tipo de dato primitive en JavaScript que representa números reales. No puede ser igualdad a otras cadenas ni objetos.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué tipo de datos primarios son los números enteros?",
+        "opciones": {
+            "A": "Números decimales",
+            "B": "Números en forma binaria o octal",
+            "C": "Números con una sola unidad decimal (por ejemplo, 123.45)",
+            "D": "Números con unidades decimales y centenas de miles"
+        },
+        "respuesta": "A",
+        "explicacion": "Respuesta correcta: Los números enteros son los datos que no tienen parte numérica.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué tipo de dato es un cadena?",
+        "opciones": {
+            "A": "Un número",
+            "B": "Una fecha o hora",
+            "C": "Un texto",
+            "D": "Una matriz"
+        },
+        "respuesta": "C",
+        "explicacion": "El tipo de dato más común que se utiliza para representar valores que tienen un valor único y puede ser numerado, como una dirección, un nombre o un número de teléfono. Esto permite almacenar y manipular grandes cantidades de datos de manera eficiente.",
+        "dificultad": "facil"
+    }
+]

@@ -1,0 +1,39 @@
+{
+  "tema": "php",
+  "subtema": "Cookies",
+  "dificultad": "medio",
+  "contenido": {
+    "introduccion": "\n\n      Las cookies son archivos small files que se almacenan en el navegador de usuario y se utilizan para almacenar información personalizada.\n      Se utilizan para personalizar la experiencia del usuario, acceder a sesiones, almacenar datos y más.",
+    "conceptos_clave": [
+      "cookie",
+      "cookies HTTP"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "setcookie('nombre', 'usuario');\nsetcookie('email', 'correo electronico');",
+        "explicacion": "\n\n          Se utiliza el método setcookie para agregar una cookie personalizada a la sesión del usuario. En este ejemplo, se almacenan los nombres y correos electrónicos del usuario.\n"
+      },
+      {
+        "codigo": "header('Cookie: name=value');\nsetcookie('name', 'value');",
+        "explicacion": "\n\n          Se utiliza el método header para agregar una cookie personalizada a la solicitud HTTP. En este ejemplo, se almacena un valor en la cookie 'name' con valor igual al texto 'value'.\n"
+      }
+    ],
+    "errores_comunes": [
+      "404 Not Found",
+      "500 Internal Server Error"
+    ],
+    "buenas_practicas": [
+      "setcookie() function",
+      "header() method"
+    ],
+    "aplicaciones": [
+      "Acceso de sesión personalizado",
+      "Almacenamiento de datos de usuario",
+      "Personalización del comportamiento web"
+    ],
+    "ejemplos_extra_texto": [
+      "\n\n        Las cookies se utilizan para acceder a información personalizada en el navegador, como la ubicación geográfica del usuario, su historial web o sus preferencias de privacidad.\n        Esto permite empresas y organizaciones personalizar la experiencia del usuario según sus necesidades y preferencias.\n",
+      "\n\n        Las cookies HTTP se utilizan para almacenar información personalizada en el navegador antes de que la solicitud HTTP sea procesada.\n        Esto permite empresas y organizaciones acceder a información personalizada sin necesidad de solicitarlo explícitamente al usuario.\n"
+    ]
+  }
+}

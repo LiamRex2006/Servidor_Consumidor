@@ -1,0 +1,126 @@
+[
+    {
+        "pregunta": "¿Cuál es la diferencia entre una lista en Python y un arreglo?",
+        "opciones": {
+            "A": "Un conjunto de valores ordenados",
+            "B": "Una colección de objetos",
+            "C": "Una estructura de datos dinámica",
+            "D": "Una colección de datos estructurados"
+        },
+        "respuesta": "A",
+        "explicacion": "En Python, una lista es una colección ordenada de valores que se pueden acceder y modificarse utilizando indices. Por otro lado, un arreglo (o array) es una estructura de datos dinámica que no tiene una estructura jerárquica. La diferencia clave entre ambas opciones es que las listas son ordenadas, mientras que los arreglos no lo son.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué es una lista en Python?",
+        "opciones": {
+            "A": "Una lista es un conjunto ordenado de elementos",
+            "B": "Una lista es un conjunto de valores que pueden ser diferentes",
+            "C": "Una lista es un conjunto que solo contiene números",
+            "D": "Una lista es un conjunto ordenado de cadenas"
+        },
+        "respuesta": "A",
+        "explicacion": "Un conjunto ordenado de elementos, como un array en otros lenguajes.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué tipo de lista es más eficiente en Python?",
+        "opciones": {
+            "A": "Lista dinámica (list)",
+            "B": "Lista cerrada (tuple)",
+            "C": "Arreglo (array)",
+            "D": "Set"
+        },
+        "respuesta": "A",
+        "explicacion": "Una lista dinámica es un tipo de lista que permite agregar y eliminar elementos mientras se está utilizando, por lo que es más eficiente en términos de memoria y velocidad. Las listas cerradas, por otro lado, son más fáciles de usar para iterar sobre los elementos de una lista, pero no permiten el agregado o eliminación de elementos durante su uso.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de crear listas en Python?",
+        "opciones": {
+            "A": "Crear un conjunto de datos",
+            "B": "Crear una colección de objetos",
+            "C": "Realizar operaciones lógicas sobre los elementos de una lista",
+            "D": "Crear un diccionario"
+        },
+        "respuesta": "C",
+        "explicacion": "La respuesta correcta es C. La función principal de crear listas en Python es utilizar la función `list()` para crear una nueva lista vacía.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué función implementa la lista en Python?",
+        "opciones": {
+            "A": "Crear una copia de los elementos de la lista",
+            "B": "Combinar dos listas",
+            "C": "Crear un conjunto de elementos",
+            "D": "Agregar nuevos elementos a una lista"
+        },
+        "respuesta": "A",
+        "explicacion": "La función `list.append()` permite agregar nuevos elementos a la lista. Es una forma eficiente y concisa de realizar este tipo de operación.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué es un índice en una lista en Python?",
+        "opciones": {
+            "A": "Una lista que se ordena de manera ascendente",
+            "B": "Una lista que se ordena de manera descendente",
+            "C": "Una lista vacía"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es la opción A, ya que en un índice, los elementos se colocan en orden ascendente.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de la función list() en Python?",
+        "opciones": {
+            "A": "Crear una lista vacía",
+            "B": "Cargar datos de un archivo",
+            "C": "Crear una cadena literal utilizando el operador de concatenación",
+            "D": "Realizar una operación de suma entre dos números"
+        },
+        "respuesta": "A",
+        "explicacion": "La función list() es utilizada para crear una lista vacía en Python. Este método permite a los programadores definir un conjunto de valores que se pueden acceder y manipular utilizando las propiedades de la lista.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de las listas en Python?",
+        "opciones": {
+            "A": "Crear un conjunto de valores",
+            "B": "Permitir la ordenación de los elementos",
+            "C": "Generar números aleatorios",
+            "D": "Manipular el índice de los elementos"
+        },
+        "respuesta": "A",
+        "explicacion": "La función principal de las listas en Python es permitir la creación de conjuntos de valores, que son ordenados y tienen un índice. Las listas se utilizan para almacenar y manipular grandes cantidades de datos.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué función sirve la lista en Python?",
+        "explicacion": "La lista es un arreglo ordenado de elementos que se pueden manipular de varias maneras.",
+        "dificultad": "facil",
+        "opciones": [
+            {
+                "A": "Un conjunto de valores de igual valor (unico elemento)",
+                "B": "Una colección de valores separados por comas (una lista)",
+                "C": "Un conjunto de valores distintos (una lista ordenada)"
+            },
+            {
+                "D": "El índice de un elemento en la lista",
+                "E": "Un conjunto de valores que se puede iterar"
+            }
+        ],
+        "respuesta": "B"
+    },
+    {
+        "pregunta": "¿Qué función es la lista en Python?",
+        "opciones": {
+            "A": "Una colección de elementos ordenados",
+            "B": "Un conjunto de valores no ordenados",
+            "C": "Una estructura de datos dinámica para almacenar y manipular grandes cantidades de información",
+            "D": "Un objeto que representa una secuencia de caracteres"
+        },
+        "respuesta": "A",
+        "explicacion": "La lista es una colección de elementos ordenados que se pueden acceder y modificar mediante un índice o dirección. Es una estructura de datos dinámica que permite la creación, manipulación y búsqueda de contenido en una secuencia ordenada.",
+        "dificultad": "facil"
+    }
+]

@@ -1,0 +1,39 @@
+{
+  "tema": "php",
+  "subtema": "Clases y Objetos (POO)",
+  "dificultad": "dificil",
+  "contenido": {
+    "introduccion": "",
+    "conceptos_clave": [
+      " clases ",
+      " objetos "
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "class Person {\n  private $nombre; \n  public function __construct($nombre) {\n    $this->nombre = $nombre;\n  }\n  public function getNombre() {\n    return $this->nombre;\n  }\n}",
+        "explicacion": ""
+      },
+      {
+        "codigo": "class Animal {\n  private $nombre; \n  private $edad; \n  public function __construct($nombre, $edad) {\n    $this->nombre = $nombre;\n    $this->edad = $edad;\n  }\n  public function getNombre() {\n    return $this->nombre;\n  }\n  public function getEdad() {\n    return $this->edad;\n  }\n}",
+        "explicacion": ""
+      }
+    ],
+    "errores_comunes": [
+      "",
+      ""
+    ],
+    "buenas_practicas": [
+      "",
+      ""
+    ],
+    "aplicaciones": [
+      "",
+      ""
+    ],
+    "ejemplos_extra_texto": [
+      " 1 // Ejemplo de uso de las clases.\n\n2 // Ejemplo de uso de los objetos.",
+      "3 // Ejemplo de utilizacion de las funciones.",
+      "4 // Ejemplo de calculacion matematica."
+    ]
+  }
+}

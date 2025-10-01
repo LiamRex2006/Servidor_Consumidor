@@ -1,0 +1,40 @@
+{
+  "tema": "javascript",
+  "subtema": "Objetos y Propiedades",
+  "dificultad": "medio",
+  "contenido": {
+    "introduccion": "\\n\n      Objetos y propiedades son conceptos fundamentales en el lenguaje JavaScript. Se refieren a los elementos que se pueden acceder y manipular desde la memoria dinámica de un programa. Estos objetos pueden tener propiedades, métodos y eventos que les permiten interactuar con el usuario y otros elementos del sistema operativo.",
+    "conceptos_clave": [
+      "Variables",
+      "Ocultamiento",
+      "Propiedades"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "\\n\n          const persona = { nombre: 'Juan', edad: 30 };\\n\n          console.log(persona.nombre);\\n",
+        "explicacion": "Este ejemplo muestra cómo crear una variable y acceder a su propiedad utilizando el operador de derecha."
+      },
+      {
+        "codigo": "\\n\n          const persona = { nombre: 'Juan', edad: 30 };\\n",
+        "explicacion": "Este ejemplo muestra cómo crear una variable sin usar la palabra reservada 'var'."
+      }
+    ],
+    "errores_comunes": [
+      "Typo de tipo del tipo de dato",
+      "Tipo malsano"
+    ],
+    "buenas_practicas": [
+      "Usar nombres claros y concisos para las variables y funciones.",
+      "Asegurarse de que los objetos estén correctamente definidos antes de intentar acceder a sus propiedades."
+    ],
+    "aplicaciones": [
+      "Simulación de un carrito de compras",
+      "Creación de una interfaz de usuario personalizada"
+    ],
+    "ejemplos_extra_texto": [
+      "\\n\n        18 // 5 = 3 \\n\n          (división entera en Python)\\n",
+      "\\n\n        7 % 2 = 1 \\n \n          (módulo, resto de la división)\\n",
+      "\\n\n        type(\"Hola\") = str \\n \n          (tipo de dato string)"
+    ]
+  }
+}

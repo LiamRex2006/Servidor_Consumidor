@@ -1,0 +1,30 @@
+{
+  "tema": "python",
+  "subtema": "Input/Output",
+  "dificultad": "facil",
+  "contenido": {
+    "introduccion": "\"Bienvenido al curso de Python.\nEste tema te permitirá aprender sobre el manejo de entrada y salida en Python.\"",
+    "conceptos_clave": [
+      "variables y tipos de datos"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "print('Hola, mundo')\n#print('Estoy aprendiendo a programar en Python')"
+      },
+      {
+        "codigo": "nombre = 'Juan'\nPintar('Hola, Juan')"
+      }
+    ],
+    "errores_comunes": [],
+    "buenas_practicas": [
+      "Utilizar print() para imprimir mensajes"
+    ],
+    "aplicaciones": [
+      "Programa de juego de cartas que requiere input (ingresa la cantidad de cartas a jugar)"
+    ],
+    "ejemplos_extra_texto": [
+      "\n\n**Ejemplo de uso del sistema de entrada y salida en Python:\n# Necesitamos importar las funciones necesarias\nimport os\n# Inicializamos el programa\ndef main():\n  # Pedimos la cantidad de cartas a jugar\n  nombre = input('¿Cuántas cartas a jugar?\n  # Luego imprimimos un mensaje indicando cuántas cartas se juegaron\n  print('¡Jugadas:', input())\n# Finalmente, mostramos los resultados\n  print('Número de cartas jugadas:', int(input()))\n",
+      "\n\n**Ejemplo de utilidad del sistema de entrada y salida en Python:\n# Necesitamos importar las funciones necesarias\nimport os\n# Inicializamos el programa\ndef main():\n  # Pedimos la cantidad de cartas a jugar\n  nombre = input('¿Cuántas cartas a jugar?\n  # Luego imprimimos un mensaje indicando cuántas cartas se juegaron\n  print('¡Jugadas:', input())\n# Finalmente, mostramos los resultados\n  print('Número de cartas jugadas:', int(input()))"
+    ]
+  }
+}

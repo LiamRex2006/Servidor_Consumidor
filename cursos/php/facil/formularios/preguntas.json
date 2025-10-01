@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Cuál es el nombre típico de la base de datos que se utiliza para almacenar información de un formulario en una aplicación web?",
+        "opciones": {
+            "A": "MySQL",
+            "B": "PostgreSQL",
+            "C": "MongoDB",
+            "D": "SQLite"
+        },
+        "respuesta": "A",
+        "explicacion": "La base de datos MySQL.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es el nombre del archivo que contiene los datos de la aplicación web?",
+        "opciones": {
+            "A": "index.php",
+            "B": "config.php",
+            "C": "database.php",
+            "D": "formularios.php"
+        },
+        "respuesta": "B",
+        "explicacion": "El archivo config.php.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre un formulario de tipo 'hidden' y uno de tipo 'submit'?",
+        "opciones": {
+            "A": "el formulario hidden se envía sin que el usuario lo vea, mientras que el submit no se envía a nadie",
+            "B": "el formulario submit permite que el usuario modifique la información antes de enviarla",
+            "C": "el formulario submit envía la información al servidor, mientras que el hidden no",
+            "D": "el formulario submit se utiliza para solicitar un archivo, mientras que el hidden se utiliza para mostrar una imagen"
+        },
+        "respuesta": "A",
+        "explicacion": "Un formulario de tipo 'submit' permite que el usuario modifique la información antes de enviarla.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es el nombre del comando PHP para eliminar una fila de datos de una tabla?",
+        "opciones": {
+            "A": "delete",
+            "B": "update",
+            "C": "select",
+            "D": "insert"
+        },
+        "respuesta": "A",
+        "explicacion": "El comando delete.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es el nombre del archivo que contiene los datos de las consultas a la base de datos?",
+        "opciones": {
+            "A": "database.php",
+            "B": "formularios.php",
+            "C": "app.php",
+            "D": "config.php"
+        },
+        "respuesta": "A",
+        "explicacion": "El archivo database.php.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cómo crear un formulario php que acepte validación de campos?",
+        "opciones": {
+            "A": "Usando la función htmlspecialchars(),",
+            "B": "Utilizando preguntas y respuestas.",
+            "C": "Reemplazando los campos conjavascript:",
+            "D": "Usando la función validate.php"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta es A. La función htmlspecialchars() se utiliza para convertir caracteres especiales en caracteres legibles.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cómo configurar un formulario php para que acepte respuestas validadas por el usuario?",
+        "opciones": {
+            "A": "Usando el campo 'action' del formulario.",
+            "B": "Utilizando la variable '$_POST['valor']",
+            "C": "Reemplazando los campos conjavascript:",
+            "D": "Utilizando el campo 'name' del formulario"
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta es B. La respuesta es B. El campo 'action' se utiliza para indicar la dirección de origen del formulario.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de un formulario selectivo en PHP?",
+        "opciones": {
+            "A": "Generar un formulario que permita a los usuarios seleccionar entre una lista de opciones",
+            "B": "Generar un formulario que permita a los usuarios agregar nuevos registros",
+            "C": "Generar un formulario que permita a los usuarios eliminar registros existentes",
+            "D": "Encontrar y mostrar la información correspondiente a un registro específico"
+        },
+        "respuesta": "A",
+        "explicacion": "Un formulario selectivo es una estructura de campo que permite a los usuarios seleccionar entre múltiples opciones. Es una herramienta muy útil en la implementación de sistemas web, especialmente en aplicaciones relacionadas con la administración de datos.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la mejor opción para generar formularios dinámicos en PHP?",
+        "opciones": {
+            "A": "El formulario estándar",
+            "B": "Un controlador personalizado",
+            "C": "Una base de datos integrada",
+            "D": "Una plantilla predefinida"
+        },
+        "respuesta": "C",
+        "explicacion": "La respuesta correcta es C porque una plantilla predefinida permite crear formularios dinámicos con facilidad y sin requerir conocimientos de PHP avanzados.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la herramienta de diseño y construcción de páginas web más popular y utilizada por muchos sitios web en PHP?",
+        "opciones": {
+            "A": "CakePHP",
+            "B": "Laravel",
+            "C": "CodeIgniter",
+            "D": "Symfony"
+        },
+        "respuesta": "B",
+        "explicacion": "CakePHP es una plataforma de desarrollo web que utiliza PHP como lenguaje de programación. Es conocida por su facilidad de uso y su capacidad para crear aplicaciones complejas.",
+        "dificultad": "facil"
+    }
+]

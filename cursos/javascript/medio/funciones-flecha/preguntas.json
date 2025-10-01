@@ -1,0 +1,119 @@
+[
+    {
+        "pregunta": "¿Cuál es la forma más adecuada de definir una función en JavaScript?",
+        "opciones": {
+            "A": "Declararla como una variable global",
+            "B": "Definirla con `let` o `const` para evitar reemplazos",
+            "C": "Usar un bloque de ejecución sin semicolon (function() { ... })",
+            "D": "Uso de funciones anónimas (var function = { ... }})"
+        },
+        "respuesta": "B",
+        "explicacion": "La forma más adecuada de definir una función en JavaScript es con `let` o `const` para evitar reemplazos. Esto garantiza que la función se comunique correctamente entre diferentes partes del programa.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de las flechas en JavaScript?",
+        "opciones": {
+            "A": "Crear funciones",
+            "B": "Manipular datos",
+            "C": "Implementar patrones de diseño",
+            "D": "Crear objetos"
+        },
+        "respuesta": "A",
+        "explicacion": "Las flechas son funciones que se utilizan para crear nuevas formas de manipular y asignar valores a variables en JavaScript.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre la sintaxis de la función arrow en JavaScript?",
+        "opciones": {
+            "A": "La función arrow se define usando el operador `=>`",
+            "B": "No hay restricción de tipo para las funciones arrow",
+            "C": "Las funciones arrow son más concisas que las anteriores",
+            "D": "Las funciones arrow pueden ser llamadas desde otras funciones"
+        },
+        "respuesta": "A",
+        "explicacion": "La sintaxis de la función arrow en JavaScript es diferente a la tradicional, donde se define una función con el operador `=>`. Esta diferencia permite que las funciones arrow sean más concisas y legibles. La respuesta correcta es A porque la función arrow se define usando el operador `=>`.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la forma más adecuada para llamar a una función en JavaScript? ",
+        "opciones": {
+            "A": "La función se llama directamente como un nombre",
+            "B": "Se utiliza el método de llamada o llamada a función",
+            "C": "Se envía como parámetro de otra función o expresión anónima",
+            "D": "No hay forma de llamar una función en JavaScript"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A porque el nombre de la función se utiliza directamente sin necesidad de llamarla. La forma más común es llamar a la función utilizando su nombre.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre una función definida y una función corregida en JavaScript?",
+        "opciones": {
+            "A": "Una función definida es aquella que se define dentro de un bloque de código y no puede ser llamada desde fuera, mientras que una función corregida puede ser llamada desde cualquier lugar.",
+            "B": "Una función corregida es aquella que tiene acceso a las variables globales, mientras que una función definida no."
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es la A. Una función definida se define dentro de un bloque de código y no puede ser llamada desde fuera, mientras que una función corregida tiene acceso a las variables globales.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de una función flecha en JavaScript?",
+        "opciones": {
+            "A": "Crear funciones para reutilizar código",
+            "B": "Manipular objetos y datos del objeto global",
+            "C": "Recibir parámetros por valor e pasar valores por referencia",
+            "D": "Ejecutar instrucciones de shell"
+        },
+        "respuesta": "C",
+        "explicacion": "La función principal de una función flecha es recibir parámetros por valor e pasar valores por referencia. Esto permite a las funciones manipular objetos y datos del objeto global sin cambiar la estructura original.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la forma correcta de utilizar la función arrow function en JavaScript?",
+        "opciones": {
+            "A": "function (x) { return x + 1; }",
+            "B": "let y = () => 2;",
+            "C": "function f() { return 5 + 6; }",
+            "D": "let z = x => console.log(x);"
+        },
+        "respuesta": "A",
+        "explicacion": "La función arrow function se utiliza para crear funciones pequeñas y concisas que pueden ser utilizadas directamente en la lógica de tu código. La forma correcta es utilizar el operador de igualdad (`=`) para definir la propiedad o la función, como se muestra en el ejemplo.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia clave entre la función arrow function y una función normal en JavaScript?",
+        "opciones": {
+            "A": "Ambas utilizan el signo arrow para definir funciones",
+            "B": "La función arrow function tiene un cuerpo más corto que la función normal",
+            "C": "La función arrow function es más dinámica y flexible que la función normal",
+            "D": "No hay diferencias importantes entre ambas"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A, ya que la función arrow function tiene un cuerpo más corto que la función normal. Esta característica le permite ser más dinámica y flexible.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de las funciones flechas en JavaScript?",
+        "opciones": {
+            "A": "Crear nuevas variables",
+            "B": "Cambiar el estado de una variable existente",
+            "C": "Recuperar el valor de una función o método",
+            "D": "Ejecutar una expresión matemática"
+        },
+        "respuesta": "C",
+        "explicacion": "La función principal de las funciones flechas es recuperar el valor de otra función o método, y luego utilizar ese valor como parte de la ejecución del código. Esto permite a los programadores escribir código más conciso y fácil de leer.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la sintaxis de una función flecha en JavaScript?",
+        "opciones": {
+            "A": "function {param1} {param2} {\nreturn {expr};}",
+            "B": "function {param1}\n{\nfunction {param2} {param3} {{\n\treturn {expr};}}",
+            "C": "let {param1} = {expr}; function {param2} ({param3}) {{\n\treturn {expr};}}"
+        },
+        "respuesta": "A",
+        "explicacion": "La sintaxis de una función flecha en JavaScript es la misma que la de una función normal, pero con algunas diferencias importantes. En lugar de utilizar el operador de asignación igual (=>) para definir las funciones, se utiliza la sintaxis de llamada a función.",
+        "dificultad": "medio"
+    }
+]

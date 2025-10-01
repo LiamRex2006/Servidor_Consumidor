@@ -1,0 +1,134 @@
+[
+  {
+    "pregunta": "¿Cuál es la diferencia entre una función y un procedimiento en JavaScript?",
+    "opciones": {
+      "A": "Una función es una expresión que devuelve un valor",
+      "B": "Un procedimiento es un conjunto de instrucciones que se ejecutan",
+      "C": "Una función es similar a un procedimiento, pero puede tener el valor de salida como parámetro",
+      "D": "Tanto una función como un procedimiento pueden ser utilizados para realizar acciones en un programa"
+    },
+    "respuesta": "A",
+    "explicacion": "En JavaScript, una función se define utilizando la palabra reservada function y se invoca utilizando la palabra reservada call. Un procedimiento es una secuencia de instrucciones que se ejecutan dentro de una transición (como un bucle o una condición).",
+    "dificultad": "dificil"
+  },
+  {
+    "pregunta": "¿Por qué es importante definir métodos estándar en JavaScript?",
+    "opciones": {
+      "A": "Para facilitar el uso de las funciones",
+      "B": "Para mejorar la legibilidad y claridad del código",
+      "C": "Para reemplazar a callbacks y promesas",
+      "D": "Porque es necesario para crear clases"
+    },
+    "respuesta": "B",
+    "explicacion": "Definir métodos estándar en JavaScript permite organizar el código de una manera más lógica, facilitando la implementación de la arquitectura estándar y reduciendo la complejidad del código.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cuál es el propósito principal de los objetos en JavaScript?",
+    "opciones": {
+      "A": "Para almacenar datos",
+      "B": "Para interactuar con otros programas",
+      "C": "Para definir funciones y métodos",
+      "D": "Para crear la estructura de una aplicación"
+    },
+    "respuesta": "B",
+    "explicacion": "Los objetos en JavaScript son estructuras de datos compuestas que contienen atributos (propiedades) y métodos. Su uso es común para interactuar con otros programas, definir funciones y métodos.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cómo se define una función en JavaScript?",
+    "opciones": {
+      "A": "Definirla utilizando la palabra reservada function",
+      "B": "Usar el prefijo de llamada function call",
+      "C": "Crear un nuevo archivo para definirla",
+      "D": "Utilizar el operador de asignación var"
+    },
+    "respuesta": "A",
+    "explicacion": "Una función en JavaScript se define utilizando la palabra reservada function y se invoca utilizando la palabra reservada call.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué es un procedimiento en JavaScript?",
+    "opciones": {
+      "A": "Un conjunto de instrucciones que se ejecutan",
+      "B": "Una función que devuelve el valor de salida",
+      "C": "Un grupo de funciones relacionadas con una tarea específica",
+      "D": "Una secuencia de instrucciones que se ejecutan en un orden determinado"
+    },
+    "respuesta": "A",
+    "explicacion": "En JavaScript, un procedimiento es una secuencia de instrucciones que se ejecutan dentro de una transición (como un bucle o una condición).",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Por qué es importante utilizar funciones en JavaScript?",
+    "opciones": {
+      "A": "Para reemplazar a callbacks y promesas",
+      "B": "Para mejorar la legibilidad y claridad del código",
+      "C": "Para organizar el código de una manera más lógica",
+      "D": "Porque es necesario para crear clases"
+    },
+    "respuesta": "B",
+    "explicacion": "Las funciones en JavaScript permiten reemplazar a callbacks y promesas, mejorar la legibilidad y claridad del código, y organizar el código de una manera más lógica.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué es un tipo de objetos en JavaScript?",
+    "opciones": {
+      "A": "Un tipo estándar",
+      "B": "Un tipo variado",
+      "C": "Un tipo de conjunto",
+      "D": "Un tipo de array"
+    },
+    "respuesta": "A",
+    "explicacion": "En JavaScript, un tipo de objeto se refiere a una estructura de datos compuesta que contiene atributos (propiedades) y métodos. El tipo estándar es el método Object.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Cómo se define un tipo en JavaScript?",
+    "opciones": {
+      "A": "Usando la palabra reservada typeof",
+      "B": "Definiendo un tipo con una función o método",
+      "C": "Utilizando el prefijo de tipos",
+      "D": "Crear un nuevo tipo para definirlo"
+    },
+    "respuesta": "A",
+    "explicacion": "Una variable en JavaScript se define utilizando la palabra reservada typeof y se muestra su tipo.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué es un conjunto en JavaScript?",
+    "opciones": {
+      "A": "Un conjunto de valores",
+      "B": "Un conjunto de objetos",
+      "C": "Un conjunto de funciones",
+      "D": "Un conjunto de arrays"
+    },
+    "respuesta": "A",
+    "explicacion": "En JavaScript, un conjunto es una estructura de datos que contiene elementos comunes. Un conjunto puede contener valores, objetos o arrayes.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué es un array en JavaScript?",
+    "opciones": {
+      "A": "Un arreglo de valores",
+      "B": "Un conjunto de objetos",
+      "C": "Un conjunto de funciones",
+      "D": "Un conjunto de arrays"
+    },
+    "respuesta": "A",
+    "explicacion": "En JavaScript, un array es una estructura de datos que contiene elementos comunes. Un array puede contener valores, objetos o arrayes.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Cómo se define una función con valor por defecto en JavaScript?",
+    "opciones": {
+      "A": "Definirla utilizando la palabra reservada function",
+      "B": "Usar el prefijo de llamada function call",
+      "C": "Crear un nuevo archivo para definirla",
+      "D": "Utilizar el operador de asignación var"
+    },
+    "respuesta": "A",
+    "explicacion": "Una función con valor por defecto en JavaScript se define utilizando la palabra reservada function y se invoca utilizando la palabra reservada call.",
+    "dificultad": "facil"
+  }
+]

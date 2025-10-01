@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Qué propiedad de un objeto en JavaScript es responsable de almacenar la información actual del objeto?",
+        "opciones": {
+            "A": "el nombre del objeto",
+            "B": "el tipo de dato del objeto",
+            "C": "una función que devuelve el valor actual del objeto",
+            "D": "un método que se utiliza para manipular los objetos"
+        },
+        "respuesta": "C",
+        "explicacion": "La propiedad 'this' en JavaScript es responsable de almacenar la información actual del objeto. Esta propiedad es un atributo estático de cada función y no cambia cuando el objeto se cambia.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre un objeto y una propiedad en JavaScript?",
+        "opciones": {
+            "A": "Un objeto es una estructura que contiene propiedades y métodos, mientras que una propiedad es un valor único dentro de un objeto.",
+            "B": "Una propiedad es el valor asociado a una variable o un elemento en un objeto, mientras que un objeto es una colección de objetos.",
+            "C": "Un objeto es una estructura que puede contener múltiples propiedades y métodos, mientras que una propiedad solo contiene un valor.",
+            "D": "Una propiedad es el nombre dado a un valor único dentro de un objeto."
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta se debe a la diferencia entre objetos y propiedades en JavaScript. Un objeto es una estructura que contiene propiedades y métodos, mientras que una propiedad es el valor asociado a una variable o un elemento en un objeto.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la propiedad de un objeto en JavaScript que indica su tipo?",
+        "opciones": {
+            "A": "el tipo de una variable",
+            "B": "un evento en un evento",
+            "C": "la propiedad 'this' en una función",
+            "D": "una variable declarada con el semiperiodo"
+        },
+        "respuesta": "C",
+        "explicacion": "La propiedad `this` es un atributo de la clase que se utiliza para referirse al objeto en el cual está definida. No tiene relación directa con la propiedad 'type' o tipo de una variable, lo que la hace incorrecto como opción.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre `let` y `const` en JavaScript?",
+        "opciones": {
+            "A": "El valor de `let` se puede cambiar después de su inicialización.",
+            "B": "El valor de `const` no se puede cambiar después de su inicialización.",
+            "C": "El valor de `let` se utiliza para variables temporales, mientras que el valor de `const` se utiliza para constantes.",
+            "D": "No hay diferencia entre `let` y `const`."
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es B porque `const` siempre tiene un valor fijo y no se puede cambiar, mientras que `let` puede ser cambiado después de su inicialización.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la propiedad de los objetos en JavaScript que permite especificar su posición en la memoria?",
+        "opciones": {
+            "A": "propiedad 'this'",
+            "B": "propiedad 'window'",
+            "C": "propiedad 'document'",
+            "D": "propiedad 'Global'"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es la propiedad 'this', que permite especificar la posición en la memoria de los objetos.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Qué es un objeto en JavaScript?",
+        "opciones": {
+            "A": "Un objeto es una estructura de datos que contiene valores asociados a keys",
+            "B": "Un objeto es un conjunto de variables que se acceden mediante sus nombres",
+            "C": "Un objeto es una secuencia de propiedades y métodos definidos en el objeto",
+            "D": "Un objeto no existe en JavaScript"
+        },
+        "respuesta": "A",
+        "explicacion": "En JavaScript, un objeto es una estructura de datos que contiene valores asociados a keys. Por ejemplo: `obj = {name: 'John', edad: 30}`. Este tipo de estructura se utiliza para almacenar y manipular información en la programación.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de los objetos en JavaScript?",
+        "opciones": {
+            "A": "Crear métodos",
+            "B": "Manipular datos",
+            "C": "Creación de funciones",
+            "D": "Procesamiento de eventos"
+        },
+        "respuesta": "C",
+        "explicacion": "La función principal de los objetos en JavaScript es crear y trabajar con ellos. Los objetos permiten almacenar y manipular datos, así como llamar a métodos y funciones.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de la propiedad 'toString()' en JavaScript?",
+        "opciones": {
+            "A": "Obtener una representación string literal",
+            "B": "Evaluar un valor numerico",
+            "C": "Manipular los datos del tipo numérico",
+            "D": "Crear objetos de tipo string"
+        },
+        "respuesta": "A",
+        "explicacion": "La propiedad 'toString()' en JavaScript es utilizada para obtener una representación string literal de un valor, lo que permite manipularlos y mostrarlos como strings. Esto se puede utilizar en aplicaciones web, frameworks y bibliotecas para convertir datos numéricos a strings.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la sintaxis básica para crear un objeto en JavaScript?",
+        "opciones": {
+            "A": "objeto declarado mediante punto y coma.",
+            "B": "objeto definido a través de una funcion anónima.",
+            "C": "objeto declarado mediante palabra reservada.",
+            "D": "objeto definido a través de un objeto constructor."
+        },
+        "respuesta": "A",
+        "explicacion": "La sintaxis básica para crear un objeto en JavaScript es mediante el uso de la palabra reservada 'objeto'. Por ejemplo: var miObjeto = {nombre: 'Juan'}.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la propiedad 'this' en JavaScript?",
+        "opciones": {
+            "A": "el valor de una función",
+            "B": "la propiedad 'length' de un array",
+            "C": "el valor de la variable 'prompt'",
+            "D": "el objeto 'window'"
+        },
+        "respuesta": "C",
+        "explicacion": "El objeto 'this' se refiere a el contexto en el cual una función está ejecutándose, y su uso es muy importante en JavaScript. Es como un marco que permite a las funciones acceder a sus propiedades y métodos.",
+        "dificultad": "medio"
+    }
+]

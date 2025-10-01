@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Cuál es el propósito principal de las APIs REST?",
+        "opciones": {
+            "A": "Implementar múltiples interacciones en una sola API",
+            "B": "Simplificar la comunicación entre sistemas",
+            "C": "Reducir la complejidad del desarrollo web",
+            "D": "Optimizar la eficiencia del procesamiento de datos"
+        },
+        "respuesta": "B",
+        "explicacion": "Una API REST (Representational State of Resource) es un servicio web que permite a los clientes interactuar con los recursos físicos o lógicos de una aplicación, utilizando HTTP.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre una API REST y una API SOAP?",
+        "opciones": {
+            "A": "Una API SOAP utiliza protocolos como HTTP/1.1, SOAP en lugar de XML.",
+            "B": "Una API SOAP utiliza protocolos como HTTP/2 para mejorar el rendimiento.",
+            "C": "Una API SOAP no requiere un protocolo de comunicação establecido.",
+            "D": "Una API REST está diseñada específicamente para la web y utiliza protocolos como HTTP/1.1 y JSON."
+        },
+        "respuesta": "A",
+        "explicacion": "La API REST es una red de servicios web que utiliza protocolos como HTTP, en lugar de SOAP.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué tipo de seguridad debe implementar una API para evitar ataques de inyección SQL?",
+        "opciones": {
+            "A": "Seguridad de acceso basada en contraseña.",
+            "B": "Seguridad de autenticación y autorización.",
+            "C": "Implementar un sistema de autenticación y autorización basado en token.",
+            "D": "Seguridad de inyección SQL con código adicional de encriptación"
+        },
+        "respuesta": "A",
+        "explicacion": "La seguridad de acceso basada en contraseña.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre una API GET y una API POST?",
+        "opciones": {
+            "A": "Una API GET se utiliza para obtener datos de manera no modificadora, mientras que una API POST se utiliza para crear o modificar datos.",
+            "B": "Una API GET se utiliza para realizar acciones con los datos existentes, mientras que una API POST se utiliza para crear nuevos datos.",
+            "C": "Una API GET requiere permisos de lectura, mientras que una API POST requiere permisos de escritura.",
+            "D": "Una API GET es más rápida que una API POST."
+        },
+        "respuesta": "B",
+        "explicacion": "La API GET se utiliza para obtener datos existentes, mientras que la API POST se utiliza para crear o modificar datos.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es el método HTTP más seguro para solicitar un archivo de texto?",
+        "opciones": {
+            "A": "POST",
+            "B": "GET",
+            "C": "HEAD",
+            "D": "PUT"
+        },
+        "respuesta": "D",
+        "explicacion": "El método GET es el más seguro para solicitar un archivo de texto, ya que evita modificar o leer los datos.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre una API REST y una API SOAP?",
+        "opciones": {
+            "A": "La API REST utiliza HTTP para comunicarse con el server, mientras que la API SOAP utiliza XML para transmitir los datos.",
+            "B": "La API REST utiliza JSON como lenguaje de solicitud, mientras que la API SOAP utiliza SOAP como lenguaje de respuesta.",
+            "C": "La API REST es más ligera y eficiente que la API SOAP.",
+            "D": "La API REST es compatible con ambos protocolos."
+        },
+        "respuesta": "A",
+        "explicacion": "Una API REST es una aplicación web o un servicio que utiliza HTTP para intercambiar información entre clientes y servidor, mientras que una API SOAP es una aplicación web o un servicio que utiliza XML para transmitir los datos.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la característica clave de una buena API REST?",
+        "opciones": {
+            "A": "La API REST debe ser escalable y adaptable a cambios en el servidor.",
+            "B": "La API REST debe ser muy lenta y lento.",
+            "C": "La API REST debe tener una gran cantidad de recursos disponibles.",
+            "D": "La API REST debe ser muy segura y protegida."
+        },
+        "respuesta": "A",
+        "explicacion": "Una buena API REST debe ser escalable y adaptable a cambios en el servidor, para asegurarse de que pueda manejar un alto tráfico de clientes.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia clave entre una API REST y un API SOAP?",
+        "opciones": {
+            "A": "API REST tiene protocolos de comunicación más fáciles de implementar y utilizar que API SOAP.",
+            "B": "API REST utiliza parámetros de solicitud y respuesta en formato JSON, mientras que API SOAP utiliza XML.",
+            "C": "API REST se puede integrar con bases de datos de manera más fácil utilizando tecnologías como Hibernate o Doctrine.",
+            "D": "API REST es más escalable y configurable que API SOAP."
+        },
+        "respuesta": "A",
+        "explicacion": "La diferencia principal entre una API REST y un API SOAP es la forma en que se comunican los datos. APIs REST utilizan parámetros de solicitud y respuesta en formato JSON, mientras que APIs SOAP utilizan XML. Esto las hace más fáciles de implementar y utilizar.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia clave entre una API REST y otra?",
+        "opciones": {
+            "A": "Una API REST es más eficiente en términos de velocidad de respuesta y puede manejar una gran cantidad de solicitudes simultáneamente.",
+            "B": "Una API REST es más flexible y permite el uso de protocolos como HTTPS para la comunicación entre cliente y servidor.",
+            "C": "Un servicio REST (RESTful) es un conjunto de enfoques y prácticas que enfatiza la interacción segura y transparente entre los componentes del sistema.",
+            "D": "Una API REST es más escalable y puede ser fácilmente escalado para manejar una gran cantidad de solicitudes."
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A porque la API REST se enfoca en la comunicación segura y transparente entre el cliente y el servidor, lo que la hace más eficiente en términos de velocidad de respuesta. Algunas características clave de una API REST son la utilización de protocolos como HTTPS para la comunicación, la interacción segura y transparente entre los componentes del sistema.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia clave entre una API REST y otra?",
+        "opciones": {
+            "A": "API REST utiliza protocolos de transporte como HTTPS",
+            "B": "API REST utiliza protocolos de comunicación como HTTP/1.1",
+            "C": "API REST tiene un sistema de autenticación más robusto que otros",
+            "D": "API REST se puede desarrollar en cualquier lenguaje de programación"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A. API REST utiliza protocolos de transporte como HTTPS.",
+        "dificultad": "dificil"
+    }
+]

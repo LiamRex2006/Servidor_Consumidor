@@ -1,0 +1,45 @@
+{
+  "tema": "python",
+  "subtema": "Variables",
+  "dificultad": "facil",
+  "contenido": {
+    "introduccion": "En Python, las variables son espacios de memoria que almacenan información. No es necesario declarar el tipo de dato, Python lo infiere automáticamente. Dominar las variables es esencial para manejar cualquier programa, ya que permiten guardar y manipular datos de forma sencilla.",
+    "conceptos_clave": [
+      "variable",
+      "asignación",
+      "tipo de dato (int, float, str, bool)"
+    ],
+    "ejemplos_practicos": [
+      {
+        "titulo": "Creación de variables",
+        "codigo": "nombre = \"Juan\"\nedad = 30\naltura = 1.75\nactivo = True\n\nprint(nombre)   # Juan\nprint(edad)     # 30\nprint(altura)   # 1.75\nprint(activo)   # True"
+      },
+      {
+        "titulo": "Reasignación de variables",
+        "codigo": "x = 10\nprint(x)   # 10\n\nx = \"Hola\"\nprint(x)   # Hola"
+      },
+      {
+        "titulo": "Tipos de datos y type()",
+        "codigo": "a = 5\nb = 3.14\nc = 'Python'\nd = False\n\nprint(type(a))  # <class 'int'>\nprint(type(b))  # <class 'float'>\nprint(type(c))  # <class 'str'>\nprint(type(d))  # <class 'bool'>"
+      }
+    ],
+    "errores_comunes": [
+      "NameError: Usar una variable que no ha sido definida.",
+      "SyntaxError: Nombre de variable inválido, por ejemplo, empezar con número o usar caracteres especiales."
+    ],
+    "buenas_practicas": [
+      "Usar nombres descriptivos y en 'snake_case'.",
+      "Evitar reasignar variables con tipos diferentes sin necesidad.",
+      "Comentar el código si el propósito de la variable no es obvio."
+    ],
+    "aplicaciones": [
+      "**Formularios:** Guardar nombre, edad y correo del usuario.",
+      "**Calculadoras:** Almacenar números y resultados de operaciones.",
+      "**Juegos:** Mantener puntajes, posiciones o estados del jugador."
+    ],
+    "ejemplos_extra_texto": [
+      "Las variables de tipo `str` deben ir entre comillas simples o dobles: `nombre = 'Ana'` o `mensaje = \"Hola\"`.",
+      "Usar `type()` ayuda a identificar y depurar el tipo de dato de cualquier variable."
+    ]
+  }
+}

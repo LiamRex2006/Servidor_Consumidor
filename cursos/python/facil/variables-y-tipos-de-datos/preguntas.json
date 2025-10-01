@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Qué tipo de dato es un número entero?",
+        "opciones": {
+            "A": "Un número decimal",
+            "B": "Un número fractional",
+            "C": "Un número real",
+            "D": "Un número entero"
+        },
+        "respuesta": "D",
+        "explicacion": "La respuesta correcta es un número entero, ya que es un valor numérico que no tiene parte fraccionaria.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es el tipo de dato más ampliamente utilizado en Python?",
+        "opciones": {
+            "A": "Interna",
+            "B": "Estándar",
+            "C": "Variabile",
+            "D": "Opcional"
+        },
+        "respuesta": "D",
+        "explicacion": "La respuesta correcta es D. Opcional, ya que se utiliza para indicar que la variable puede ser cualquier dato.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre \"int\" y \"float\" en Python?",
+        "opciones": {
+            "A": "La diferencia entre \"int\" y \"float\" es que un int representa números enteros, mientras que una float representa números reales.",
+            "B": "Un int es más lento que una float.",
+            "C": "Ambas son tipos de datos válidos en Python.",
+            "D": "El int no admite operaciones aritméticas con otros tipos de datos."
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A, ya que \"int\" es un tipo de dato entero y \"float\" es un tipo de dato real. Las diferencias entre ambas son que uno admite operaciones aritméticas con otros tipos de datos como los decimales.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué tipo de variables se pueden definir en Python?",
+        "opciones": {
+            "A": "Variable por valor",
+            "B": "Variable por clave",
+            "C": "Variable por identificador",
+            "D": "Variable por clase"
+        },
+        "respuesta": "A",
+        "explicacion": "En Python, las variables se pueden definir con diferentes tipos de asignación: por valor, por clave y por identificador. Por ejemplo, `x = 5` es una variable por valor, mientras que `y = x` es una variable por clave.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es el tipo más común de variable en Python?",
+        "opciones": {
+            "A": "int",
+            "B": "float",
+            "C": "str",
+            "D": "bool"
+        },
+        "respuesta": "C",
+        "explicacion": "La variable más común y utilizada en Python es la cadena, o tipo de texto.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre los tipos de datos en Python?",
+        "opciones": {
+            "A": "int y float",
+            "B": "bool y str",
+            "C": "dict y list",
+            "D": "NoneType y type"
+        },
+        "respuesta": "B",
+        "explicacion": "En Python, el tipo de datos se refiere a la estructura en que se organizan los valores dentro de una variable. Los tipos de datos son: int (entero), float (flotante), bool (booleano), str (caracter), dict (dición) y list (lista).",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué tipo de dato es la cadena?",
+        "opciones": {
+            "A": "Una variable que puede contener cualquier valor",
+            "B": "Una lista o un diccionario",
+            "C": "Un número entero o fraccionado",
+            "D": "Una fecha y hora"
+        },
+        "respuesta": "A",
+        "explicacion": "La cadena es una variable que puede contener cualquier valor, incluyendo números, letras y símbolos.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué tipo de variable es la siguiente? ",
+        "opciones": {
+            "A": "Variable definida en el momento de su creación",
+            "B": "Variable que se define como un valor inicial para una variable",
+            "C": "Variable que tiene una fecha y hora de creación y no puede ser cambiada",
+            "D": "Variable que tiene una fecha y hora de creación pero es mutable"
+        },
+        "respuesta": "A",
+        "explicacion": "{\" respuesta correcta: A, explicación: La variable definida en el momento de su creación se encuentra entre llaves {\"}, la siguiente característica es que no puede ser cambiada en un solo paso de ejecución. }",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué tipo de variable en Python es igual a null?",
+        "opciones": {
+            "A": "No hay",
+            "B": "null",
+            "C": "undefined",
+            "D": "None"
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es 'null' porque en Python, null se utiliza para representar la ausencia de valor.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué es un tipo de dato en Python?",
+        "opciones": {
+            "A": "Un número entero",
+            "B": "Una cadena de texto",
+            "C": "Un array o colección de datos",
+            "D": "Un objeto con propiedades y métodos"
+        },
+        "respuesta": "B",
+        "explicacion": "En Python, un tipo de dato es cualquier valor que no sea null o undefined. Los tipos de dato en Python son muy flexibles e incluyen números enteros, cadenas de texto, arrays y objetos.",
+        "dificultad": "facil"
+    }
+]

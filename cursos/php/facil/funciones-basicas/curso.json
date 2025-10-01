@@ -1,0 +1,38 @@
+{
+  "tema": "php",
+  "subtema": "Funciones Básicas",
+  "dificultad": "facil",
+  "contenido": {
+    "introduccion": "\n\nHola a todos, en este curso vamos a explorar las funciones básicas de php. \nUna función es un bloque de código que se ejecuta una sola vez y puede tener un valor o un resultado.",
+    "conceptos_clave": [
+      "variable",
+      "operadores aritméticos"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "\\n// Ejemplo de función: suma dos números",
+        "explicacion": "\n// Esta es una función que suma dos números. \nPor ejemplo, si tenemos un número y otro, la función devuelve el resultado."
+      },
+      {
+        "codigo": "\\n// Ejemplo de función: multiplicar dos números",
+        "explicacion": "\n// Esta es otra función que multiplica dos números. \nPor ejemplo, si tenemos un número y otro, la función devuelve el producto."
+      }
+    ],
+    "errores_comunes": [
+      "var_dump"
+    ],
+    "buenas_practicas": [
+      "variable declared",
+      "operaciones de asignación"
+    ],
+    "aplicaciones": [
+      "redes sociales",
+      "administrar usuarios"
+    ],
+    "ejemplos_extra_texto": [
+      "\\n\nEl uso de funciones en php es muy útil para organizar el código y hacer que las diferentes partes del proyecto estén bien separadas.",
+      "\\n\nLas funciones también se pueden utilizar para realizar tareas repetitivas de manera eficiente.",
+      "type(\"Hola\") = str  (tipo de dato string)"
+    ]
+  }
+}

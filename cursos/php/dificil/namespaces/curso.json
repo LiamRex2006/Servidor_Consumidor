@@ -1,0 +1,42 @@
+{
+  "tema": "php",
+  "subtema": "Namespaces",
+  "dificultad": "dificil",
+  "contenido": {
+    "introduccion": "\\n\\r\\n  PHP es una lenguaje de programación muy flexible y escalable. Una de sus características clave es la forma en que se organizan los programas: namespaces.\n\\n\\n  El concepto de namespaces fue introducido en PHP 5.3 y ha sido muy popular desde entonces.\n\\n\\n  Con namespaces, podemos organizar nuestros archivos y proyectos de manera más estructurada y mejor gestionable.",
+    "conceptos_clave": [
+      "namespaces",
+      "procesamiento de nombres"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "// Define una variable sin usar el namespace",
+        "explicacion": "La variable `test` es definida sin usar el namespace `myNamespace`."
+      },
+      {
+        "codigo": "// Definir una variable con uso del namespace",
+        "explicacion": "La variable `test2` se define utilizando el namespace `myNamespace`."
+      },
+      {
+        "codigo": "// Importar una variable de otro archivo utilizando namespaces",
+        "explicacion": "Para importar la variable `test3` de un archivo llamado `miArchivo.php` en el archivo `MiProyecto.php`, debemos utilizar el namespace `myNamespace`."
+      }
+    ],
+    "errores_comunes": [
+      "No se ha definido el namespace",
+      "La variable no existe en el namespace"
+    ],
+    "buenas_practicas": [
+      "Usar namespaces para organizar archivos y proyectos de manera estructurada",
+      "Utilizar las funciones de la clase `array` en los namespaces"
+    ],
+    "aplicaciones": [
+      "Crear un sistema de gestión de datos utilizando namespaces",
+      "Desarrollar una aplicación web utilizando frameworks como Symfony o Laravel con namespaces"
+    ],
+    "ejemplos_extra_texto": [
+      "\\n\\r\\n  Un namespace se utiliza para separar diferentes partes de un archivo o proyecto. Cada variable o función de un namespace tiene su propio espacio de nombres.",
+      "\\n\\r\\n  Los namespaces se pueden utilizar tanto en archivos como en proyectos. Por ejemplo, podemos crear un namespace llamado `lib` y definir una clase llamada `Usuario` dentro de él."
+    ]
+  }
+}

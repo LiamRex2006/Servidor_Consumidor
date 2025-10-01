@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Cuál es la diferencia entre una función y un método? ¿Por qué algunas funciones no son métodos?",
+        "opciones": {
+            "A": "Una función es un bloque de código que se ejecuta solo una vez, mientras que un método es un bloque de código que se puede llamar varias veces.",
+            "B": "Un método es un bloque de código que se llama para realizar alguna tarea, mientras que una función es un bloque de código que se ejecuta automáticamente cuando se llame.",
+            "C": "Una función es como un rango de valores que se pueden acceder a través del nombre de la variable, mientras que un método es como un conjunto de métodos que se pueden utilizar para realizar acciones",
+            "D": "Un método es un tipo de función que se puede llamar varias veces con diferentes parámetros."
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A. Una función es un bloque de código que se ejecuta solo una vez, mientras que un método es un bloque de código que se puede llamar varias veces.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la forma principal de definir una función en Python?",
+        "opciones": {
+            "A": "Definir funciones con parámetros",
+            "B": "Usar las llaves del encabezado para definir funciones",
+            "C": "Definir funciones con la palabra reservada `def`",
+            "D": "Usar el método `__init__` para definir funciones"
+        },
+        "respuesta": "A",
+        "explicacion": "En Python, las funciones se definen utilizando la sintaxis `def nombre_de_functione(parameters)`: donde `parameters` son los parámetros que se aceptan. Esta forma de definir funciones es la más común y popular.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de una función en Python?",
+        "opciones": {
+            "A": "Crear funciones para organizar y reutilizar código",
+            "B": "Implementar algoritmos de búsqueda de datos",
+            "C": "Crear clases de objetos dinámicos",
+            "D": "Realizar operaciones de manipulación de archivos"
+        },
+        "respuesta": "A",
+        "explicacion": "La función en Python es una unidad de código que permite reutilizar y organizar el código de otras partes del programa. Estas funciones se pueden crear utilizando la función `def` y se pueden utilizar para realizar tareas complejas sin tener que recurrir a otros métodos o scripts.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre una función definida y una función corregible en Python?",
+        "opciones": {
+            "A": "Una función definida no puede tener un retorno de tipo más alto que su cuerpo",
+            "B": "Una función corregible permite usar variables del entorno global",
+            "C": "Una función corregible es ligeramente más rápida de ejecutar",
+            "D": "No hay diferencia entre las dos"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A. Una función definida no puede tener un retorno de tipo más alto que su cuerpo, mientras que una función corregible permite usar variables del entorno global.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia clave entre funciones definidas y no definidas en Python?",
+        "opciones": {
+            "A": "Funciones definidas son más eficientes de uso",
+            "B": "No definidas son más rápidas de ejecutar",
+            "C": "Las funciones definidas permiten un mejor control sobre el flujo de datos",
+            "D": "No definen variables locales y no se pueden modificar desde dentro"
+        },
+        "respuesta": "A",
+        "explicacion": "En Python, las funciones definidas son más eficientes de uso debido a su menor uso de memoria y mayor optimización. No definidas no permiten un mejor control sobre el flujo de datos.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función de default en una función en Python?",
+        "opciones": {
+            "A": "Reemplazar el valor por un parámetro",
+            "B": "Establecer el valor como variable local",
+            "C": "Usar el valor predefinido del tipo",
+            "D": "Definir la función sin declarar un cuerpo"
+        },
+        "respuesta": "A",
+        "explicacion": "La función de default en una función en Python es el valor que se asigna automáticamente al parámetro por defecto. Esto permite reemplazar el valor por un parámetro en caso de que no sea necesario.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de una función en Python?",
+        "opciones": {
+            "A": "Crear nuevas variables",
+            "B": "Manipular datos existentes",
+            "C": "Implementar lógicas condicionales",
+            "D": "Crear funciones recursivas"
+        },
+        "respuesta": "B",
+        "explicacion": "En Python, las funciones son clases de programación que permiten encapsular bloques de código y acceder a variables de manera segura.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre un método estático y uno dinámico en Python?",
+        "opciones": {
+            "A": "Un método estático se define dentro del objeto y es una función que no puede cambiar desde fuera.",
+            "B": "Un método dinámico se define como un objeto y permite modificar su comportamiento.",
+            "C": "Un método estático no tiene acceso a los atributos o métodos de la clase en el que fue definido.",
+            "D": "Un método dinámico puede ser definido dentro del objeto, pero también puede tener acceso a los atributos y métodos de la clase."
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es 'B', ya que un método estático se define como una función que no puede cambiar desde fuera, mientras que un método dinámico se define como un objeto que permite modificar su comportamiento.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de una función en Python?",
+        "opciones": {
+            "A": "Crear un programa automático",
+            "B": "Manipular datos en memoria",
+            "C": "Crear programas recursivos",
+            "D": "Crear funciones que se pueden llamar desde otras partes del código"
+        },
+        "respuesta": "D",
+        "explicacion": "Una función es una unidad de código que realiza un solo trabajo y se puede llamar varias veces con diferentes parámetros. Su función principal es realizar una tarea específica y luego devolver un valor o resultado a la llamada.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre una función y un bloque de código?",
+        "opciones": {
+            "A": "Un bloque de código y una función son similares en términos de estructura",
+            "B": "Un bloque de código y una función permiten más flexibilidad en el desarrollo de software",
+            "C": "Una función es un módulo de código que se puede utilizar en varias partes del programa",
+            "D": "Una función no permite más de una llamada a sí misma"
+        },
+        "respuesta": "C",
+        "explicacion": "Un bloque de código y una función son similares en términos de estructura, pero una función es un módulo de código que se puede utilizar en varias partes del programa. Una función permite más flexibilidad en el desarrollo de software.",
+        "dificultad": "medio"
+    }
+]

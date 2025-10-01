@@ -1,0 +1,37 @@
+{
+  "tema": "javascript",
+  "subtema": "DOM Básico",
+  "dificultad": "medio",
+  "contenido": {
+    "introduccion": "El Documento de Interfaz de JavaScript (DOM) es la representación visual del contenido HTML en un objeto JavaScript.",
+    "conceptos_clave": [
+      "document",
+      "createElement"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "// El elemento para crear un div:\n document.write('<div>Text de ejemplo</div>')"
+      },
+      {
+        "codigo": "// El elemento para crear un label:\n document.write('<label>Texto de ejemplo</label>')"
+      }
+    ],
+    "errores_comunes": [
+      "SyntaxError",
+      "TypeError"
+    ],
+    "buenas_practicas": [
+      "useElementeCrearDiv",
+      "useElementoCrearLabel"
+    ],
+    "aplicaciones": [
+      "Crear listas",
+      "Realizar operaciones básicas"
+    ],
+    "ejemplos_extra_texto": [
+      "18 // 5 = 3  (división entera en Python)",
+      "7 % 2 = 1  (módulo, resto de la división)",
+      "type(\"Hola\") = str  (tipo de dato string)"
+    ]
+  }
+}

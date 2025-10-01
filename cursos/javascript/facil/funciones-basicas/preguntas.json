@@ -1,0 +1,122 @@
+[
+  {
+    "pregunta": "¿Cuál es el primer paso para crear una función en JavaScript?",
+    "opciones": {
+      "A": "Definir las variables y el tipo de datos",
+      "B": "Crear un objeto",
+      "C": "Usar funciones definidas con los paréntesis",
+      "D": "Asignar valores a variables"
+    },
+    "respuesta": "A",
+    "explicacion": "La función básica en JavaScript se define utilizando la palabra clave `function` y el nombre de la función. Por ejemplo: function suma(x, y) { return x + y }",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué tipo de variable es el `let`?",
+    "opciones": {
+      "A": "Variable global",
+      "B": "Variable local",
+      "C": "Varinable de funciones",
+      "D": "Varinable global y local"
+    },
+    "respuesta": "B",
+    "explicacion": "El valor de la variable se asigna a sí misma o a otro valor, por lo que no puede ser declarada como global.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué es una función de recurso?",
+    "opciones": {
+      "A": "Función de iteración",
+      "B": "Función de evaluación",
+      "C": "Función de recursividad",
+      "D": "Función de expresión"
+    },
+    "respuesta": "C",
+    "explicacion": "Una función de recurso se utiliza para evaluar una expresión que puede tener otras funciones a sí misma.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Por qué es importante el uso de `try`-`catch` en JavaScript?",
+    "opciones": {
+      "A": "Para manejar errores de error",
+      "B": "Para manejar errores de cadena",
+      "C": "Para manejar errores de control de flujo",
+      "D": "Para manejar errores de programación"
+    },
+    "respuesta": "A",
+    "explicacion": "El uso de `try`-`catch` permite manejar errores de error, manejar errores de cadena y manejar errores de control de flujo.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué es la función del operador ternario en JavaScript?",
+    "opciones": {
+      "A": "Una función que toma dos parámetros y returna un valor basado en la condición de estos parámetros",
+      "B": "Una función básica que devuelve el resultado de una expresión condicional",
+      "C": "Un bloque de código que se ejecuta si la condición es falsa",
+      "D": "Una función que tiene varios argumentos y los procesa según su valor"
+    },
+    "respuesta": "A",
+    "explicacion": "El operador ternario es una forma concisa de evaluar una expresión condicional en JavaScript, donde se compara la condición con el primer valor deseado y devuelve el segundo valor si ésta es falsa. Es similar a la función if-else pero más eficiente.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué tipo de funciones estándar JavaScript tiene?",
+    "opciones": {
+      "A": "Functinos que tienen una lista de argumentos y funcionan como los objetos",
+      "B": "Procesadores de código que se ejecutan en tiempo real",
+      "C": "Objetos que pueden almacenar y manipular datos",
+      "D": "Algoritmos que recorren listas o arrays"
+    },
+    "respuesta": "A",
+    "explicacion": "Las funciones estándar JavaScript, como console.log y alert, son objetos que se utilizan para ejecutar código personalizado. También existen otros tipos de funciones que pueden ser utilizadas en el código, como funciones anónimas.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué es un bucle foro?",
+    "opciones": {
+      "A": "Un bloque de código que se ejecuta repetidamente mientras una condición específica sea verdadera",
+      "B": "Un bucle while que se ejecuta mientras una condición específica no sea verdadera",
+      "C": "Una función que recorre una lista o array de objetos",
+      "D": "Un tipo de dato que representa un valor numérico"
+    },
+    "respuesta": "A",
+    "explicacion": "Los bucles foro son bloques de código que se ejecutan repetidamente hasta que una condición específica sea falsa. Son útiles para realizar tareas repetitivas o para manejar datos en los which es el caso de la función while.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué es el JSON?",
+    "opciones": {
+      "A": "Un tipo de dato que se utiliza para almacenar datos en un archivo o objeto",
+      "B": "El formato de datos utilizado por los protocolos HTTP",
+      "C": "La interfaz gráfica user interface del sistema operativo Windows",
+      "D": "Las instrucciones del C++"
+    },
+    "respuesta": "A",
+    "explicacion": "El JSON es un tipo de dato que se utiliza para almacenar y transmitir datos en formato de cadena. Es similar al XML, pero más compacto y eficiente.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué tipo de variable es en JavaScript?",
+    "opciones": {
+      "A": "Declarativa",
+      "B": "Funcional",
+      "C": "Objetiva",
+      "D": "Procedural"
+    },
+    "respuesta": "A",
+    "explicacion": "La variable en JavaScript se define utilizando la palabra let, const o var.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué es el tipo de objeto que se puede utilizar para almacenar valores fijos?",
+    "opciones": {
+      "A": "Variable estática",
+      "B": "Variable dinámica",
+      "C": "Función",
+      "D": "Objeto"
+    },
+    "respuesta": "A",
+    "explicacion": "Se utiliza para almacenar valores que no cambian durante el ejecución del programa.",
+    "dificultad": "facil"
+  }
+]

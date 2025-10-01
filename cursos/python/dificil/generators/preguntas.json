@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Qué es un generator en Python?",
+        "opciones": {
+            "A": "Un flujo de datos que se genera un valor y luego se puede iterar.",
+            "B": "Un tipo de función que devuelve una lista.",
+            "C": "Un método para realizar operaciones con datos.",
+            "D": "Una variable que almacena el resultado de una operación."
+        },
+        "respuesta": "A",
+        "explicacion": "¡Explicación clara: un generator es un tipo de estructura en Python que se utiliza para crear flujos de datos iterables. Algunos ejemplos son: la función `range()` o la clase `itertools.islice()`. En resumen, un generator es una forma elegante y eficiente de procesar grandes cantidades de datos.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Qué es un generator en Python?",
+        "opciones": {
+            "A": "Un objeto que se puede acceder y manipular iterativamente",
+            "B": "Un método de tipo 'print' en Python",
+            "C": "Un algoritmo recursivo",
+            "D": "Un bloque de código que se ejecuta una sola vez"
+        },
+        "respuesta": "A",
+        "explicacion": "Explique brevemente la diferencia entre un objeto y un bloque de código, y cómo se puede acceder y manipular iterativamente.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Qué es un generador de iteraciones en Python?",
+        "opciones": {
+            "A": "Un objeto que se puede iterar y realizar operaciones a continuación",
+            "B": "Un método que devuelve el siguiente valor en una secuencia",
+            "C": "Una clase que tiene métodos únicos para crear objetos",
+            "D": "Un tipo de variable que almacena valores temporales"
+        },
+        "respuesta": "A",
+        "explicacion": "El generador es un objeto que se puede iterar y realizar operaciones a continuación, como el ejemplo de listas o cajas de caracteres.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Qué es un generator en Python?",
+        "opciones": {
+            "A": "Un bloque de código que se ejecuta una sola vez y devuelve un valor.",
+            "B": "Un bucle que se repite indefinidamente.",
+            "C": "Una función que devuelve un iterable.",
+            "D": "Un programa que imprime texto alrededor de una imagen."
+        },
+        "respuesta": "A",
+        "explicacion": "Explique por qué el bloque `for x in g: print(x)` es un ejemplo de generator.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Qué es un generator en Python?",
+        "opciones": {
+            "A": "Un tipo de función que devuelve una secuencia de valores en lugar de ejecutarlos todo de manera única",
+            "B": "Una variable que almacena una lista o un arreglo, pero se puede acceder a los elementos como if-else para procesar cada uno",
+            "C": "Una herramienta que permite la creación y manipulación de grandes cantidades de datos de manera eficiente y concisa",
+            "D": "Un tipo de variable que almacena un valor fijo durante todo el tiempo de ejecución"
+        },
+        "respuesta": "A",
+        "explicacion": "Explique los beneficios de utilizar generators en Python.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Qué es un generator en Python?",
+        "opciones": {
+            "A": "Una función que devuelve un valor iterado",
+            "B": "Un tipo de colección en Python que se puede iterar",
+            "C": "Un bloque de código que se ejecuta hasta su finalización",
+            "D": "Un atributo de una variable que almacena la última posición"
+        },
+        "respuesta": "A",
+        "explicacion": "¿Qué es un generator en Python? Explícitamente, una función que devuelve un valor iterado.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es el concepto clave de un generator en Python?",
+        "opciones": {
+            "A": "Una función que devuelve una secuencia iterada",
+            "B": "Un bloque de código que se ejecuta solo una vez y luego se termina",
+            "C": "Un elemento que se puede acceder a través de su indexador",
+            "D": "Una variable que se utiliza para almacenar el resultado de una función"
+        },
+        "respuesta": "A",
+        "explicacion": "El concepto clave de un generator es generar una secuencia iterada de elementos, que se pueden acceder a través del indexador.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Qué es un generator en Python?",
+        "opciones": {
+            "A": "Un proceso que devuelve valores en iteraciones",
+            "B": "Un método que permite la creación de objetos dinámicos, pero sin necesidad de inicializarlos",
+            "C": "Un tipo de variable que se puede acceder como un objeto, pero que no tiene valor inicializado",
+            "D": "Un almacenamiento temporal para los datos en el sistema"
+        },
+        "respuesta": "B",
+        "explicacion": "Aclaración: Un generator es una función o método que devuelve valores en iteraciones. No es un proceso que se ejecuta de forma completa, sino una forma de acceder a valores aleatorios o dinámicos. Por lo tanto, la respuesta correcta es B.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Qué propiedad única de los objetos iterable en Python es la capacidad de hacer que todos sus elementos se devuelvan en orden?\n",
+        "opciones": {
+            "A": "iteración",
+            "B": "generador",
+            "C": "procesamiento inmediato",
+            "D": "función"
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es B. Generadores, que son objetos iterable en Python, tienen la propiedad de hacer que todos sus elementos se devuelvan en orden.\nLa función iter() devuelve una iteración de un objeto iterable que se puede usar para obtener su elemento siguiente o el último elemento.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre un iterable y un iterator en Python?",
+        "opciones": {
+            "A": "Un iterable es una estructura que permite iterar sobre los elementos de un conjunto",
+            "B": "Un iterator es una estructura que se utiliza para acceder a los elementos de un iterable",
+            "C": "Un iterable tiene métodos que permiten manipular y agrupar sus elementos, mientras que un iterator no",
+            "D": "Un iterable puede ser utilizado directamente en el código, mientras que un iterator solo puede ser utilizado a través de una función"
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es B. Un iterator se utiliza para acceder a los elementos de un iterable, mientras que un iterable permite iterar sobre los elementos de un conjunto.",
+        "dificultad": "dificil"
+    }
+]

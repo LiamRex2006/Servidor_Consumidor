@@ -1,0 +1,31 @@
+{
+  "tema": "php",
+  "subtema": "Sintaxis Básica y Variables",
+  "dificultad": "facil",
+  "contenido": {
+    "introduccion": "\\n\\\\nEsto es una introducción a las sintaxis básicas de PHP.\\nEs importante tener en cuenta que los ejemplos prácticos se presentarán a continuación.",
+    "conceptos_clave": [
+      "variable",
+      "tipo de dato"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "\\ncode1\\n"
+      },
+      {
+        "codigo": "\\ncode2\\n"
+      }
+    ],
+    "errores_comunes": [],
+    "buenas_practicas": [],
+    "aplicaciones": [
+      "var_dump",
+      "print"
+    ],
+    "ejemplos_extra_texto": [
+      "\n18 // 5 = 3 \\n (división entera en PHP)",
+      "\n7 % 2 = 1 \\n (módulo, resto de la división)",
+      "type(\"Hola\") = str \\n (tipo de dato string)"
+    ]
+  }
+}

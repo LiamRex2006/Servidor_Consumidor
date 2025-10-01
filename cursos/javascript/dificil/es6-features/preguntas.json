@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Cuál es la diferencia entre `const` y `let` en JavaScript?",
+        "opciones": {
+            "A": "const",
+            "B": "let",
+            "C": "es6+",
+            "D": "var"
+        },
+        "respuesta": "A",
+        "explicacion": "En ES6+ se pueden utilizar tanto const como let para declarar variables, pero con const es más conservador y seguro.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Qué es el ' spread operator' en JavaScript?",
+        "opciones": {
+            "A": "es6+",
+            "B": "es5",
+            "C": "arroz",
+            "D": "null"
+        },
+        "respuesta": "A",
+        "explicacion": "El spread operator se utiliza para crear copias de un objeto o array.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es el objetivo del `async/await` en JavaScript?",
+        "opciones": {
+            "A": "Crear corredores",
+            "B": "Crear promises",
+            "C": "Realizar tareas IO",
+            "D": "Crear eventos"
+        },
+        "respuesta": "B",
+        "explicacion": "El async/await se utiliza para crear corredores que realizan tareas IO de manera asincrónica.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo se define una función lambda en JavaScript?",
+        "opciones": {
+            "A": "function(){}",
+            "B": "function(x) {}",
+            "C": "var x = {}; function() { }",
+            "D": "var x = {}; (x) { }"
+        },
+        "respuesta": "B",
+        "explicacion": "Una función lambda es una expresión funcional compacta.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué es el 'class' en JavaScript?",
+        "opciones": {
+            "A": "es6+",
+            "B": "es5",
+            "C": "prototipado",
+            "D": "herencia"
+        },
+        "respuesta": "A",
+        "explicacion": "El class se utiliza para definir clases de objetos.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué función es la arrow function?",
+        "opciones": {
+            "A": "Una función anónima que realiza una tarea",
+            "B": "Una función con parámetros",
+            "C": "Una función que toma un argumento por valor",
+            "D": "Una función que devuelve un valor"
+        },
+        "respuesta": "A",
+        "explicacion": "Una arrow function es una forma de definir funciones sin usar el keyword `function`. Estas funciones pueden ser utilizadas como parámetros o como cuerpo de bloques.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cómo utilizar la función `async/await` en un código de JavaScript?",
+        "opciones": {
+            "A": "Con el uso del keyword `then`",
+            "B": "Con el uso del keyword `catch`",
+            "C": "Con el uso del método `resolve()`",
+            "D": "Con el uso del método `reject()`"
+        },
+        "respuesta": "B",
+        "explicacion": "La función `async/await` permite escribir código asincrónico y más fácil de leer. Estas funciones utilizan un bloque de ejecución de modo que las otras funciones continúen ejecutándose a continuación.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la característica principal de los objetos de JavaScript ES6+? ",
+        "opciones": {
+            "A": "La sintaxis de programación más simple y fácil de entender.",
+            "B": "La expansión de funciones como objeto, array y clases.",
+            "C": "El uso de descriptores para declarar y manipular los objetos.",
+            "D": "La implementación de un motor de JavaScript dinámico y escalable."
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A. La sintaxis de programación más simple y fácil de entender.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la nueva sintaxis de destructuring en ES6+?",
+        "opciones": {
+            "A": "Declarar variables para estructurar funciones y objetos",
+            "B": "Crear arrays con la función spread operator",
+            "C": "Definir constantes dentro de una variable global o local",
+            "D": "Crear objetos dinámicamente mediante una función constructor"
+        },
+        "respuesta": "A",
+        "explicacion": "El destructuring de ES6+ permite declarar variables para estructurar funciones y objetos, facilitando la creación de objetos más pequeños y eficientes. Por ejemplo, puedes reorganizar el contenido de un objeto de manera que cada propieddad esté en una línea.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Qué característica de JavaScript implementa el ES6+?",
+        "opciones": {
+            "A": "Funcionalidad de expresiones regulares",
+            "B": "Compatibilidad con los objetos de JavaScript antiguo",
+            "C": "Nuevas funciones de control condicional y tipado de variables",
+            "D": "Simulación de eventos de la sintaxis de JavaScript"
+        },
+        "respuesta": "C",
+        "explicacion": "La respuesta correcta es C, ya que el ES6+ introduce nuevas características como las funciones de control condicional, tipos de variables y simbolos de evento.",
+        "dificultad": "dificil"
+    }
+]

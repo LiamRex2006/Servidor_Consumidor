@@ -1,0 +1,121 @@
+[
+    {
+        "pregunta": "¿Cuál es la forma correcta de declaring una variable en Python?",
+        "opciones": {
+            "A": "definir un valor y luego asignarle a la variable",
+            "B": "Asignar directamente el valor de otra variable al nuevo valor",
+            "C": "Definir el valor antes de definir la variable",
+            "D": "No hay forma de declaring una variable en Python"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A, ya que declarar una variable en Python implica definir su valor utilizando una palabra reservada como `definir` o mediante el uso de la función `__init__`. Esto permite a la variable ser asignado un valor de manera segura y coherente.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre variables declaradas en forma de palabra y variables declaradas con punto y coma?",
+        "opciones": {
+            "A": "Variables declaradas en forma de palabra tienen un valor determinado al momento de su creación, mientras que las variables declaradas con punto y coma no tienen un valor determinado hasta ser utilizadas.",
+            "B": "Las variables declaradas en forma de palabra son más complejas y fáciles de leer que las variables declaradas con punto y coma.",
+            "C": "Las variables declaradas con punto y coma pueden tener diferentes tipos de dato, mientras que las variables declaradas en forma de palabra solo tienen un tipo de dato",
+            "D": "Las variables declaradas en forma de palabra son más fáciles de escribir que las variables declaradas con punto y coma."
+        },
+        "respuesta": "A",
+        "explicacion": "Las variables declaradas en forma de palabra (con asignador) tienen un valor determinado al momento de su creación, mientras que las variables declaradas con punto y coma (sin asignador) no tienen un valor determinado hasta ser utilizadas. Esta diferencia es fundamental para el desempeño correcto de la programación en Python.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué tipo de variable es la siguiente?",
+        "opciones": {
+            "A": "Global",
+            "B": "Local",
+            "C": "Funcional"
+        },
+        "respuesta": "B",
+        "explicacion": "La variable global en Python se define con el símbolo `global` y está disponible para todas las funciones y clases. Así mismo, la variable local es una variable definida dentro de una función o clase.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué es un variable en Python?",
+        "opciones": {
+            "A": "Una variable es una etiqueta que se utiliza para almacenar el valor de una expresión.",
+            "B": "Una variable es un tipo de datos que se puede manipular y alterar.",
+            "C": "Una variable es una herramienta para almacenar información temporalmente.",
+            "D": "Una variable no es algo que se almacena en memoria, sino más bien es una forma de acceder a ella."
+        },
+        "respuesta": "A",
+        "explicacion": "Una variable en Python es un etiqueta que se utiliza para almacenar el valor de una expresión. Se puede utilizar para almacenar información temporalmente y cambiar su valor según sea necesario.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre un entero y un número entero?",
+        "opciones": {
+            "A": "Un entero es un número que no tiene parte decimal.",
+            "B": "Un número entero es una cantidad que se puede expresar en cualquier lugar de su valor.",
+            "C": "Un número entero es siempre positivo.",
+            "D": "Un número entero es siempre negativo."
+        },
+        "respuesta": "A",
+        "explicacion": "Una variable es una palabra que se utiliza para asignar un valor a una expresión en el código. En cambio, un entero es un número que no tiene parte decimal.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué tipo de variable en Python es una variable de clase?",
+        "opciones": {
+            "A": "Global",
+            "B": "Local",
+            "C": "Funcional",
+            "D": "De clase"
+        },
+        "respuesta": "D",
+        "explicacion": "En Python, las variables se pueden asignar a valores de diferentes tipos, incluyendo variables de clase. Una variable de clase es una variable que pertenece al objeto y está relacionada con la clase en la que fue creada.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre `type` y `id` en Python?",
+        "opciones": {
+            "A": "En `type`, se indica el tipo de dato (`int`, `str`, etc.)",
+            "B": "En `id`, se asigna un identificador único para cada variable",
+            "C": "En `type`, se utiliza para describir la estructura de datos, mientras que en `id` se utiliza para atribuir valores a las variables",
+            "D": "En ambas, se utilizan para almacenar información sobre el objeto"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es la opción A, ya que `type` indica el tipo de dato mientras que `id` asigna un identificador único para cada variable. La diferencia entre ambas opciones es que `type` se utiliza para describir la estructura de datos en general, mientras que `id` se utiliza para atribuir valores a las variables.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es el tipo de variable en Python?",
+        "opciones": {
+            "A": "Variable local",
+            "B": "Variable global",
+            "C": "Variable pasada por valor",
+            "D": "Variable de clase"
+        },
+        "respuesta": "B",
+        "explicacion": "La variable global es una variable que se encuentra en toda la aplicación y se accede desde cualquier lugar. Las variables pasadas por valor son variables que se crean dentro de una función o método y se pueden cambiar entre las diferentes funciones. Las variables de clase son variables que se crean dentro de un módulo y se pueden acceder desde cualquier lugar.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué es la variable en Python?",
+        "opciones": {
+            "A": "Un identificador de variables que se utiliza para almacenar datos",
+            "B": "Una función que devuelve un valor",
+            "C": "Un programa o conjunto de programas que ejecuta un script o comando",
+            "D": "Una variable pasada como parámetro a una función"
+        },
+        "respuesta": "A",
+        "explicacion": "La variable en Python es una identificador que se utiliza para almacenar datos. Puedes asignarle un valor utilizando el nombre de la variable y luego acceder al valor mediante su nombre.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la variable más común en Python?",
+        "opciones": {
+            "A": "variable de entorno",
+            "B": "variable global",
+            "C": "variable local",
+            "D": "variable de clase"
+        },
+        "respuesta": "C",
+        "explicacion": "La variable más común en Python es la variable local. Esta variable se define dentro de una función y solo puede ser accedida por ella.",
+        "dificultad": "facil"
+    }
+]

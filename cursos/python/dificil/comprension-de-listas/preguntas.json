@@ -1,0 +1,122 @@
+[
+  {
+    "pregunta": "¿Cómo se puede usar la función enumerate para contar los elementos en una lista?",
+    "opciones": {
+      "A": "enumerate devuelve una lista de tuples con el índice y el valor del elemento. Un ejemplo podría ser enumerate(lista), donde lista es un array.",
+      "B": "enumerate devuelve una lista de tuples con el índice y el valor del elemento. Un ejemplo podría ser lista[1],",
+      "C": "Para contar elementos, necesitamos usar un bucle for o enumerate que nos da la posición en memoria y el valor del elemento",
+      "D": "Para contar elementos, necesitamos usar un bucle for o enumerate que nos da la posición en memoria y el valor del elemento"
+    },
+    "respuesta": "C",
+    "explicacion": "Esta opción muestra cómo se puede utilizar enumerate para contar los elementos en una lista.",
+    "dificultad": "dificil"
+  },
+  {
+    "pregunta": "¿Cómo se puede usar la función getindex(self) para obtener el índice de un elemento en una lista?",
+    "opciones": {
+      "A": "self.index(x) devuelve el índice del primer elemento que encuentra x. Un ejemplo podría ser llistada.getindex(x),",
+      "B": "self.index(x) devuelve el índice del primer elemento que encuentra x.",
+      "C": "Para obtener el índice de un elemento, necesitamos usar la función getindex(self,x).",
+      "D": "Para obtener el índice de un elemento, necesitamos usar una estructura jerárquica como list o diccionario."
+    },
+    "respuesta": "A",
+    "explicacion": "Esta opción muestra cómo se puede utilizar la función getindex para obtener el índice de un elemento en una lista.",
+    "dificultad": "dificil"
+  },
+  {
+    "pregunta": "¿Cómo se puede crear una lista dinámica utilizando list.append?",
+    "opciones": {
+      "A": "Una lista dinámica es más segura para el uso general porque no hay riesgos de errores.",
+      "B": "Una lista dinámica tiene más flexibilidad que una lista definida por valor inicial.",
+      "C": "Para crear una lista dinámica, debemos utilizar list.append(x). Un ejemplo podría ser llistada.append(x),",
+      "D": "Para crear una lista dinámica, debemos utilizar el método append(x)."
+    },
+    "respuesta": "B",
+    "explicacion": "Esta opción muestra cómo se puede crear una lista dinámica utilizando list.append.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Cómo se crea una lista en Python?",
+    "opciones": {
+      "A": "Con la función list(),",
+      "B": "Usando el rango de enteros.",
+      "C": "Con el bucle for.",
+      "D": "En un archivo de texto."
+    },
+    "respuesta": "A",
+    "explicacion": "La lista es una colección ordenada de elementos.",
+    "dificultad": "dificil"
+  },
+  {
+    "pregunta": "¿Cómo se inserta elemento en la mitad de una lista?",
+    "opciones": {
+      "A": "Con el método append(),",
+      "B": "Con el método bisect.",
+      "C": "Usando el bucle for.",
+      "D": "En un archivo de texto."
+    },
+    "respuesta": "A",
+    "explicacion": "La función bisect() se utiliza para insertar elemento en la mitad de una lista.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Cómo crear una lista en Python?",
+    "opciones": {
+      "A": "Utilizando listas",
+      "B": "Utilizando listas de tuplas",
+      "C": "Utilizando listas generadas dinámicamente",
+      "D": "Utilizando listas definidas por antecedentes"
+    },
+    "respuesta": "A",
+    "explicacion": "Una lista en Python es un elemento ordenado que puede ser manipulado.",
+    "dificultad": "dificil"
+  },
+  {
+    "pregunta": "¿Cómo acceder a una posición específica en una lista en Python?",
+    "opciones": {
+      "A": "Utilizando la sintaxis `list[index]`",
+      "B": "Utilizando la sintaxis `my_list[0]`",
+      "C": "Utilizando la sintaxis `my_list.index(0)`",
+      "D": "Utilizando una función como `my_list.index()`"
+    },
+    "respuesta": "A",
+    "explicacion": "Para acceder a una posición específica en una lista, puedes utilizar las opciones A o B.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Cómo se define una lista en Python?",
+    "opciones": {
+      "A": "Una lista es un arreglo ordenado de elementos",
+      "B": "Una lista es un conjunto de valores indistinguibles",
+      "C": "Una lista es un álbum que contiene objetos",
+      "D": "Una lista es el resultado de la función list()"
+    },
+    "respuesta": "A",
+    "explicacion": "Una lista en Python es una colección ordenada de elementos de cualquier tipo.",
+    "dificultad": "dificil"
+  },
+  {
+    "pregunta": "¿Cómo acceder a un elemento específico dentro de una lista en Python?",
+    "opciones": {
+      "A": "Utilizando la sintaxis indexando el elemento",
+      "B": "Utilizando la función indexing del list() es incorrecto",
+      "C": "Utilizando la sintaxis append para agregar nuevos elementos al final",
+      "D": "Utilizando la sintaxis pop para eliminar los últimos elementos"
+    },
+    "respuesta": "A",
+    "explicacion": "La sintaxis indexando el elemento permite acceder a un elemento específico de una lista.",
+    "dificultad": "dificil"
+  },
+  {
+    "pregunta": "¿Qué diferencia permite a Python distinguir entre dos listas que comparten el mismo índice?",
+    "opciones": {
+      "A": "El uso de pointers",
+      "B": "La función enumerate() con argumentos falsos",
+      "C": "El método index()",
+      "D": "El atributo _list_index_"
+    },
+    "respuesta": "B",
+    "explicacion": "En Python, cuando se trata de listas y se requiere distinguir entre dos que comparten el mismo índice, se debe utilizar la función enumerate().",
+    "dificultad": "dificil"
+  }
+]

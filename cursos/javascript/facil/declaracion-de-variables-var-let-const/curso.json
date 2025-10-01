@@ -1,0 +1,39 @@
+{
+  "tema": "javascript",
+  "subtema": "Declaración de Variables (var, let, const)",
+  "dificultad": "facil",
+  "contenido": {
+    "introduccion": "Es importante entender que las variables en JavaScript se pueden declarar de varias maneras: var, let y const.\n\n    Las variables var permiten cambiar su valor a cada iteración de la variable. \n\\nLas variables let permiten cambiar su valor en una sola iteración y también permiten usar una variable más tarde. Es como un 'pensamiento' entre las iteraciones.\n\\nLas variables const se crean para evitar cambios en el código. Utilizamos var, let o const para definir variables constantes.",
+    "conceptos_clave": [
+      "Declaración de Variables (var, let, const)",
+      "Ambiente de ejecución"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "const pi = 3.14; // Creando una constante con el nombre pi y el valor de pi.",
+        "explicacion": "En este ejemplo se muestra que podemos asignar un nuevo valor a una variable en cada iteración. Por otro lado, const no permite cambios en su valor dentro del bloque."
+      },
+      {
+        "codigo": "const perimetros = [10, 20, 30]; // Creando una constante con el nombre perimetros y los valores de perimetros.",
+        "explicacion": "En este ejemplo mostramos la creación de variables const dentro de estructuras de contenedores como arreglos. Estos objetos permiten almacenar valores que pueden cambiar en un solo paso (es decir, una iteración)."
+      }
+    ],
+    "errores_comunes": [
+      "\n- Declarar una variable con el mismo nombre sin utilizar const o let.",
+      "- Cambiar el valor de una variable const después de asignar un nuevo valor a otra variable."
+    ],
+    "buenas_practicas": [
+      "\\n- Utilizar las variables var para escribir código escalable, por ejemplo cuando queremos cambiar algo en la iteración.",
+      "\n- No utilizar const al menos dentro del bloque de condición o el for/while.\\n- Utilizar let para mantener un valor y su contenido durante varias iteraciones."
+    ],
+    "aplicaciones": [
+      "\\n- Cadenas de texto: \"Hola, mundo!\".",
+      "\\n- Funciones declaradas: function suma(x) { return x + 10; }."
+    ],
+    "ejemplos_extra_texto": [
+      "18 // 5 = 3  (división entera en Python)",
+      "7 % 2 = 1  (módulo, resto de la división)",
+      "type(\"Hola\") = str  (tipo de dato string)"
+    ]
+  }
+}

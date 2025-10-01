@@ -1,0 +1,37 @@
+{
+  "tema": "javascript",
+  "subtema": "ES6+ Features",
+  "dificultad": "dificil",
+  "contenido": {
+    "introduccion": "\n\t   \n\tno hay nada que decir sobre los nuevos features de JavaScript\n\t   \n\ntambién se deben mencionar algunos de ellos:\n\t   - funciones Arrow Functions\n\t   - let y const en lugar de var\n\t   - destructuring assignment\n\t   - map, filter y reduce",
+    "conceptos_clave": [
+      "funciones Arrow Functions"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "const nombre = 'Juan';\n console.log(nombre);",
+        "explicacion": "\n\t   \n\t   Imprime la variable `nombre` en el consola\n\t   \n\t   Ejemplo de uso: \n\t   \n\t   const nombres = ['Juan', 'Pedro', 'Ana'];\n\t   \n\t   console.log(nombres)"
+      },
+      {
+        "codigo": "let edad = 30;\nconsole.log(edad);",
+        "explicacion": "\n\t   \n\t   Imprime la variable `edad` en el consola\n\t   \n\t   Ejemplo de uso: \n\t   \n\t   let nombres = ['Juan', 'Pedro', 'Ana'];\n\t   \n\t   console.log(nombres)"
+      }
+    ],
+    "errores_comunes": [
+      "division por cero",
+      "isNaN"
+    ],
+    "buenas_practicas": [
+      "uso de let y const en lugar de var"
+    ],
+    "aplicaciones": [
+      "Crear un botón que muestre el nombre del usuario autenticado",
+      "Crear un objeto que almacene información personal del usuario"
+    ],
+    "ejemplos_extra_texto": [
+      "18 // 5 = 3  (división entera en Python)",
+      "7 % 2 = 1  (módulo, resto de la división)",
+      "type(\"Hola\") = str  (tipo de dato string)"
+    ]
+  }
+}

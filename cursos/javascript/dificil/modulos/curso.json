@@ -1,0 +1,38 @@
+{
+  "tema": "javascript",
+  "subtema": "Módulos",
+  "dificultad": "dificil",
+  "contenido": {
+    "introduccion": "\\n\n        Este módulo es fundamental en JavaScript para organizar y estructurar el código de manera lógica.\\n",
+    "conceptos_clave": [
+      "Funciones",
+      "Ciclos"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "// Funcion 1",
+        "explicacion": "Esta es una función que realiza una acción específica"
+      },
+      {
+        "codigo": "// Función 2",
+        "explicacion": "Esta es otra función que hace lo mismo"
+      }
+    ],
+    "errores_comunes": [
+      "\n\\nEste error puede aparecer cuando no se invoca correctamente una función o ciclo.",
+      "\n\\nPor otro lado, este error puede surgir si no se utiliza la variable correcta para un valor de tipo incorrecto."
+    ],
+    "buenas_practicas": [
+      "\n\\nEsta práctica es fundamental para organizar y estructurar el código de manera organizada.",
+      "\n\\nTambién es importante utilizar las variables correctas en cada lugar del código para evitar confusiones."
+    ],
+    "aplicaciones": [
+      "\\n\\nAquí hay algunas aplicaciones que utilizan módulos en JavaScript.",
+      "\\n\\nEjemplos de estos son, por ejemplo, redes sociales y juegos."
+    ],
+    "ejemplos_extra_texto": [
+      "\n\\nEste texto extra puede aparecer cuando se necesita explicación adicional sobre un concepto específico.",
+      "\n\\nPor otro lado, este texto puede surgir si se necesitan ejemplos adicionales para ilustrar una idea."
+    ]
+  }
+}

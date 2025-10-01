@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Cuál es el propósito principal de los cookies en PHP?",
+        "opciones": {
+            "A": " almacenar información personal",
+            "B": "enviar mensajes de correo electrónico",
+            "C": "personalizar la experiencia del usuario",
+            "D": "probar respuestas"
+        },
+        "respuesta": "C",
+        "explicacion": "Los cookies permiten al navegador guardar información personal para luego enviarla a un servidor. Esto se realiza mediante el uso de cookies que se pueden configurar o desactivar según las necesidades del usuario.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre un cookie y un script?",
+        "opciones": {
+            "A": "Un cookie se almacena en el usuario's navegador, mientras que un script se ejecuta localmente en el servidor",
+            "B": "Un cookie se almacena en el usuario's navegador, mientras que un script se ejecuta en la memoria del servidor",
+            "C": "Un cookie es una variable dinámica que se ejecuta en tiempo real, mientras que un script es una variable establecida durante el rendimiento de un solo período de tiempo",
+            "D": "Ambos son utilizados para almacenar información en el usuario's navegador o en la memoria del servidor"
+        },
+        "respuesta": "C",
+        "explicacion": "Un cookie se almacena en el usuario's navegador, mientras que un script se ejecuta localmente en el servidor.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo se puede detectar si un cliente no ha enviado una solicitud de una página?",
+        "opciones": {
+            "A": "Utilizando el método HTTP GET",
+            "B": "Utilizando la variable $_SERVER['REQUEST_METHOD']",
+            "C": "Utilizando el método cookie 'HTTP_USER_AGENT'",
+            "D": "Utilizando el método session_start()"
+        },
+        "respuesta": "A",
+        "explicacion": "Utilizando el método GET o mediante el uso de variables del servidor, se puede detectar si un cliente no ha enviado una solicitud.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre un cookie con una fecha de caducidad y uno sin?",
+        "opciones": {
+            "A": "Un cookie con una fecha de caducidad permite que el usuario siga recibiendo el mismo valor durante cierto período de tiempo",
+            "B": "Un cookie sin una fecha de caducidad no se almacena en el navegador del usuario",
+            "C": "Un cookie sin una fecha de caducidad puede ser reemplazado por un nuevo valor cada vez que se recupera la sesión del usuario",
+            "D": "Ambos tienen una fecha de caducidad"
+        },
+        "respuesta": "B",
+        "explicacion": "Un cookie sin una fecha de caducidad no se almacena en el navegador del usuario, mientras que uno con una fecha de caducidad permite que el usuario siga recibiendo el mismo valor durante cierto período de tiempo.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo se puede utilizar la función session_start() para iniciar un nuevo sesión?",
+        "opciones": {
+            "A": "Utilizando la función file_get_contents()",
+            "B": "Utilizando la variable $_GET['session']",
+            "C": "Utilizando el método cookie 'PHPSESSID'",
+            "D": "Utilizando la función session_register()"
+        },
+        "respuesta": "D",
+        "explicacion": "Utilizando la función session_start(), se puede iniciar un nuevo sesión en PHP.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es el objetivo principal de los cookies en PHP?",
+        "opciones": {
+            "A": "Probar atractivo",
+            "B": "Comunicar información",
+            "C": "Gestir la session",
+            "D": "Realizar análisis"
+        },
+        "respuesta": "C",
+        "explicacion": "Un cookie es un archivo de texto que se almacena en el navegador del usuario. El objetivo principal de los cookies en PHP es usarlos para almacenar información que se puede acceder y manipular en diferentes solicitudes.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo se pueden eliminar los cookies de un servidor utilizando PHP?",
+        "opciones": {
+            "A": "Usar el método getCookie()",
+            "B": "Usar el método setcookie()",
+            "C": "Usar la función register_globals",
+            "D": "Usar la función session_start()"
+        },
+        "respuesta": "A",
+        "explicacion": "Para eliminar los cookies de un servidor utilizando PHP, se puede utilizar el método getCookie() para obtener la lista de cookies y luego utilizar el método setcookie() para eliminar uno específico.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la opción correcta para personalizar los cookies en un sitio web utilizando PHP?",
+        "opciones": {
+            "A": "Asignar una sesión al usuario",
+            "B": "Generar un cookie personalizado con información del usuario y su actividad",
+            "C": "Enviar una respuesta al cliente a través de un sistema de conversión de llamadas",
+            "D": "Crear un archivo de datos para almacenar la información de los usuarios"
+        },
+        "respuesta": "B",
+        "explicacion": "La opción correcta es generar un cookie personalizado con información del usuario y su actividad, ya que esto permite a los sitios web ofrecer una experiencia única y personalizada al usuario.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la razón por la que los cookies se utilizan en un sitio web?",
+        "opciones": {
+            "A": "Para mejorar la experiencia del usuario",
+            "B": "Para almacenar información personal de los usuarios",
+            "C": "Para aumentar la adhesion al sitio web",
+            "D": "Para automatizar tareas"
+        },
+        "respuesta": "B",
+        "explicacion": "Los cookies se utilizan para almacenar información personal de los usuarios y mejorar su experiencia en el sitio web. Esto permite a los sitios web personalizar contenido, ofrecer servicios personalizados y mejorar la interacción con los usuarios.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Qué es un cookie?",
+        "opciones": {
+            "A": "Un cookie es un archivo de datos que se almacena en el navegador del usuario.",
+            "B": "Un cookie es una variable que se almacena en el navegador para almacenar información personal.",
+            "C": "Un cookie es un tipo de cookie que se utiliza para recordar la sesión del usuario.",
+            "D": "Un cookie es un servidor web que se encarga de almacenar y compartir datos con los sitios web."
+        },
+        "respuesta": "A",
+        "explicacion": "Explique el propósito de los cookies en un contexto web.",
+        "dificultad": "medio"
+    }
+]

@@ -1,0 +1,51 @@
+{
+  "tema": "javascript",
+  "subtema": "Asincronía (Promises, async/await)",
+  "dificultad": "dificil",
+  "contenido": {
+    "introduccion": "\nEscribirás un programa que realice una solicitud HTTP a un servidor de ejemplo y luego lo reciba y procese de manera sincrónica.\n\nAsí es como se ejecutará el código en este curso.",
+    "conceptos_clave": [
+      "Promesas",
+      "async/await"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "\npromise.allSettled().then((results) => {\n  console.log(results);\n});",
+        "explicacion": "\nLa función `promise.allSettled()` devuelve un objeto que contiene los resultados de todas las promesas en el caso de éxito, con propiedad `status` de 'fulfilled' y la respuesta de cada promise.\n\nEl uso del await es clave para lograr la sincronía entre la solicitud HTTP y su respuesta."
+      },
+      {
+        "codigo": "\na await new Promise(resolve => {\n  setTimeout(() => {\n    resolve('Hola');\n  });\n});",
+        "explicacion": "\nEl uso de `await` permite hacer que el programa se detenga en un punto determinado para esperar la respuesta del llamado a la función, y luego continúa ejecutándolo de manera asíncrona."
+      }
+    ],
+    "errores_comunes": [
+      {
+        "error": "\nUna respuesta HTTP incorrecta",
+        "explicacion": "\nSi una solicitud HTTP no devuelve un resultado válido, el programa deberá manejarlo correctamente para evitar errores."
+      },
+      {
+        "error": "\nUn error de conexión",
+        "explicacion": "\nSi no hay conexión con el servidor, el programa debe detectarlo y evitar la ejecución de la respuesta."
+      }
+    ],
+    "buenas_practicas": [
+      {
+        "practica": "\nEscribir un programa que realice una solicitud HTTP a un servidor de ejemplo utilizando `async/await`.\n\nRecuerda usar await para lograr la sincronía entre la solicitud HTTP y su respuesta."
+      },
+      {
+        "practica": "\nUtilizar promises o asíncronos para manejar errores de manera más eficiente.\n\nDebes poder identificar y manejar cualquier error que surja en una llamada a una función de API con `try-catch`."
+      }
+    ],
+    "aplicaciones": [
+      {
+        "aplicacion": "\nProgramar una aplicación web que solicite datos del servidor utilizando promesas async/await.\n\nDebes implementar la sintaxis correcta para lograr la sincronía y manejar errores de manera efectiva."
+      },
+      {
+        "aplicacion": "\nCrear un programa que realice varias solicitudes HTTP con diferentes métodos (GET, POST, PUT, DELETE).\n\nUsarás await para esperar respuestas y manejar errores."
+      }
+    ],
+    "ejemplos_extra_texto": [
+      "6\nEspera la respuesta a una solicitud HTTP de 10 segundos.\n\nUna vez recibida, recibe el código de estado de la respuesta (200 - OK).\n\nEl código de estado indica si la solicitud fue exitosa o no.\n\nEl código de estado puede ser 1, 2, 3, etc.:\n\n* 0: error\ncurrentmente sin terminar (500 - Internal Server Error)\ncurrentmente completando su procesamiento (504 - Service Unavailable)\n"
+    ]
+  }
+}

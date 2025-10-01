@@ -1,0 +1,37 @@
+{
+  "tema": "php",
+  "subtema": "Formularios (GET y POST)",
+  "dificultad": "medio",
+  "contenido": {
+    "introduccion": "Texto largo, como un profesor, claro y con ejemplos.\n\nEl objetivo principal de este curso es enseñar a crear y utilizar formularios GET y POST en PHP.",
+    "conceptos_clave": [
+      "Formularios GET: Se utilizan para recuperar información de una página web desde el servidor."
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "require 'path/to/file.php'; // Obtiene la información solicitada por la URL.",
+        "explicacion": "Obtenga la respuesta desde el servidor y devuelva la información a la página web cliente."
+      },
+      {
+        "codigo": "http://example.com/formulario.php?nombre='John'&edad=30;",
+        "explicacion": "Pueda enviar datos a través de una URL GET, como si fueran opciones de menú (GET /formulario.php?nombre=Juan&edad=32)"
+      }
+    ],
+    "errores_comunes": [
+      "Error 404: Page not found",
+      "Error 500: Internal server error"
+    ],
+    "buenas_practicas": [
+      "Usar formularios GET para obtener información de una página web.",
+      "Usar formularios POST para enviar datos a un servidor."
+    ],
+    "aplicaciones": [
+      "Cronjob",
+      "Logros"
+    ],
+    "ejemplos_extra_texto": [
+      "18 // 5 = 3  (división entera en Python)\n\n7 % 2 = 1  (módulo, resto de la división)",
+      "type(\"Hola\") = str  (tipo de dato string)"
+    ]
+  }
+}

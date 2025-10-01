@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Cuál es la función básica de crear un array en PHP?",
+        "opciones": {
+            "A": "Crear una variable y asignarla el valor del resultado de una operación",
+            "B": "Crear un objeto y asociarlo con un valor utilizando la función 'array_fill'",
+            "C": "Crear un array mediante la función 'array_create'",
+            "D": "Crear un array a partir de otra estructura de datos"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A, ya que la función `array()` se utiliza para crear un array vacío.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es el nombre de la función en PHP que devuelve todos los elementos de un array sin necesidad de permisos?",
+        "opciones": {
+            "A": "array_filter",
+            "B": "unset",
+            "C": "foreach",
+            "D": " implode"
+        },
+        "respuesta": "A",
+        "explicacion": "La función `array_filter` devuelve todos los elementos de un array sin necesidad de permisos. Esta función es útil para filtrar y manipular arrays.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué es un arreglo simple en PHP?",
+        "opciones": {
+            "A": "Un arreglo que contiene solo números",
+            "B": "Un arreglo que contiene imágenes y texto",
+            "C": "Un arreglo que contiene objetos de tipo PHP",
+            "D": "Un arreglo que no tiene elementos"
+        },
+        "respuesta": "A",
+        "explicacion": "Un arreglo simple en PHP es un conjunto ordenado de valores, pero sin definición ni tipos. Es como una caja vacía que se puede llenar con cualquier tipo de valor, pero no tiene asociaciones ni campos.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre un array y una lista en PHP?",
+        "opciones": {
+            "A": "En PHP, los arrays se utilizan para almacenar y manipular datos de manera estructurada.",
+            "B": "Un array puede contener valores de cualquier tipo, mientras que una lista solo puede contener números.",
+            "C": "La sintaxis de creación de un array es diferente a la de una lista.",
+            "D": "En PHP, los arrays se pueden ordenar en secuencia."
+        },
+        "respuesta": "A",
+        "explicacion": "Un array es un conjunto ordenado de valores de cualquier tipo, mientras que una lista es similar pero puede contener números. La respuesta correcta es el primer elemento debido a su formato.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es el módulo más común utilizado para trabajar con arrays en PHP?",
+        "opciones": {
+            "A": "array",
+            "B": "objecto",
+            "C": "arreglo",
+            "D": " associative_array"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A, porque el array es un módulo más común utilizado para trabajar con arrays en PHP. Un array es una colección de valores que pueden ser de diferentes tipos (numéricos, strings, booleanos, etc.).",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué es un array simple en PHP?",
+        "explicacion": "Un array simple en PHP es una colección de valores que se almacena dentro de una variable. Algunos ejemplos incluyen números enteros, cadenas y otros tipos de datos.",
+        "dificultad": "facil",
+        "opciones": {
+            "A": "Una lista con valores que no pueden cambiar.",
+            "B": "Un conjunto de datos que se puede modificar o eliminar.",
+            "C": "Una colección de objetos que se pueden manipular.",
+            "D": "Una secuencia de números que se pueden ordenar."
+        },
+        "respuesta": "B"
+    },
+    {
+        "pregunta": "¿Qué forma de acceder a los elementos del array en PHP es más eficiente?",
+        "opciones": {
+            "A": "Asignar a una variable directamente al elemento.",
+            "B": "Asignar a una variable utilizando la sintaxis de asignación de array.",
+            "C": "Crear un objeto de clase que tenga un método para acceder a los elementos del array.",
+            "D": "Usar un ciclo for para iterar sobre los elementos del array."
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es B porque PHP permite acceder directamente a los elementos de un array utilizando la sintaxis de asignación de array (array[index] = $valor). Esto puede ser más eficiente que asignar a una variable el elemento del array, ya que no requiere una llamada a una función para obtener el valor. Además, PHP es un lenguaje dinámico y flexible, lo que permite crear arrays de manera dinámica utilizando la sintaxis de creación de array (array($clave => $valor)).",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre un array de tipo arreglo y un array de tipo asociativo en PHP?",
+        "opciones": {
+            "A": "Un array de tipo arreglo es más eficiente para almacenar grandes cantidades de datos, mientras que un array de tipo asociativo es más flexible.",
+            "B": "Un array de tipo asociativo permite la creación de índices dinámicos, mientras que un array de tipo arreglo no lo hace.",
+            "C": "Un array de tipo arreglo requiere una estructura jerárquica para almacenar datos, mientras que un array de tipo asociativo no la requiere.",
+            "D": "Un array de tipo arreglo es más seguro para compartir entre múltiples usuarios, mientras que un array de tipo asociativo no lo es."
+        },
+        "respuesta": "A",
+        "explicacion": "Cuando se trata de almacenar datos en arrays PHP, las opciones son los siguientes: Un array de tipo arreglo es más eficiente para almacenar grandes cantidades de datos ya que permite la creación de un índice dinámico para acceder a los elementos del array. Por otro lado, un array de tipo asociativo es más flexible y permite la creación de índices dinámicos. La respuesta correcta es A.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es el tipo de array en PHP?",
+        "opciones": {
+            "A": "Array declarado",
+            "B": "Array dinámico",
+            "C": "Objeto",
+            "D": "Coche"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es 'A' porque PHP utiliza arrays para almacenar datos en forma ordenada y estructurada.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué es un array simple en PHP?",
+        "opciones": {
+            "A": "Un conjunto de valores asociativos donde cada clave es un índice y el valor correspondiente es la sustitución del índice por el valor",
+            "B": "Un arreglo que puede ser manipulado con operadores aritméticos",
+            "C": "Un objeto en PHP",
+            "D": "Una lista de valores en una tabla SQL"
+        },
+        "respuesta": "A",
+        "explicacion": "Un array simple es un conjunto de valores asociativos donde cada clave es un índice y el valor correspondiente es la sustitución del índice por el valor.\nPor ejemplo: $array = ['nombre' => 'Juan', 'edad' => 25];",
+        "dificultad": "facil"
+    }
+]

@@ -1,0 +1,44 @@
+{
+  "tema": "python",
+  "subtema": "Comprensión de Listas",
+  "dificultad": "dificil",
+  "contenido": {
+    "introduccion": "\\n\t\\n    \\n\t\\n    Escribe un texto largo como tu profesor, claro y con ejemplos. Por ejemplo: \\n\t\\n        Algunos datos importantes sobre listas en Python.\n\t\\n    \n\t\\n    Salida esperada:\n\t\\n        Una lista de números enteros desde 1 hasta 10.\n",
+    "conceptos_clave": [
+      "listas",
+      "estructuras de datos"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "\\n\t\\n    import listas\n",
+        "explicacion": "\\n\t\\n        Una lista es un tipo de estructura de datos en Python.\n\t\\n        Podemos crear una lista con varios elementos usando el built-in `list()` function.",
+        "buenas_practicas": [
+          "Practica creando varias listas."
+        ]
+      },
+      {
+        "codigo": "\\n\t\\n    mis_listas = []\\n",
+        "explicacion": "\\n\t\\n        Podemos crear una lista vacía usando el método `[]`.",
+        "buenas_practicas": [
+          "Practica creando varias listas."
+        ]
+      }
+    ],
+    "errores_comunes": [
+      " error1: lista debe ser creada con los comandos list() "
+    ],
+    "buenas_practicas": [
+      "Practica manipulando las listas.",
+      "Practica utilizar las funciones de lista para agregar, eliminar y buscar elementos."
+    ],
+    "aplicaciones": [
+      " Aplicacion 1: Crear una lista de alumnos en un sistema educativo.\n\t\\n   - Crea una lista vacía de nombres y apellidos.",
+      "Aplicacion 2: Crear una lista de libros para un negocio de lectura."
+    ],
+    "ejemplos_extra_texto": [
+      "\\n\\t\\n18 // 5 = 3  (división entera en Python)",
+      "\\n\\t\\n7 % 2 = 1  (módulo, resto de la división)",
+      "\\n\\t\\ntype(\"Hola\") = str  (tipo de dato string)"
+    ]
+  }
+}

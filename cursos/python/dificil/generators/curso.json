@@ -1,0 +1,38 @@
+{
+  "tema": "python",
+  "subtema": "Generators",
+  "dificultad": "dificil",
+  "contenido": {
+    "introduccion": "\n\n\t Generadores en Python son objetos que permiten iterar sobre los elementos de una lista, tupla o cadena de manera segura y eficiente.\n\n\t Los generators son útiles para escribir código más legible y eficiente, ya que evitan la creación de memoria adicional al realizar operaciones repetitivas.",
+    "conceptos_clave": [
+      "Generadores",
+      "Iterar sobre elementos"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "def suma(n):\n\treturn n + 1\ngenere = suma(10)\nprint(genere)",
+        "explicacion": "Este ejemplo crea un generator que suma uno a un número entero y lo imprime en el console."
+      },
+      {
+        "codigo": "def cadena_iterativa(s):\n\tresultados = []\n\ti = 0\n\twhile i < len(s):\n\t\tif s[i].isdigit():\n\t\t resultados.append(int(s[i]))\n\telse:\n\t\t resultados.append(ord(s[i]))",
+        "explicacion": "Este ejemplo crea un generator que recorre una cadena y devuelve los dígitos o caracteres no digitales encontrados."
+      }
+    ],
+    "errores_comunes": [
+      "No de ser utilizado cuando se utilice para crear un objeto con atributos.",
+      "No de ser utilizado dentro de un while o for"
+    ],
+    "buenas_practicas": [
+      "Utilizar generators para escribir código más legible y eficiente",
+      "Utilizar generators donde sea posible, en lugar de funciones tradicionales."
+    ],
+    "aplicaciones": [
+      "Automatización de tareas repetitivas",
+      "Generación de datos random"
+    ],
+    "ejemplos_extra_texto": [
+      "\n\n\t Los generators son útiles para automatizar tareas repetitivas, como la generación de datos aleatorios o la sumatoria de números.",
+      "\n\n\t Además, los generators pueden ser útiles en aplicaciones que requieren una gran cantidad de iteración sobre datos."
+    ]
+  }
+}

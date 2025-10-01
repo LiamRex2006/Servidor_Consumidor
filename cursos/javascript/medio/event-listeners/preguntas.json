@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Cuáles son las principales características de los eventos de javascript?",
+        "opciones": {
+            "A": "Los eventos son funciones que se ejecutan cuando suceden ciertas acciones en el código.",
+            "B": "Los eventos son objetos que se pueden interactuar con utilizando la biblioteca js.",
+            "C": "Los eventos se pueden utilizar para bloquear o permitir la ejecución de otras partes del programa.",
+            "D": "Los eventos son datos enviados desde un evento a otro componente del programa."
+        },
+        "respuesta": "A",
+        "explicacion": "Los eventos en javascript son funciones que se ejecutan cuando suceden ciertas acciones. Son importantes para manejar la interacción entre componentes del programa.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre el evento 'click' y el evento 'mouseover?' en JavaScript?",
+        "opciones": {
+            "A": "El evento 'click' se emite cuando el usuario haga clic en el elemento",
+            "B": "El evento 'mouseover' se emite cuando el usuario se desplaza sobre un elemento",
+            "C": "El evento 'click' se emite antes de que el usuario haga clic, mientras que el evento 'mouseover' se emite después",
+            "D": "Ninguno de los anteriores es cierto"
+        },
+        "respuesta": "A",
+        "explicacion": "En JavaScript, el evento 'click' se emite cuando el usuario hace clic en un elemento, mientras que el evento 'mouseover' se emite cuando el usuario se desplaza sobre un elemento. Esto permite una respuesta más precisa y efectiva.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre los eventos 'beforestart', 'beforeend' y 'afterend?' en JavaScript?",
+        "opciones": {
+            "A": "El evento 'beforestart' se emite antes de que comience el comportamiento",
+            "B": "El evento 'beforeend' se emite después de que se haya acabado el comportamiento",
+            "C": "El evento 'afterend' se emite después de que se haya acabado el comportamiento",
+            "D": "Ninguno de los anteriores es cierto"
+        },
+        "respuesta": "B",
+        "explicacion": "En JavaScript, los eventos 'beforestart', 'beforeend' y 'afterend?' se utilizan para controlar el flujo de una función o un evento. La respuesta correcta depende del contexto específico.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre los objetos 'Event' y 'DOMEvent?' en JavaScript?",
+        "opciones": {
+            "A": "El objeto 'Event' se refiere a un evento de lenguaje nativo, mientras que el objeto 'DOMEvent?' se refiere a un evento del DOM",
+            "B": "El objeto 'Event' es más complejo y puede manejar información adicional, mientras que el objeto 'DOMEvent?' es más simple y se limita a la información proporcionada por el navegador",
+            "C": "Ambos objetos son igual de importantes y se utilizan para manipular eventos en JavaScript",
+            "D": "Ninguno de los anteriores es cierto"
+        },
+        "respuesta": "B",
+        "explicacion": "En JavaScript, el objeto 'Event' se refiere a un evento general, mientras que el objeto 'DOMEvent?' se refiere a un evento específico relacionado con el DOM. La respuesta correcta depende del contexto específico.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre los eventos 'keydown', 'keypress' y 'keyup?' en JavaScript?",
+        "opciones": {
+            "A": "El evento 'keydown' se emite cuando el usuario presiona una tecla, mientras que el evento 'keypress' se emite cuando la tecla está presionada pero no se mueve",
+            "B": "El evento 'keyup' se emite cuando el usuario libera una tecla",
+            "C": "El evento 'keydown' se emite antes de que la tecla sea presionada, mientras que el evento 'keypress' y 'keyup?' se emiten después.",
+            "D": "Ninguno de los anteriores es cierto"
+        },
+        "respuesta": "B",
+        "explicacion": "En JavaScript, los eventos 'keydown', 'keypress' y 'keyup?' se utilizan para controlar la entrada de datos en una aplicación. La respuesta correcta depende del contexto específico.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo se define una función que reciba eventos en JavaScript?",
+        "opciones": {
+            "A": "Una función es una variable que puede contener código, pero no funciones.",
+            "B": "Un objeto es una estructura de datos que contiene atributos",
+            "C": "Una propiedad es un atributo de un objeto.",
+            "D": "Una variable es un conjunto de valores"
+        },
+        "respuesta": "A",
+        "explicacion": "Una función que se define con el keyword function y puede recibir eventos para realizar acciones.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo se pueden agregar evento listeners a un elemento en JavaScript?",
+        "opciones": {
+            "A": "Usando la propiedad `addEventListener()`.",
+            "B": "Usando la propiedad `attachEvent()`.",
+            "C": "Usando la propiedad `attachEventHandler()`.",
+            "D": "No hay forma de agregar evento listeners."
+        },
+        "respuesta": "A",
+        "explicacion": "Utilizando la propiedad `addEventListener()` para agregar eventos a un elemento.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo funciona el Event Listener?",
+        "opciones": {
+            "A": "Un evento es una acción que se produce en el documento cuando se ejecuta un evento",
+            "B": "Un evento es un evento que se produce cuando se pasa una variable de datos al evento",
+            "C": "Un evento es un evento que se produce cuando se llama un elemento a su propiedades o al método de otro elemento",
+            "D": "Un evento es cualquier acción que ocurra en el tiempo, independientemente del contexto"
+        },
+        "respuesta": "A",
+        "explicacion": "El Event Listener es un mecanismo para recibir y ejecutar acciones cuando ocurran ciertas situaciones en el código JavaScript.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo puedo detectar si se ha recibido un evento de mouse Click?",
+        "opciones": {
+            "A": "Utilizando la propiedad `addEventListener` con el evento `click`",
+            "B": "Utilizando la función `document.addEventListener` con el evento `click`",
+            "C": "Utilizando una variable para almacenar la referencia al elemento en cuestión y luego verificar si se ha recibido un evento de mouse Click",
+            "D": "Utilizando la propiedad `addEventListener` con el evento `mouseover`"
+        },
+        "respuesta": "A",
+        "explicacion": "Puedes detectar si se ha recibido un evento de mouse Click utilizando la propiedad `addEventListener` con el evento `click`. También puedes utilizar funciones como `document.addEventListener` o variables para almacenar la referencia al elemento en cuestión y verificar si se ha recibido un evento de mouse Click.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de un Event Listener en JavaScript?",
+        "opciones": {
+            "A": "Definir eventos y funciones asociadas a ellos",
+            "B": "Asociar una función con un evento específico sin definir el evento primero",
+            "C": "Agregar listeners para varios eventos simultáneamente",
+            "D": "Restaurar estados de los elementos después de un evento"
+        },
+        "respuesta": "A",
+        "explicacion": "Cuando se utiliza un Event Listener, se agrega una función a la lista de funciones asociadas al elemento o objeto para realizar acciones específicas en respuesta a ciertos eventos.",
+        "dificultad": "medio"
+    }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "pregunta": "¿Cuál es el comando principal para abrir un archivo CSV en Python?",
+    "opciones": {
+      "A": "pandas",
+      "B": "numpy",
+      "C": "pandas.read_csv",
+      "D": "os"
+    },
+    "respuesta": "C",
+    "explicacion": "El comando `read_csv` de pandas es utilizado para leer archivos CSV.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cómo puedo crear un directorio temporario en Python?",
+    "opciones": {
+      "A": "utilizando os.mkdir()",
+      "B": "utilizando os.system('mkdir')",
+      "C": "utilizando os.path.exists() y os.makedirs()",
+      "D": "usando la función dir()"
+    },
+    "respuesta": "A",
+    "explicacion": "La función os.path.exists() devuelve True si el directorio existe, y os.mkdir() crea un nuevo directorio.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cómo puedo leer un archivo de texto en Python?",
+    "opciones": {
+      "A": "utilizando open('archivo.txt', 'r')",
+      "B": "utilizando os.popen('archivo.txt')",
+      "C": "utilizando subprocess.run('echo ' + archivo.txt', shell=True)",
+      "D": "usando el método readline() de la clase FileReader"
+    },
+    "respuesta": "A",
+    "explicacion": "La función open devuelve una objeto que representa un archivo, y el método readline puede leer los datos del archivo.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cómo puedo crear un nuevo archivo en Python?",
+    "opciones": {
+      "A": "utilizando os.system('touch archivo.txt')",
+      "B": "utilizando open('archivo.txt', 'w')",
+      "C": "utilizando subprocess.run('echo ' + archivo.txt', shell=True)",
+      "D": "usando el método write() de la clase File"
+    },
+    "respuesta": "A",
+    "explicacion": "La función os.system devuelve un código exitoso si se ejecuta correctamente, o un error en caso contrario.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cómo puedo encontrar el tamaño de un archivo en Python?",
+    "opciones": {
+      "A": "utilizando os.path.getsize()",
+      "B": "utilizando open('archivo.txt', 'r')",
+      "C": "usando el método stat() de la clase StatFile",
+      "D": "usando el comando du -hs archivo.txt"
+    },
+    "respuesta": "A",
+    "explicacion": "La función os.path.getsize devuelve el tamaño del archivo en bytes.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cuál es la diferencia entre el archivo de texto y el archivo de código?",
+    "opciones": {
+      "A": "Se guardan datos directamente en memoria",
+      "B": "Se almacenan en un sistema de archivos externo",
+      "C": "Se comparten entre múltiples procesos",
+      "D": "No se modifican a menos que se manipulen explícitamente"
+    },
+    "respuesta": "A",
+    "explicacion": "El archivo de texto es una unidad de datos básica que se almacena en memoria, mientras que el archivo de código es un conjunto de datos estructurados que se guarda y comparte entre procesos.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cómo se puede utilizar la función `open()` para leer archivos de texto en Python?",
+    "opciones": {
+      "A": "Con el argumento `'r'`",
+      "B": "Con el argumento `'a'` y `'w'`",
+      "C": "Si no se pasa ningún argumento",
+      "D": "Debajo del enunciado"
+    },
+    "respuesta": "A",
+    "explicacion": "La función `open()` devuelve un objeto que permite leer o escribir datos a un archivo.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cómo realizar una copia de seguridad de archivos en Python?",
+    "opciones": {
+      "A": "Utilizando la función os.system()",
+      "B": "Usando la clase Archive",
+      "C": "Manejo manual con el comando cp()",
+      "D": "Seguridad de los datos"
+    },
+    "respuesta": "D",
+    "explicacion": "La copia de seguridad de archivos en Python se puede realizar mediante diferentes métodos, dependiendo del contexto y las necesidades específicas. La opción A es una forma efectiva para realizar copias rápidas de archivos, pero no suena tan segura como la otra opción.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cuál es el nombre de la función principal utilizada para leer archivos en Python?",
+    "opciones": {
+      "A": "popen",
+      "B": "open",
+      "C": "readlines",
+      "D": "append"
+    },
+    "respuesta": "A",
+    "explicacion": "La función `popen` permite abrir un nuevo archivo o file descriptor, mientras que el método `open` se utiliza para leer archivos existentes.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cuál es la función utilizada para escribir datos en un archivo en Python?",
+    "opciones": {
+      "A": "popen",
+      "B": "open",
+      "C": "write",
+      "D": "append"
+    },
+    "respuesta": "C",
+    "explicacion": "La función `write` permite escribir datos directamente a un archivo.",
+    "dificultad": "medio"
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "tema": "python",
+  "subtema": "Módulos",
+  "dificultad": "medio",
+  "contenido": {
+    "introduccion": "Python tiene módulos para organizar y compartir código.\nEs como tener un archivo de scripts separado, pero no tienes que crear tu propio.\nCada módulo puede tener su propia lógica y funciones.",
+    "conceptos_clave": [
+      "Modules en Python son archivos de Python que se pueden importar y utilizar desde otras partes del programa.",
+      "Funciones o módulos son programas más pequeños, que puedes importar y usar como si fueran parte principal de tu programa."
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "from math import sin\nprint(sin(3.14))",
+        "explicacion": "Esta línea importa la función `sin` del módulo `math` y utiliza ella para calcular el seno de pi (3.14)."
+      },
+      {
+        "codigo": "def suma(a, b): return a + b\nprint(suma(2, 3))",
+        "explicacion": "Esta línea define una función que suma dos números y lo imprime. La función `suma` toma dos parámetros `a` e `b`, los cuales son sumados y devuelto."
+      }
+    ],
+    "errores_comunes": [
+      "ImportError: No module named 'math'",
+      "SyntaxError: expected ';' but found ','"
+    ],
+    "buenas_practicas": [
+      "Usa la función `dir()` para obtener una lista de funciones y variables disponibles en un módulo.",
+      "Usa la función `len()` para determinar el número de elementos en una lista."
+    ],
+    "aplicaciones": [
+      "Programación científica, como minimizar órbitas o calcular ecuaciones diferenciales",
+      "Inteligencia artificial, como reconocer patrones o predecir tendencias"
+    ],
+    "ejemplos_extra_texto": [
+      "\nEstos son ejemplos adicionales para los conceptos clave.",
+      "\nEsta es una lista de errores comunes que pueden ocasionar problemas durante el uso de módulos."
+    ]
+  }
+}

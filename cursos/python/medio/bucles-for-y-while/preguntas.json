@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Cuál es la diferencia clave entre las bucles For y While en Python?",
+        "opciones": {
+            "A": "Las bucles For utilizan un índice para acceder a los elementos de una lista, mientras que las bucles While se basan en el valor del índice.",
+            "B": "Las bucles For son más eficientes en cuanto a memoria porque no requieren la creación de una nueva variable al final de cada iteración, mientras que las bucles While pueden generar un espacio adicional extra.",
+            "C": "Las bucles For son más fáciles de leer y escribir que las bucles While.",
+            "D": "Las bucles For se utilizan tanto en la programación de procesos como en la creación de listas."
+        },
+        "respuesta": "A",
+        "explicacion": "La diferencia principal entre las bucles For y While es que las bucles For son más eficientes cuando se trata de trabajar con listas, mientras que las bucles While son más adecuadas para otros casos. Las bucles For son más fáciles de leer y escribir, y su estructura es más simple.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la sintaxis para una bucle For en Python?",
+        "opciones": {
+            "A": "for i in range(5): print(i)",
+            "B": "for j in range(10): print(j)",
+            "C": "while True: print('Hola')",
+            "D": "for k in range(20): print(k)"
+        },
+        "respuesta": "A",
+        "explicacion": "El bucle For se utiliza para realizar una tarea repetida en un rango de valores. Para acceder a los valores, utiliza el operador `i`. Por ejemplo, este es un ejemplo de cómo utilizarlo.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función de control que utiliza Python para ejecutar un bloque de código cuando se cumple una condición?",
+        "opciones": {
+            "A": "if",
+            "B": "while",
+            "C": "for",
+            "D": "else"
+        },
+        "respuesta": "A",
+        "explicacion": "La función `if` utiliza Python para ejecutar un bloque de código cuando se cumple una condición, mientras que la función `while` utiliza Python para repetir un bloque de código hasta que se cumpla alguna condición. La función `for` utiliza Python para recorrer un iterable.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre un bucle For y un bucle While en Python?",
+        "opciones": {
+            "A": "Un bucle For se utiliza para iterar sobre una secuencia de números, mientras que un bucle While se utiliza para recorrer una secuencia.",
+            "B": "Un bucle For es más eficiente en términos de memoria porque no requiere la asignación de variables en cada iteración.",
+            "C": "Un bucle While es más flexible porque permite la inclusión de condiciones condicionales.",
+            "D": "Un bucle For se utiliza típicamente para calculaciones, mientras que un bucle While se utiliza para iterar sobre una secuencia."
+        },
+        "respuesta": "A",
+        "explicacion": "El bucle For es más eficiente en términos de memoria porque no requiere la asignación de variables en cada iteración. Además, tiene la ventaja de ser más flexible y fácil de usar.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia clave entre 'for' y 'while' en bucles?",
+        "opciones": {
+            "A": "Ambos son utilizados para realizar iteraciones de un iterable.",
+            "B": "El 'while' se utiliza cuando necesitamos realizar una tarea repetida mientras un condicional se cumple.",
+            "C": "El 'for' se utiliza cuando necesitamos realizar una tarea repetida en un objeto.",
+            "D": "Ambos son utilizados para realizar iteraciones de un iterable, pero el 'while' se utiliza para evitar la sobrecarga de datos."
+        },
+        "respuesta": "B",
+        "explicacion": "El 'while' se utiliza cuando necesitamos realizar una tarea repetida mientras un condicional se cumple. Esto permite escribir código más conciso y eficiente.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre los dos tipos de bucles FOR en Python?",
+        "opciones": {
+            "A": "El bucle FOR es utilizado para realizar una tarea repetida mientras se cumple ciertas condiciones, como un número entero mayor o igual a una variable.",
+            "B": "El bucle FOR no tiene opciones específicas y puede ser utilizado con cualquier tipo de datos.",
+            "C": "El bucle WHILE es utilizado para realizar una tarea repetida mientras una condición sea verdadera.",
+            "D": "No hay bucles FOR en Python."
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A, ya que el bucle FOR es utilizado para realizar una tarea repetida mientras se cumple ciertas condiciones, como un número entero mayor o igual a una variable. Por otro lado, el bucle WHILE se utiliza para realizar una tarea repetida mientras una condición sea verdadera.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre los bucles For y While en Python?",
+        "opciones": {
+            "A": "La bucle For se utiliza para ejecutar un conjunto de instrucciones una vez y luego repitiéndolas, mientras que el bucle While se utiliza para repetir una serie de instrucciones hasta que alguna condición sea cumplida.",
+            "B": "El bucle For es más rápido que el bucle While debido a su capacidad para ejecutar las instrucciones directamente sin necesidad de una condición de repartida.",
+            "C": "Ambos bucles se pueden utilizar para realizar tareas repetitivas, pero el bucle For es más flexible y puede ser utilizado para cualquier tipo de iteración.",
+            "D": "El bucle While se utiliza comúnmente en aplicaciones que requieren una secuencia de acciones específicas."
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A, ya que el bucle For es utilizado para ejecutar un conjunto de instrucciones una vez y luego repitiéndolas, mientras que el bucle While se utiliza para repetir una serie de instrucciones hasta que alguna condición sea cumplida. Esto permite a los programadores crear algoritmos más complejos y eficientes.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia clave entre los bucles For y While en Python?",
+        "opciones": {
+            "A": "Los bucles For se utilizan cuando necesitas iterar sobre una secuencia de números o cadenas.",
+            "B": "Los bucles For son más rápidos que los bucles While porque pueden procesar la siguiente iteración antes de terminar.",
+            "C": "Los bucles For no son necesarios para iterar sobre una secuencia de datos.",
+            "D": "Los bucles While se utilizan cuando necesitas leer un valor y luego utilizarlo en una iteración."
+        },
+        "respuesta": "B",
+        "explicacion": "El bucle for se utiliza para iterar sobre una secuencia de números o cadenas, mientras que el bucle while se utiliza para leer un valor y luego utilizarlo en una iteración. La respuesta correcta es la opción B.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia clave entre bucles For y While en Python?",
+        "opciones": {
+            "A": "Bucle For se utiliza cuando necesitas iterar por un array o una lista.",
+            "B": "Bucle While se utiliza cuando necesitas iterar hasta que una condición sea cierta.",
+            "C": "Bucle For se utiliza en la mayoría de los casos, pero bucle While es más eficiente para arrays grandes.",
+            "D": "Bucle For y While son ambos formas de iteración, por lo que no hay diferencia entre ellos."
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es B. Bucle While se utiliza cuando necesitas iterar hasta que una condición sea cierta.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre los siguientes dos tipos de bucles For en Python?",
+        "opciones": {
+            "A": "Un bucle For y un bucle While son equivalentes.",
+            "B": "Un bucle For se utiliza para iterar sobre una secuencia de números enteros, mientras que un bucle While se utiliza para iterar por una secuencia de valores que pueden cambiar (como strings o listas).",
+            "C": "Un bucle For y un bucle While son idénticos.",
+            "D": "Un bucle For es más rápido que un bucle While."
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es B porque, si se requiere iterar sobre una secuencia de valores que pueden cambiar (como strings o listas), un bucle While es más adecuado que un bucle For. El bucle For solo puede manejar una secuencia estática de números enteros.",
+        "dificultad": "medio"
+    }
+]

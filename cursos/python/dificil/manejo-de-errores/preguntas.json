@@ -1,0 +1,122 @@
+[
+  {
+    "pregunta": "¿Qué tipo de error se debe evitar en el código Python?",
+    "opciones": {
+      "A": "Un error de sintaxis",
+      "B": "Un error de interpretación",
+      "C": "Un error de seguridad",
+      "D": "Un error por defecto"
+    },
+    "respuesta": "A",
+    "explicacion": "El error de sintaxis se debe evitar para facilitar la lectura y comprensión del código.",
+    "dificultad": "dificil"
+  },
+  {
+    "pregunta": "¿Cómo se detecta un error en el código Python?",
+    "opciones": {
+      "A": "Usando una función de debug",
+      "B": "Usando la palabra reservada 'try'",
+      "C": "Usando la palabra reservada 'except'",
+      "D": "Usando la palabra reservada 'finally'"
+    },
+    "respuesta": "A",
+    "explicacion": "El error se detecta utilizando una función de debug para manejar y analizar el error.",
+    "dificultad": "dificil"
+  },
+  {
+    "pregunta": "¿Qué es un error por defecto en el código Python?",
+    "opciones": {
+      "A": "Un error de interpretación",
+      "B": "Un error de seguridad",
+      "C": "Un error de sintaxis",
+      "D": "Un error de configuración"
+    },
+    "respuesta": "D",
+    "explicacion": "El error por defecto es un error que ocurre debido a una incompatibilidad o falta de configuración en el entorno.",
+    "dificultad": "dificil"
+  },
+  {
+    "pregunta": "¿Cómo se resuelve un error en el código Python?",
+    "opciones": {
+      "A": "Usando una función de debug",
+      "B": "Usando la palabra reservada 'try'",
+      "C": "Usando la palabra reservada 'except'",
+      "D": "No hay forma de resolver"
+    },
+    "respuesta": "A",
+    "explicacion": "El error se resuelve utilizando una función de debug para manejar y analizar el error.",
+    "dificultad": "dificil"
+  },
+  {
+    "pregunta": "¿Qué es un eror en el código Python?",
+    "opciones": {
+      "A": "Un error de interpretación",
+      "B": "Un error de seguridad",
+      "C": "Un error de sintaxis",
+      "D": "Un error por defecto"
+    },
+    "respuesta": "D",
+    "explicacion": "El error es cualquier problema en el código que impida su ejecución normalmente.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cómo se detectan los errores de la sintaxis en el código Python?",
+    "opciones": {
+      "A": "Usando una función de debug",
+      "B": "Usando la palabra reservada 'try'",
+      "C": "Usando la palabra reservada 'except'",
+      "D": "Usar un lenguaje de programación diferente"
+    },
+    "respuesta": "A",
+    "explicacion": "Se pueden detectar los errores de sintaxis utilizando una función de debug o utilizando la palabra reservada 'try'.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué es un eror en el código Python?",
+    "opciones": {
+      "A": "Un error de interpretación",
+      "B": "Un error de seguridad",
+      "C": "Un error de sintaxis",
+      "D": "Un error por defecto"
+    },
+    "respuesta": "D",
+    "explicacion": "Se puede considerar como un error por defecto si no se ha resuelto.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cómo se detectan los errores de seguridad en el código Python?",
+    "opciones": {
+      "A": "Usando una función de debug",
+      "B": "Usando la palabra reservada 'try'",
+      "C": "Usando la palabra reservada 'except'",
+      "D": "No hay forma de detectar"
+    },
+    "respuesta": "B",
+    "explicacion": "Se pueden detectar los errores de seguridad utilizando una función de debug o utilizando la palabra reservada 'try'.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué es un error en el código Python?",
+    "opciones": {
+      "A": "Un error de interpretación",
+      "B": "Un error de seguridad",
+      "C": "Un error de sintaxis",
+      "D": "Un error por defecto"
+    },
+    "respuesta": "D",
+    "explicacion": "Se puede considerar como un error por defecto si no se ha resuelto.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cuál es la forma correcta para manejar excepciones en Python?",
+    "opciones": {
+      "A": "raise el error directamente",
+      "B": "return una cadena de error",
+      "C": "utilizar try-except",
+      "D": "lograr el error y no volver a intentarlo"
+    },
+    "respuesta": "C",
+    "explicacion": "El correcto es utilizar try-except. De esta forma puedes manejar excepciones de manera eficiente.",
+    "dificultad": "dificil"
+  }
+]

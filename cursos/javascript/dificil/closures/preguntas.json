@@ -1,0 +1,121 @@
+[
+    {
+        "pregunta": "¿Qué es un closure en JavaScript?",
+        "opciones": {
+            "A": "Una función que encapsula y aislada a otra función.",
+            "B": "Un bloque de código que se ejecuta sin embargo no tiene acceso a variables de la hoja de estado.",
+            "C": "Una variable externa que es accesible desde dentro de una función.",
+            "D": "Una regla de programación que permite crear objetos dinámicos."
+        },
+        "respuesta": "A",
+        "explicacion": "Un closure en JavaScript es un bloque de código que se ejecuta sin embargo no tiene acceso a variables de la hoja de estado. Esta propiedad los hace útiles para crear objetos dinámicos.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la forma principal de implementar una closure en JavaScript?",
+        "opciones": {
+            "A": " Función literal",
+            "B": "Función declarativa",
+            "C": "Functio"
+        },
+        "respuesta": "A",
+        "explicacion": "Una función definida dentro de otra función. La función define el comportamiento de la función y puede acceder a variables de su entorno.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre una función closure y una función definienda?",
+        "opciones": {
+            "A": "Una función closure tiene acceso a variables globales y funciones definidas fuera del contexto de la función.",
+            "B": "Una función definienda no tiene acceso a variables globales y funciones definidas fuera del contexto de la función.",
+            "C": "Una función closure es más lenta que una función definienda.",
+            "D": "Una función closure puede tener un bloque de ejecución más grande que una función definienda."
+        },
+        "respuesta": "A",
+        "explicacion": "Un bloque de ejecución más grande en una función closure permite la creación de variables locales y acceso a funciones definidas fuera del contexto de la función. En cambio, una función definienda solo tiene acceso a las variables y funciones dentro del mismo scope.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Qué es una función de este tipo en JavaScript?",
+        "opciones": {
+            "A": "Una variable global",
+            "B": "Un objeto funciones",
+            "C": "Una expresión de condicional",
+            "D": "Un bloque de código"
+        },
+        "respuesta": "D",
+        "explicacion": "Esta es una función de este tipo en JavaScript, que se puede utilizar para acceder a variables privadas o restringir el acceso a funciones o métodos.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Qué es una función encadenada en JavaScript?",
+        "opciones": {
+            "A": "Una función que se evalúa de arriba a abajo.",
+            "B": "Un objeto que se puede acceder por valor.",
+            "C": "Una variable local que se reutiliza en la ejecución del código.",
+            "D": "Una expresión lógica que se evalúa como un booleano."
+        },
+        "respuesta": "A",
+        "explicacion": "La función encadenada es una función que se evalúa de arriba a abajo, ya sea recursivamente o iterativamente. Esta propiedad permite la creación de ciclos y funciones complejas en JavaScript.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Qué es una función encadenada?",
+        "opciones": {
+            "A": "Una función encadenada es un bloque de código que se ejecuta en cada iteración de una recorrida.",
+            "B": "Una función encadenada es una función definida dentro de otra función.",
+            "C": "Una función encadenada es una función que utiliza parámetros y devuelve valor.",
+            "D": "Una función encadenada es un tipo de patrón de diseño."
+        },
+        "respuesta": "A",
+        "explicacion": "La función encadenada es un bloque de código que se ejecuta en cada iteración de una recorrida, utilizando parámetros y devolviendo valor. Esto permite la creación de lógica condicional y acciones repetidas.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de una función closure en JavaScript?",
+        "opciones": {
+            "A": "Crear closures",
+            "B": "Usar closures para encapsular variables globales",
+            "C": "Crear closures para manejar el contexto de una función",
+            "D": "Usar closures para implementar patrones de diseño"
+        },
+        "respuesta": "C",
+        "explicacion": "Una función closure es una función que tiene acceso a las variables locales de la ventana en la que se define, incluso cuando llamada de otra función. Esto permite acceder a datos y funciones existentes sin necesidad de un llamado explícito.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Qué es una función de captura en JavaScript?",
+        "opciones": {
+            "A": "Una función de captura es una función que toma como parámetro un valor por defecto.",
+            "B": " Una función de captura es una función que puede tener múltiples argumentos.",
+            "C": "Una función de captura es una función que devuelve un valor especificado.",
+            "D": "Una función de captura es la definición del bloque de condicionales de control."
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A, ya que una función de captura es una función que toma como parámetro un valor por defecto.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de las funciones en closures?",
+        "opciones": {
+            "A": "Crear objetos temporales",
+            "B": "Obtener el estado actual del objeto",
+            "C": "Manipular el estado del objeto",
+            "D": "Crear y ejecutar código adicional"
+        },
+        "respuesta": "C",
+        "explicacion": "Las funciones en closures no tienen acceso directo al estado de los objetos, por lo que son 'temporales' y se crean cuando son definidas.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de una función closure en JavaScript?",
+        "opciones": {
+            "A": "Crear un objeto personalizado",
+            "B": "Implementar métodos y propiedades reutilizables",
+            "C": "Manipular el estado global del programa",
+            "D": "Realizar llamadas a otras funciones"
+        },
+        "respuesta": "B",
+        "explicacion": "Una función closure es una función que tiene acceso a las variables globales de su entorno, pero no puede modificarlas directamente. La respuesta correcta es la opción B, ya que una función closure permite implementar métodos y propiedades reutilizables.",
+        "dificultad": "dificil"
+    }
+]

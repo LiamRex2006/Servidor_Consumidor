@@ -1,0 +1,38 @@
+{
+  "tema": "javascript",
+  "subtema": "Closures",
+  "dificultad": "dificil",
+  "contenido": {
+    "introduccion": "\n\nEste curso te guiará por el mundo de las closures en JavaScript.",
+    "conceptos_clave": [
+      "Funciones cíclicas con este tipo de closures, así como closures que funcionan en una función y dentro de otra.",
+      "Funciones generadoras de números aleatorios."
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "function saludar(persona) { return `Buenos días ${persona}`; }",
+        "explicacion": "Este es un ejemplo simple de closure que devuelve una cadena personalizada. El función saludar recibe como parámetro el nombre de alguien y la devuelve. Es como tener un algoritmo funcional que puede resolver un problema, pero con su propia implementación."
+      },
+      {
+        "codigo": "function generadorDeNaturaleza() { return Math.random(); }",
+        "explicacion": "Este ejemplo muestra cómo generar números aleatorios de forma genérica. La función generateDeNatureza devuelve un valor al azar entre 0 y 1."
+      }
+    ],
+    "errores_comunes": [
+      "Error 1: No se debe asignar a una variable un valor que ya ha sido escrito (el código de ejemplo).",
+      "Error 2: En el ciclo for, no hay un control para evitar que el bucle continue indefinidamente."
+    ],
+    "buenas_practicas": [
+      "Practica crear closures y funciones que puedan ser usadas dentro de otras funciones.",
+      "Procura usar las funciones del objeto para acceder a datos, en lugar de acceder directamente al objeto itself."
+    ],
+    "aplicaciones": [
+      "Aplicación 1: Redes sociales, donde las closures se utilizan para gestionar el tiempo entre las peticiones HTTP.",
+      "Aplicación 2: Sistemas de gestión de proyectos, donde la función generadora de números aleatorios se utiliza para simular el tiempo."
+    ],
+    "ejemplos_extra_texto": [
+      "\n\nEn JavaScript, las closures son muy útiles para crear objetos complejos y manipular datos en tiempo real.",
+      "\n\nLas closures también se pueden utilizar para implementar patrones de diseño como los patrones creacionales ( Creación de objetos personalizados)."
+    ]
+  }
+}

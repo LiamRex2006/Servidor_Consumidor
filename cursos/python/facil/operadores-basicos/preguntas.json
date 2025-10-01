@@ -1,0 +1,122 @@
+[
+  {
+    "pregunta": "¿Qué operador se utiliza para concatenar dos cadenas en Python?",
+    "opciones": {
+      "A": "ida y vía",
+      "B": "igual a",
+      "C": "complemento de",
+      "D": "suma"
+    },
+    "respuesta": "D",
+    "explicacion": "En Python, el operador concatena las dos cadenas en una sola cadena.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Cuál es el operador para obtener la suma de dos números?",
+    "opciones": {
+      "A": "maximo",
+      "B": "minimo",
+      "C": "suma",
+      "D": "multiplicacion"
+    },
+    "respuesta": "C",
+    "explicacion": "En Python, el operador suma los dos números.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué tipo de operador se utiliza para obtener la diferencia entre un número y otro?",
+    "opciones": {
+      "A": "suma",
+      "B": "resta",
+      "C": "multiplicacion",
+      "D": "complemento"
+    },
+    "respuesta": "B",
+    "explicacion": "En Python, el operador resta el primer valor del segundo.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué operador se utiliza para obtener la potencia de un número?",
+    "opciones": {
+      "A": "suma",
+      "B": "resta",
+      "C": "multiplicacion",
+      "D": "complemento"
+    },
+    "respuesta": "C",
+    "explicacion": "En Python, el operador multiplica el primer valor por el segundo.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué tipo de operador se utiliza para obtener la potencia de un número?",
+    "opciones": {
+      "A": "suma",
+      "B": "resta",
+      "C": "multiplicacion",
+      "D": "complemento"
+    },
+    "respuesta": "C",
+    "explicacion": "En Python, el operador multiplica el primer valor por el segundo.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué tipo de variable es en Python?",
+    "opciones": {
+      "A": "Variable global",
+      "B": "Variable local",
+      "C": "Varible argumento",
+      "D": "No existe"
+    },
+    "respuesta": "B",
+    "explicacion": "Una variable en python es un objeto que se puede acceder y modificar a lo largo de la ejecucion.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué operador matemático corresponde al aumento?",
+    "opciones": {
+      "A": "Declarar",
+      "B": "Asignar",
+      "C": "Incremento",
+      "D": "Reduzir"
+    },
+    "respuesta": "C",
+    "explicacion": "El operador ++ es utilizado para aumentar la cantidad de los elementos.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Cuál es el valor de la variable x cuando la expresión 2*x + 3 es igual a 7?",
+    "opciones": {
+      "A": "x = 1",
+      "B": "x = 5",
+      "C": "x = -2",
+      "D": "x = 0"
+    },
+    "respuesta": "B",
+    "explicacion": "Para resolver esta pregunta, debemos restar la expresión 3 de ambos lados de la igualdad y luego dividir el resultado entre 2.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Cuál es el valor de la variable y cuando la expresión x - 4 es igual a 9?",
+    "opciones": {
+      "A": "y = 3",
+      "B": "y = -1",
+      "C": "y = 7",
+      "D": "y = 0"
+    },
+    "respuesta": "B",
+    "explicacion": "Para resolver esta pregunta, debemos sumar 4 a ambos lados de la igualdad y luego dividir el resultado por 1.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Cuál es el resultado de 2*3 en Python?",
+    "opciones": {
+      "A": "6",
+      "B": "4",
+      "C": "8",
+      "D": "10"
+    },
+    "respuesta": "B",
+    "explicacion": "En Python, los operadores son las combinaciones de símbolos que se utilizan para realizar operaciones en el lenguaje. Los operadores básicos incluyen los signos de multiplicación y división.",
+    "dificultad": "facil"
+  }
+]

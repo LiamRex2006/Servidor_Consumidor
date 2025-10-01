@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Cuál es la función básica de push en JavaScript?",
+        "opciones": {
+            "A": "Crear una nueva posición en un array.",
+            "B": "Agregar elementos a un array existente.",
+            "C": "Cambiar el valor de un elemento en un array.",
+            "D": "Eliminar un elemento del final de un array."
+        },
+        "respuesta": "A",
+        "explicacion": "La función push en JavaScript permite agregar nuevos elementos a la parte superior de un array. Esto se puede hacer utilizando la sintaxis `array.push(elemento)`.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué es un array en JavaScript?",
+        "opciones": {
+            "A": "Una colección de objetos en JavaScript.",
+            "B": "Un conjunto de valores que pueden ser objetos o números.",
+            "C": "Un arreglo de datos que se puede acceder por posición.",
+            "D": "Un conjunto de objetos que pueden ser utilizados como claves."
+        },
+        "respuesta": "A",
+        "explicacion": "\"Una colección de objetos en JavaScript.\"",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué propiedad es común en un array de JavaScript?",
+        "opciones": {
+            "A": "el elemento index",
+            "B": "la longitud",
+            "C": "un valor fijo",
+            "D": "una cadena"
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es 'longitud', porque todos los arrays en JavaScript tienen un tamaño definido por defecto, que es el número de elementos que se pueden almacenar en un array. El valor fijo representa la longitud del array.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué tipo de dato es un arreglo en JavaScript?",
+        "opciones": {
+            "A": "Un valor numerico",
+            "B": "Un cadena",
+            "C": "Una lista de valores que se pueden repetir",
+            "D": "Un diccionario"
+        },
+        "respuesta": "C",
+        "explicacion": "{\"Respuesta correcta: C, Por qué es correcto porque un arreglo en JavaScript es una colección ordenada de valores que se pueden repetir de manera consecutiva. El tipo de dato más adecuado para representar un arreglo en JavaScript es un array.}",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué operador de arreglar es utilizado para insertar elementos en un array?",
+        "opciones": {
+            "A": "push",
+            "B": "concatenar",
+            "C": "unir",
+            "D": "insertar"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A, ya que el operador `push` se utiliza para insertar elementos en un array.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué función estándar se utiliza para crear múltiples elementos en un array en JavaScript?",
+        "opciones": {
+            "A": "push()",
+            "B": "splice()",
+            "C": "unshift()",
+            "D": "concat()"
+        },
+        "respuesta": "A",
+        "explicacion": "El método push() permite agregar elementos a un array de manera eficiente, mientras que los demás métodos no están diseñados para este propósito.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué es un array en JavaScript? ¿Cuál es su propósito principal?",
+        "opciones": {
+            "A": "Un array es una colección de valores que se pueden manipular y asignar valores a ellos.",
+            "B": "Un array es similar al arreglo en otros lenguajes de programación, pero tiene algunas características únicas en JavaScript.",
+            "C": "Un array es un conjunto de elementos que se puede acceder y modificar utilizando indexadores.",
+            "D": "Un array es una estructura de datos compleja que contiene valores asociados con un índice único."
+        },
+        "respuesta": "A",
+        "explicacion": "Una respuesta correcta sería A, ya que un array en JavaScript es una colección de valores que se pueden manipular y asignar valores a ellos.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre un array y una lista?",
+        "opciones": {
+            "A": "Una lista es una colección de elementos que se pueden manipular por mutación.",
+            "B": "Un array es una estructura de datos que permite la creación de subarrays mediante la operación de concatenación.",
+            "C": "Una lista es un conjunto de objetos que se pueden acceder y modificarse a través del índice.",
+            "D": "Todas las opciones excepto B"
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es la opción B. Un array es una estructura de datos que permite la creación de subarrays mediante la operación de concatenación, mientras que una lista es un conjunto de objetos que se pueden acceder y modificarse a través del índice.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la función básica de los arrays en JavaScript?",
+        "explicacion": "La función básica de los arrays en JavaScript es crear una colección de objetos, donde cada objeto tiene un identificador único.",
+        "dificultad": "facil",
+        "opciones": {
+            "A": "Crear un array estático",
+            "B": "Crear un arreglo dinámico",
+            "C": "Crear un conjunto de datos con los métodos de insertar y eliminar elementos",
+            "D": "Crear una colección de objetos dinámicos"
+        },
+        "respuesta": "A"
+    },
+    {
+        "pregunta": "¿Qué es un arreglo en JavaScript?",
+        "explicacion": "Un arreglo es una colección de elementos ordenados que se pueden acceder y manipular mediante su índice.",
+        "opciones": {
+            "A": "Una lista de objetos separados por comas",
+            "B": "Una colección de valores de tipo número real",
+            "C": "Un array de datos estructurados, como objetos o arrays de números",
+            "D": "Una cadena de texto"
+        },
+        "respuesta": "A",
+        "dificultad": "facil"
+    }
+]

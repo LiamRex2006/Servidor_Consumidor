@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Qué operador de condición se utiliza para evaluar si una variable es verdadera o falsa en PHP?",
+        "opciones": {
+            "A": "IF",
+            "B": "ELIF",
+            "C": "ELAS",
+            "D": "ECHO"
+        },
+        "respuesta": "A",
+        "explicacion": "En PHP, el operador de condición se utiliza para evaluar si una variable es verdadera o falsa. El operador de condición más común en este contexto es IF.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de la función `array_map()`?",
+        "opciones": {
+            "A": "Cargar datos de una tabla de MySQL a un array",
+            "B": "Crear un nuevo array con los resultados de un query SQL",
+            "C": "Manipular los datos de un array utilizando operadores lógicos",
+            "D": "Crear un objeto JSON personalizado"
+        },
+        "respuesta": "A",
+        "explicacion": "La función `array_map()` es una función de la clase `Array` en PHP que permite aplicar una función a un arreglo. Se utiliza para crear nuevos arreglos con los resultados de la aplicación de una función a un array.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de una variable en un programa PHP?",
+        "opciones": {
+            "A": "Representar la relación entre dos variables",
+            "B": "Manipular datos de manera personalizada",
+            "C": "Combinar funciones de forma escalable",
+            "D": "Procesar grandes cantidades de datos"
+        },
+        "respuesta": "A",
+        "explicacion": "Una variable en PHP es un identificador que se utiliza para almacenar y manipular valores. Su función principal es representar la relación entre dos variables, es decir, almacenar y utilizar valores para realizar operaciones. Esto permite a los desarrolladores programar más eficientemente y escalablemente.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre una función y un procedimiento en PHP?",
+        "opciones": {
+            "A": "Una función es una expresión lógica que toma argumentos y devuelve un valor.",
+            "B": "Un procedimiento es una serie de instrucciones que se ejecutan en orden específico.",
+            "C": "Una función es similar a un procedimiento, pero puede tener parámetros.",
+            "D": "No hay diferencia entre funciones y procedimientos."
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A, ya que una función es una expresión lógica que toma argumentos y devuelve un valor, mientras que un procedimiento es una serie de instrucciones que se ejecutan en orden específico.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la sintaxis más común para definir una función en PHP?",
+        "opciones": {
+            "A": " funciones anónimas",
+            "B": " funciones con parámetros",
+            "C": " funciones con el uso de la función call() y return()",
+            "D": " funciones con la sintaxis def(function_name)"
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es B, ya que las funciones anónimas están definidas utilizando el operador de asignación (=), mientras que las funciones con parámetros utilizan los operadores del tipo de retorno (return()). Además, la función call() y return() se utilizan para ejecutar una función. La sintaxis def(function_name) es la forma más moderna y legible de definir una función en PHP.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de la función `get()`?",
+        "opciones": {
+            "A": "Obtener información de un objeto",
+            "B": "Crear un nuevo objeto",
+            "C": "Realizar una operación en un documento",
+            "D": "Cambiar el estado de un objeto"
+        },
+        "respuesta": "A",
+        "explicacion": "La función `get()` es utilizada para obtener información de un objeto, como por ejemplo, los datos del usuario logueado. Por ejemplo: `var $usuario = get_user();`",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de la siguiente función en PHP?",
+        "opciones": {
+            "A": "Obtener valores por parámetro",
+            "B": "Crear objetos",
+            "C": "Realizar operaciones lógicas",
+            "D": "Manipular archivos"
+        },
+        "respuesta": "A",
+        "explicacion": "La función `ob_get_contents()` es utilizada para obtener el contenido de un archivo, mientras que la función `ob_end_clean()` es utilizada para limpiar un archivo.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de la variable $GLOBALS['variable'] en un programa PHP?",
+        "opciones": {
+            "A": "Ponértela directamente en el código como se indica: $var = $GLOBALS['variable'];",
+            "B": "Usarla para mostrar o manipular su valor en una tabla de datos.",
+            "C": "Escribir un bucle que acceda a su valor y lo utilice para realizar alguna operación.",
+            "D": "Crear una función que la acepte como parámetro."
+        },
+        "respuesta": "A",
+        "explicacion": "La variable $GLOBALS['variable'] se utiliza para acceder al valor de un objeto PHP, y su uso es crucial en las funciones. La respuesta correcta es A.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de la función create() en PHP?",
+        "opciones": {
+            "A": "Crear una nueva instancia de un objeto",
+            "B": "Realizar operaciones con objetos existentes",
+            "C": "Obtener información sobre el objeto existente",
+            "D": "Interactuar con el entorno del sistema"
+        },
+        "respuesta": "A",
+        "explicacion": "La función create() se utiliza para crear una nueva instancia de un objeto, lo que permite interactuar con el objeto creado. Esto es especialmente útil cuando se necesita crear objetos nuevos o modificadores.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de la variable $GLOBALS['nombre_variable'] en un script PHP?",
+        "explicacion": "La variable $GLOBALS['nombre_variable'] se utiliza para almacenar y manipular datos en tiempo real.",
+        "opciones": {
+            "A": "Para obtener el valor actual de una variable.",
+            "B": "Para inicializar una variable con un valor definido.",
+            "C": "Para imprimir el valor de una variable en pantalla.",
+            "D": "Para realizar una acción cuando se inicie la aplicación."
+        },
+        "respuesta": "A",
+        "dificultad": "medio"
+    }
+]

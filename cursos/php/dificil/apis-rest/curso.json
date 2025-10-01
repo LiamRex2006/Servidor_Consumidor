@@ -1,0 +1,38 @@
+{
+  "tema": "php",
+  "subtema": "APIs REST",
+  "dificultad": "dificil",
+  "contenido": {
+    "introduccion": "\nUna API (Application Programming Interface) es un software que permite a los diferentes sistemas interactuar entre sí de manera estándar.\n\nEjemplos de API: Spotify, GitHub, Facebook.",
+    "conceptos_clave": [
+      "REST (Representational State of Resource)",
+      "URI (Uniform Resource Identifier)"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "<?php $response = json_encode(['name' => 'John', 'age' => 30]); echo $response; ?>",
+        "explicacion": "\nEn este ejemplo, tomamos un objeto con dos atributos: name y age. Enviamos ese objeto a la API de Spotify para obtener una respuesta en formato JSON.\n\nLa respuesta del servidor es: \n\t{\"name\": \"John\", \"age\": 30}"
+      },
+      {
+        "codigo": "<?php $response = json_encode(['name' => 'Jane', 'age' => 25]); echo $response; ?>",
+        "explicacion": "\nEn este ejemplo, tomamos un objeto con dos atributos: name y age. Enviamos ese objeto a la API de GitHub para obtener una respuesta en formato JSON.\n\nLa respuesta del servidor es: \n\t{\"name\": \"Jane\", \"age\": 25}"
+      }
+    ],
+    "errores_comunes": [
+      "Error de conexión",
+      "Error de formato"
+    ],
+    "buenas_practicas": [
+      "Usar headers HTTP para informar al servidor que estamos haciendo una solicitud HTTP.",
+      "Usar parámetros para acceder a datos no visibles en el servidor."
+    ],
+    "aplicaciones": [
+      "Aplicación de búsqueda de películas",
+      "Aplicación de pago con tarjetas de crédito"
+    ],
+    "ejemplos_extra_texto": [
+      "\nLa API REST utiliza protocolos HTTP, como GET y POST para realizar solicitudes.\n\nEjemplo de solicitud GET: \n\tGET /api/data?name=John&age=30",
+      "\nLa respuesta del servidor es: \n\t200 OK\n\nEjemplo de solicitud POST: \n\tPOST /api/data HTTP/1.1\nHost: api.example.com\nContent-Type: application/json\n\n{\"name\": \"Jane\", \"age\": 25}"
+    ]
+  }
+}

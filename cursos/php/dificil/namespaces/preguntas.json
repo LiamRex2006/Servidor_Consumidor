@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Qué es un nombre de archivo diferente en PHP?",
+        "opciones": {
+            "A": "Un nombre de archivo que se utiliza para identificar una variable o función.",
+            "B": "Un nombre de archivo que se utiliza para importar clases.",
+            "C": "Un nombre de archivo que se utiliza para definir constantes.",
+            "D": "Un nombre de archivo que se utiliza para crear objetos."
+        },
+        "respuesta": "A",
+        "explicacion": "En PHP, un nombre de archivo diferente se utiliza para identificar una variable o función. Esto ayuda a distinguirla del nombre del archivo del que se extrae el código.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre las variables globales y las variables locales en PHP?",
+        "opciones": {
+            "A": "Las variables globales se pueden acceder desde cualquier parte de la página sin necesidad de llamada a un método.",
+            "B": "Las variables globales no tienen acceso directo a los datos del usuario, por lo que deben ser compartidos entre funciones para obtener resultados.",
+            "C": "Las variables locales solo son visibles dentro del bloque de código donde se declaran.",
+            "D": "Las variables globales y las variables locales pueden ser modificadas desde cualquier parte de la página."
+        },
+        "respuesta": "B",
+        "explicacion": "En PHP, hay una diferencia importante entre las variables globales y las variables locales. Las variables globales se pueden acceder desde cualquier parte de la página sin necesidad de llamada a un método, mientras que las variables locales solo son visibles dentro del bloque de código donde se declaran. Esta diferencia es fundamental para programar con eficiencia y mantener el código clarísimo.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es el objetivo principal de crear namespaces en PHP?",
+        "opciones": {
+            "A": "Definir un conjunto de variables privadas para mantener la organización del código.",
+            "B": "Crear funciones públicas que se pueden utilizar por todo el programa.",
+            "C": "Implementar una estrategia de autenticación y autorización para los objetos.",
+            "D": "Crear archivos de configuración para personalizar las preferencias del entorno."
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A, ya que crear namespaces permite organizar el código con un gran nivel de jerarquía y privacidad.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Qué es un nombre de archivo en PHP?",
+        "opciones": {
+            "A": "Un nombre de archivo que se utiliza para almacenar datos.",
+            "B": "Un nombre de archivo que se utiliza para definir funciones.",
+            "C": "Un nombre de archivo que se utiliza para importar otros archivos.",
+            "D": "Un nombre de archivo que se utiliza para crear nuevos objetos."
+        },
+        "respuesta": "A",
+        "explicacion": "Un nombre de archivo en PHP es una entidad que se utiliza para almacenar datos, como variables, estructuras y funciones. Es similar a un nombre de archivo en otros lenguajes de programación.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia clave entre `use` y `require` en PHP?",
+        "opciones": {
+            "A": "Usar `require` requiere que el archivo esté directamente conectado a la base de datos, mientras que usar `use` permite que se utilice cualquier archivo",
+            "B": "El uso de `use` permite utilizar archivos externos más fácilmente y sin necesidad de conectar directamente a la base de datos",
+            "C": "Usar `require` es más seguro porque requiere que el archivo esté directamente conectado a la base de datos, lo que podría comprometer la seguridad del sistema",
+            "D": "El uso de `use` permite utilizar archivos externos en entornos de desarrollo sin necesidad de concretizarlos"
+        },
+        "respuesta": "B",
+        "explicacion": "Una diferencia clave entre `use` y `require` es que `require` requiere que el archivo esté directamente conectado a la base de datos, mientras que usar `use` permite utilizar archivos externos más fácilmente y sin necesidad de concretizarlos.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre namespace y qualify en PHP?",
+        "opciones": {
+            "A": "",
+            "B": "Qualify se utiliza para referenciar variables concretas",
+            "C": "Qualify se utiliza para definir y referenciar nombres de colecciones",
+            "D": ""
+        },
+        "respuesta": "A",
+        "explicacion": "Qualify es una forma de referenciar variables concretas, mientras que namespace es una forma de definir y referenciar nombres de colecciones. El qualif se utiliza cuando queremos referenciar un variable de la siguiente manera: $variable = qualify($variable);",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre una hoja de estilo y un namespace en PHP?",
+        "opciones": {
+            "A": "Una hoja de estilo es una etiqueta que se utiliza para definir el comportamiento del código, mientras que un namespace es una estructura que se utiliza para organizar funciones y variables.",
+            "B": "Un namespace es una estructura que se utiliza para organizar funciones y variables, mientras que una hoja de estilo es una etiqueta que se utiliza para definir el comportamiento del código.",
+            "C": "Una hoja de estilo es un conjunto de reglas que se aplican a todas las funciones y variables dentro de un namespace, mientras que un namespace es una estructura que se utiliza para organizar funciones y variables específicas",
+            "D": "Ambas son estructuras que se utilizan para organizar el código en PHP"
+        },
+        "respuesta": "A",
+        "explicacion": "Una hoja de estilo define las reglas básicas para el desarrollo de software, mientras que un namespace es una estructura que se utiliza para organizar funciones y variables específicas dentro del mismo namespace.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de una clase en PHP?",
+        "opciones": {
+            "A": "Crear objetos dinámicamente",
+            "B": "Definir constantes y variables con símbolos",
+            "C": "Representar datos estructurados como arrays o objetos",
+            "D": "Crear métodos para realizar operaciones en una clase"
+        },
+        "respuesta": "D",
+        "explicacion": "Una clase en PHP define un conjunto de variables, funciones y propiedades que pueden ser accesadas desde cualquier lugar del código. La función principal de una clase es crear objetos dinámicamente, que son objetos que se crean automáticamente al momento de su definición.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre `use namespace;` y `use nameSpace;`?",
+        "opciones": {
+            "A": "Ambas opciones utilizan `use namespace;` para importar namespaces.",
+            "B": "La opción correcta es `use namespace;`, ya que permite importar namespaces directamente.",
+            "C": "La opción incorrecta es `use nameSpace;`, ya que el nombre de la función debe ser exactamente como se ha escrito.",
+            "D": "La opción correcta es `use namespace;` no existe, deberías utilizar `use nameSpace;` (el primer carácter debe ser mayúscula)"
+        },
+        "respuesta": "B",
+        "explicacion": "Esta pregunta requiere que el examinado comprenda la diferencia entre las dos opciones. La respuesta correcta es una opción, y explicará por qué cada opción tiene sus propias ventajas y desventajas.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre el uso de namespaces en PHP? A) Un conjunto de variables estáticas que se pueden acceder globalmente B) Un conjunto de funciones dinámicas que se pueden ejecutar una vez y de nuevo C) Un conjunto de objetos de objetos que se pueden usar en diferentes partes del código D) Un conjunto de constantes que se pueden cambiar en cualquier momento",
+        "opciones": {
+            "A": "Un conjunto de variables estáticas que se pueden acceder globalmente",
+            "B": "Un conjunto de funciones dinámicas que se pueden ejecutar una vez y de nuevo",
+            "C": "Un conjunto de objetos de objetos que se pueden usar en diferentes partes del código",
+            "D": "Un conjunto de constantes que se pueden cambiar en cualquier momento"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A, ya que el uso de namespaces permite organizar y restringir la accesibilidad a los elementos del código. Esto ayuda a mejorar la claridad y la seguridad del código.",
+        "dificultad": "dificil"
+    }
+]

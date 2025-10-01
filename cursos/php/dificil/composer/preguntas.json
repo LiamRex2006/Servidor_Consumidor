@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Qué comando estándar utiliza Composer para instalar dependencias?",
+        "opciones": {
+            "A": "composer install",
+            "B": "pip install -r requirements.txt",
+            "C": "npm install",
+            "D": "yarn add"
+        },
+        "respuesta": "A",
+        "explicacion": "Composer es el comando estándar utilizado para instalar dependencias de PHP.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la herramienta principal utilizada por Composer para gestionar dependencias?",
+        "opciones": {
+            "A": "pip",
+            "B": "npm",
+            "C": "yarn",
+            "D": "Composer"
+        },
+        "respuesta": "A",
+        "explicacion": "La herramienta principal utilizada por Composer es pip.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo se define una dependencia en Composer?",
+        "opciones": {
+            "A": "dependencia física",
+            "B": "dependencia virtual",
+            "C": "una variable de entorno",
+            "D": "un archivo de configuración"
+        },
+        "respuesta": "B",
+        "explicacion": "En Composer, se define una dependencia como una dependencia virtual.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Qué comando estándar utiliza Composer para eliminar dependencias?",
+        "opciones": {
+            "A": "composer remove",
+            "B": "pip uninstall",
+            "C": "npm rm",
+            "D": "yarn remove"
+        },
+        "respuesta": "A",
+        "explicacion": "El comando estándar utilizado por Composer es composer remove.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cómo se indica la versión de una dependencia en Composer?",
+        "opciones": {
+            "A": "versión directa",
+            "B": "versión nominal",
+            "C": "versión principal",
+            "D": "versión secundaria"
+        },
+        "respuesta": "C",
+        "explicacion": "En Composer, se indica la versión de una dependencia como la versión principal.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es el comando para activar o desactivar la comprensión doble de símbolos en Composer?",
+        "opciones": {
+            "A": "composer autoloader",
+            "B": "composer debug",
+            "C": "composer dump-autoload",
+            "D": "composer install"
+        },
+        "respuesta": "A",
+        "explicacion": "El comando composer config autoloader para convertir las clases de PHP a objetos.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es el comando para reemplazar la configuración de composer por una nueva?",
+        "opciones": {
+            "A": "composer config update",
+            "B": "composer install --no-dev",
+            "C": "composer global config update",
+            "D": "composer global config set"
+        },
+        "respuesta": "A",
+        "explicacion": "El comando composer config update para actualizar la configuración de composer.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la herramienta más importante para el manejador de paquetes Composer?",
+        "opciones": {
+            "A": "Git",
+            "B": "Composer",
+            "C": "pip",
+            "D": "npm"
+        },
+        "respuesta": "B",
+        "explicacion": "El Manifiesto de Composer establece que es una herramienta más importante para el manejador de paquetes. Esta herramienta permite a los desarrolladores gestionar y actualizar facilmente las dependencias de su proyecto.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la forma correcta de instalar Composer en un sistema operativo basado en Linux?",
+        "opciones": {
+            "A": "Instalación manual a través de la terminal",
+            "B": "Instalación mediante el gestor de paquetes de PHP (apt-get)",
+            "C": "Instalación mediante el gestor de paquetes de PHP (pip)",
+            "D": "Instalación en un entorno virtual"
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es la opción B, ya que Composer es una herramienta del proyecto Laravel que permite instalar y mantener los paquetes necesarios para el desarrollo de aplicaciones web. La opción A requiere configurar manualmente la instalación en un sistema operativo basado en Linux, la opción C utiliza pip, que es una herramienta similar a apt-get, y la opción D no se aplica a Composer.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la forma de configurar Composer para crear un paquete de dependencias en un proyecto PHP?",
+        "opciones": {
+            "A": "Crear un archivo composer.json y especificar las dependencias mediante el método `require`",
+            "B": "Crear un archivo composer.json y especificar las dependencias utilizando el método `composer require\"",
+            "C": "Crear un archivo composer.json y especificar las dependencias utilizando el método `composer deps\"",
+            "D": "Usar el comando `composer install` para instalar todas las dependencias necesarias"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A. Crear un archivo composer.json y especificar las dependencias mediante el método `require`. Esto permite a Composer configurar los paquetes de dependencias en un proyecto PHP.",
+        "dificultad": "dificil"
+    }
+]

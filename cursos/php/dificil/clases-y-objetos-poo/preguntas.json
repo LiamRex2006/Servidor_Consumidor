@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Cuál es el nombre principal de las clases en el sistema de PHP?",
+        "opciones": {
+            "A": "Clase",
+            "B": "Módulo",
+            "C": "Proceso",
+            "D": "Función"
+        },
+        "respuesta": "A",
+        "explicacion": "En PHP, la clase es el objeto principal y define las características del sistema.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es el nombre de los objetos que representan a las variables en el lenguaje de programación PHP?",
+        "opciones": {
+            "A": "Clase",
+            "B": "Módulo",
+            "C": "Proceso",
+            "D": "Función"
+        },
+        "respuesta": "C",
+        "explicacion": "En PHP, los objetos son las variables que se pueden acceder y modificar.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es el nombre de la parte del lenguaje de programación PHP que permite interactuar con la base de datos?",
+        "opciones": {
+            "A": "Clase",
+            "B": "Módulo",
+            "C": "Proceso",
+            "D": "Función"
+        },
+        "respuesta": "D",
+        "explicacion": "En PHP, se utilizan las funciones para interactuar con la base de datos.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es el nombre de la parte del lenguaje de programación PHP que permite asignar valores a variables en tiempo de ejecución?",
+        "opciones": {
+            "A": "Clase",
+            "B": "Módulo",
+            "C": "Proceso",
+            "D": "Función"
+        },
+        "respuesta": "A",
+        "explicacion": "En PHP, se utilizan las variables para asignar valores.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es el nombre de la parte del lenguaje de programación PHP que permite tomar medidas preventivas y correctivas en la ejecución de scripts?",
+        "opciones": {
+            "A": "Clase",
+            "B": "Módulo",
+            "C": "Proceso",
+            "D": "Función"
+        },
+        "respuesta": "B",
+        "explicacion": "En PHP, se utilizan las funciones para tomar medidas preventivas y correctivas.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es el tipo principal de diseño de la clase en PHP?",
+        "opciones": {
+            "A": "Interface",
+            "B": "Clase",
+            "C": "Encabezado",
+            "D": "Abstracto"
+        },
+        "respuesta": "A",
+        "explicacion": "La clase se utiliza para crear objetos reutilizables y facilitar la estructura de la codificación.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cómo define las interfaces de PHP?",
+        "opciones": {
+            "A": "Declarando un enfoque",
+            "B": "Definir una definición",
+            "C": "Crear un modelo de negocio",
+            "D": "Implementar una implementación"
+        },
+        "respuesta": "A",
+        "explicacion": "Una interface es una declaración formal que define la interfaz de los objetos.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre un objeto instanciado y un objeto definido?",
+        "opciones": {
+            "A": "Un objeto instanciado es una copia de un objeto definido.",
+            "B": "Un objeto instanciado es una referencia a un objeto definido en memoria",
+            "C": "Un objeto instanciado se crea automáticamente cuando se llama al método correspondiente al objeto.",
+            "D": "Un objeto instanciado se utiliza directamente en la programación"
+        },
+        "respuesta": "A",
+        "explicacion": "Un objeto instanciado es una copia de un objeto definido, mientras que un objeto definido es una referencia a un objeto existente en memoria.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre un clase y un objeto en lenguaje PHP?",
+        "opciones": {
+            "A": "Un método.",
+            "B": "Un atributo.",
+            "C": "Un constructor.",
+            "D": "Un método de herencia."
+        },
+        "respuesta": "A",
+        "explicacion": "En lenguaje PHP, un objeto es una creación que tiene propiedades y métodos personalizados. Una clase, por otro lado, es una definición de un nuevo tipo de objeto con sus características estándar.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cómo se define un objeto en PHP?",
+        "opciones": {
+            "A": "Un variable definida globalmente",
+            "B": "Un variable definida en el contexto del método o la función que la invoca",
+            "C": "Un objeto dinámico creado a partir de una lista o un mapa",
+            "D": "No hay forma de definir un objeto en PHP"
+        },
+        "respuesta": "B",
+        "explicacion": "En PHP, un objeto se define como un grupo de variables y funciones que se pueden acceder y manipular desde cualquier lugar del programa. Estas definiciones son almacenadas en memoria global hasta que sean eliminadas al finalizar el programa.",
+        "dificultad": "dificil"
+    }
+]

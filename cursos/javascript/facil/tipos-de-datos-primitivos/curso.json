@@ -1,0 +1,36 @@
+{
+  "tema": "javascript",
+  "subtema": "Tipos de Datos Primitivos",
+  "dificultad": "facil",
+  "contenido": {
+    "introduccion": "\n\n¿Cuántas veces hemos visto en la vida que un número sea más fácil de entender cuando se lo representa con una variable?",
+    "conceptos_clave": [
+      "numero entero",
+      "fracción"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "let edad = 25;",
+        "explicacion": "\n\nEste código crea una variable llamada `edad` y la inicializa con el valor 25.\n"
+      },
+      {
+        "codigo": "let fraccionario = 3/2;",
+        "explicacion": "\n\nEste código crea una variable llamada `fraccionario` y lo asigna el valor de la fracción 3/2.\n"
+      }
+    ],
+    "errores_comunes": [
+      "var tipo de dato desconocido en JavaScript, por ejemplo: \"type\"."
+    ],
+    "buenas_practicas": [
+      "usar variables simples y no tener más de un nivel de indeterminación.",
+      "usa la función `parseInt()` para extraer el resto del desglose decimal."
+    ],
+    "aplicaciones": [
+      "calcular la suma o diferencia de dos números.",
+      "dividir una fracción por otro número."
+    ],
+    "ejemplos_extra_texto": [
+      "\n\nCuando no necesitas utilizar un tipo de dato específico, JavaScript te permite crear estructuras básicas para que las variables sean lo más similares posible a los datos reales.\n"
+    ]
+  }
+}

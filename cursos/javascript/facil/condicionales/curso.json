@@ -1,0 +1,44 @@
+{
+  "tema": "javascript",
+  "subtema": "Condicionales",
+  "dificultad": "facil",
+  "contenido": {
+    "introduccion": "Estructura de las condiciones en JavaScript\nCondicionales son una parte fundamental del lenguaje de programación en JavaScript. Estas se utilizan para evaluar condiones lógicas y tomar decisiones basadas en la situación.",
+    "conceptos_clave": [
+      " Condición if",
+      " Condición else if",
+      " Condición elif"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "// Si un número es mayor que 10, el código será igual a 20",
+        "explicacion": "En este ejemplo se utiliza la condición if para evaluar si un número es mayor que 10 y, en consecuencia, tomar una acción diferente."
+      },
+      {
+        "codigo": "// Si un número no es menor que 0, el código será igual a 5",
+        "explicacion": "En este ejemplo se utiliza la condición if para evaluar si un número no es menor que 0 y, en consecuencia, tomar una acción diferente."
+      }
+    ],
+    "errores_comunes": [
+      "Error de tipo",
+      " Error de sintaxis"
+    ],
+    "buenas_practicas": [
+      "Búsqueda de patrones",
+      "Uso de funciones"
+    ],
+    "aplicaciones": [
+      {
+        "nombre": "Lógica de búsqueda",
+        "explicacion": "En este ejemplo se utiliza la condición if para evaluar si un número es mayor que 10 y, en consecuencia, mostrar el nombre de la aplicación."
+      },
+      {
+        "nombre": "Algoritmo de sorteo",
+        "explicacion": "En este ejemplo se utiliza la condición if para evaluar si una variable es menor que 0 y, en consecuencia, asignar un valor diferente al objeto."
+      }
+    ],
+    "ejemplos_extra_texto": [
+      "\nDividir por 5 equal to\n17 / 5 = 3\ngreater than or equal to (>=)\n7 % 2 = 1\ntype(\"Hola\") = str\"Hello\"\n"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "tema": "php",
+  "subtema": "Sesiones Básicas",
+  "dificultad": "medio",
+  "contenido": {
+    "introduccion": "\n\nEscribir sesiones PHP está a nuestro alcance desde ahora.\nEs una forma de interactuar con la API de PHP y realizar solicitudes HTTP.",
+    "conceptos_clave": [
+      "Session",
+      "variable de sesión"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "// Crear un nuevo objeto session\nsession_start();",
+        "explicacion": "\nEjecutar el código anterior para empezar a crear una nueva sesión."
+      },
+      {
+        "codigo": "// Crear una nueva variable de sesión\n$sessions = new Session();",
+        "explicacion": "\nEjecutar el código anterior para crear una nueva variable de sesión."
+      }
+    ],
+    "errores_comunes": [
+      "Error de incompatibilidad con la configuración de Apache",
+      "Error de incompatibilidad con la configuración de Nginx"
+    ],
+    "buenas_practicas": [
+      {
+        "codigo": "// Utilizar un controlador para organizar las acciones\napp->session_start();",
+        "explicacion": "\nEjecutar el código anterior para utilizar un controlador que organize los pasos a seguir."
+      }
+    ],
+    "aplicaciones": [
+      "Aplicación de ejemplo: Acceso a datos de una base de datos",
+      "Aplicación de ejemplo: Crear y obtener información sobre un usuario"
+    ],
+    "ejemplos_extra_texto": [
+      "\n\nPara crear una sesión, debemos utilizar el método `session_start()`.",
+      "\nEs esencial verificar si la incompatibilidad con Apache o Nginx está en su configuración antes de ejecutar este código.",
+      "\n\nejemplo de cómo usar un controlador para manejar las acciones relacionadas con la sesión: \n`app->action('login', array( 'username' => $this->user->username, 'password' => md5($this->user->password) ));`"
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Cuál es la diferencia entre `let` y `const` en JavaScript?",
+        "opciones": {
+            "A": "Ambos son para declaring variable",
+            "B": "Un const siempre debe ser inicializado con una declaración de propiedad",
+            "C": "Un let siempre puede ser reutilizado",
+            "D": "Es una forma más moderna de declare una variable"
+        },
+        "respuesta": "B",
+        "explicacion": "En JavaScript, `const` es una declaring constant e `let` es para declaring variables.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cómo utilizar la función spread operator en JSX?",
+        "opciones": {
+            "A": "Es similar a la función de sumar elementos",
+            "B": "Se utiliza para expandir un array o objeto dentro de otra expresión",
+            "C": "No es una función válida",
+            "D": "Es un tipo de valor"
+        },
+        "respuesta": "B",
+        "explicacion": "La función spread operator se utiliza para expandir un array o objeto dentro de otra expresión.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es el propósito del `useEffect` en React?",
+        "opciones": {
+            "A": "Es una función que se ejecuta antes de renderizar un componente",
+            "B": "Es una función que se ejecuta después de renderizar un componente",
+            "C": "Es una función que se ejecuta cuando un estado cambia",
+            "D": "No es una función válida"
+        },
+        "respuesta": "B",
+        "explicacion": "El `useEffect` se utiliza para ejecutar código en tiempo de renderizado.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo utilizar la función async/await en JavaScript?",
+        "opciones": {
+            "A": "Es una forma más moderna de escribir promises",
+            "B": "Se utiliza para esperar a que un llamado a sí mismo se resuelva antes de avanzar con el código",
+            "C": "No es una función válida",
+            "D": "Es una técnica de conciencia del tiempo"
+        },
+        "respuesta": "A",
+        "explicacion": "La función async/await permite escribir código que utilizan promises.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es el propósito del componente de estado en React?",
+        "opciones": {
+            "A": "Es una composición que utiliza un componente para renderizar otra composición",
+            "B": "Es una función que se ejecuta antes de renderizar un componente",
+            "C": "No es una forma válida de definir el estado de un componente",
+            "D": "Es una técnica de conciencia del tiempo"
+        },
+        "respuesta": "A",
+        "explicacion": "El componente de estado es una composición que utiliza un componente para renderizar otra composición.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es el módulo que se utiliza para iniciar una sesión en un sitio web?",
+        "opciones": {
+            "A": "Express.js",
+            "B": "Nginx",
+            "C": "React",
+            "D": "Angular"
+        },
+        "respuesta": "A",
+        "explicacion": "El módulo Express.js es utilizado comúnmente para iniciar una sesión en un sitio web.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es el módulo que se utiliza para conectar la base de datos a un sitio web?",
+        "opciones": {
+            "A": "React",
+            "B": "Express.js",
+            "C": "Angular",
+            "D": "Vue.js"
+        },
+        "respuesta": "B",
+        "explicacion": "El módulo Express.js es utilizado comúnmente para conectar la base de datos a un sitio web.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la forma principal de importar un módulo en JavaScript?",
+        "opciones": {
+            "A": "Usando `require`",
+            "B": "Usando `import`",
+            "C": "Usando `module.exports`",
+            "D": "Usando `eval()`"
+        },
+        "respuesta": "B",
+        "explicacion": "La forma correcta de importar un módulo en JavaScript es utilizando el método `import`. Este método permite importar archivos de otro archivo, lo que facilita la organización y la mantenibilidad del código.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Qué tipo de módulo se utiliza para importar funciones y variables en JavaScript?",
+        "opciones": {
+            "A": "Módulo global",
+            "B": "Módulo local",
+            "C": "Función definida dentro del archivo",
+            "D": "Variable global"
+        },
+        "respuesta": "B",
+        "explicacion": "En JavaScript, los módulos se utilizan para importar funciones y variables de otras partes del código. Un módulo es un archivo separado que contiene una o más funciones y variables que pueden ser utilizadas por otros archivos.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre un Módulo y un Script?",
+        "opciones": {
+            "A": "Un script es una pequeña forma de código JavaScript que se ejecuta en una sesión de navegador.",
+            "B": "Un script es una parte más completa de un archivo HTML.",
+            "C": "Un script es una unidad de código separada del archivo en el que se encuentra la página web.",
+            "D": "Un script es una forma de almacenamiento para archivos de JavaScript."
+        },
+        "respuesta": "C",
+        "explicacion": "La respuesta correcta es C. Un script es una unidad de código separada del archivo en el que se encuentra la página web, mientras que un modulo es una pequeña forma de código que se ejecuta en una sesión de navegador.",
+        "dificultad": "dificil"
+    }
+]

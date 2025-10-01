@@ -1,0 +1,119 @@
+[
+    {
+        "pregunta": "¿Cuál es la diferencia entre un diccionario y una colección de objetos?",
+        "opciones": {
+            "A": "Un diccionario es una estructura de datos que permite almacenar y retener información asociada con cada elemento, mientras que una colección de objetos es una estructura de datos más general que puede contener múltiples elementos.",
+            "B": "Un diccionario es una colección de objetos que pueden ser objetos de cualquier tipo",
+            "C": "Un diccionario y una colección de objetos son dos tipos diferentes de estructuras de datos"
+        },
+        "respuesta": "A",
+        "explicacion": "El diccionario es una estructura de datos unidimensional que se utiliza para almacenar y retener información asociada con cada elemento, mientras que la colección de objetos es una estructura de datos bidimensional que puede contener múltiples elementos. Esto significa que los diccionarios son más eficientes para almacenar y buscar información asociada con cada elemento, en comparación con las colecciones de objetos.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de un dictionario en programación? ",
+        "opciones": {
+            "A": "Un dicionario es una estructura de datos que almacena palabras y sus significados",
+            "B": "Un dicionario es una forma de almacenar información en formato texto",
+            "C": "Un dicionario es un tipo de estructura de datos que permite la búsqueda de palabras por su significado",
+            "D": "Un dicionario no tiene nada que ver con programación"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es \"Un dictionario es una estructura de datos que almacena palabras y sus significados\", ya que este concepto se refiere a la función principal de un dicionario en programación.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre un diccionario y un dicionario?",
+        "opciones": {
+            "A": "Un diccionario es una estructura de datos que almacena palabras y sus significados asociados.",
+            "B": "Un diccionario es un tipo de dato que se utiliza para almacenar información en formato de texto.",
+            "C": "Un diccionario es un objeto que se puede acceder mediante su nombre o clave.",
+            "D": "Un diccionario es una forma de representación de datos estructurada."
+        },
+        "respuesta": "A",
+        "explicacion": "El diccionario es una estructura de datos que almacena palabras y sus significados asociados, mientras que el dicionario es un objeto que se puede acceder mediante su nombre o clave. Esto significa que los diccionarios son más fáciles de buscar y consultar en comparación con los objetos.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de un diccionario en Python?",
+        "opciones": {
+            "A": "Crear una estructura de datos adicional",
+            "B": " almacenar y recuperar valores asociados a keys",
+            "C": "Crear un conjunto de objetos para cada valor",
+            "D": "Simplificar la implementación de funciones"
+        },
+        "respuesta": "B",
+        "explicacion": "Un diccionario es una estructura de datos que permite almacenar y recuperar valores asociados a keys. Es similar al dictionnaire de Python, pero más flexible.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de un diccionario en Python?",
+        "explicacion": "Un diccionario es una colección de palabras asociadas con sus significados, donde cada palabra está asociada con su valor.",
+        "opciones": {
+            "A": "un conjunto de claves-valor",
+            "B": "una estructura de datos estructurado",
+            "C": "un objeto con propiedades y métodos",
+            "D": "un conjunto de entradas y salidas"
+        },
+        "respuesta": "A",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Qué es un diccionario en Python? ",
+        "opciones": {
+            "A": "Un diccionario es una colección de pares de palabras y sus asociados.",
+            "B": "Un diccionario es un estructura de datos que almacena claves-valeurs para un valor específico.",
+            "C": "Un diccionario es una forma de organizar información en un conjunto de pares.",
+            "D": "Un diccionario es un tipo de estructura de datos muy utilizada en la programación."
+        },
+        "respuesta": "B",
+        "explicacion": "El primer elemento de esta respuesta correcta explica qué es una colección de pares de palabras y sus asociados, lo que refleja la naturaleza de un diccionario.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre un diccionario y un mapa en Python?",
+        "opciones": {
+            "A": "Un diccionario es una colección de clave-valor que se utiliza para almacenar información dinámica, mientras que un mapa es una estructura que se utiliza para almacenar y recuperar valores.",
+            "B": "Un diccionario es más lento que un mapa en términos de ejecución, ya que requiere más tiempo para buscar y guardar datos.",
+            "C": "Un diccionario es más pequeño que un mapa en términos de memoria, ya que solo almacena las clave-valor",
+            "D": "Ambas estructuras son equivalentes en términos de eficiencia, pero el uso de una puede ser más recomendado cuando se necesita buscar y guardar muchos valores."
+        },
+        "respuesta": "A",
+        "explicacion": "Un diccionario es una colección de clave-valor que se utiliza para almacenar información dinámica, mientras que un mapa es una estructura que se utiliza para almacenar y recuperar valores. La respuesta correcta es el primer elemento de la lista \"A\", porque un diccionario es más rápido y eficiente de buscar y guardar datos.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia clave entre un diccionario y un dictionnaire en inglés?",
+        "opciones": {
+            "A": "Un diccionario es una estructura de datos que permite almacenar y acceder a información de manera más eficiente.",
+            "B": "Un dictionnaire es un término francés que se utiliza comúnmente para describir un diccionario."
+        },
+        "respuesta": "A",
+        "explicacion": "El principal diferencial entre un diccionario y un dictionnaire en inglés es que el primer término está en inglés y el segundo término en español, mientras que el dictionnaire tiene el segundo término en inglés y el primero en español. Esto permite una mayor facilidad de lectura y uso.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de un dictionnaire en Python?",
+        "opciones": {
+            "A": "Un diccionario es una colección de claves-valor",
+            "B": "Un diccionario es una estructura de datos dinámico que permite acceder a los elementos mediante su clave",
+            "C": "Un diccionario es un objeto que permite la creación y manipulación de diccionarios",
+            "D": "Un diccionario es un tipo de estructura de datos jerárquica"
+        },
+        "respuesta": "B",
+        "explicacion": "El dictionnaire en Python es una colección de claves-valor, lo que significa que permite acceder a los elementos mediante su clave.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es el método más común para buscar un valor en una lista de diccionarios en Python?",
+        "opciones": {
+            "A": "el método 'in'",
+            "B": "el método 'get()'",
+            "C": "el método 'index()'",
+            "D": "el método 'keys()'"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es el método 'in' porque es rápido y eficiente en aplicaciones donde se necesita buscar un valor repetido en una lista de diccionarios. Este método funciona buscando si el valor existe en la lista utilizando la condición `in`. El método 'get()' utiliza un bucle para encontrar el elemento, mientras que los métodos 'index()' y 'keys()' buscan el índice o el nombre del elemento por defecto.",
+        "dificultad": "medio"
+    }
+]

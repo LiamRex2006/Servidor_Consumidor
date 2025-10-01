@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Cuál es el nombre básico del objeto PDO en PHP?",
+        "opciones": {
+            "A": "PDO",
+            "B": "mysqli",
+            "C": "PDO-CLI",
+            "D": "DB2"
+        },
+        "respuesta": "A",
+        "explicacion": "El objeto PDO (PHP Data Objects) es una clase unica que permite interactuar con bases de datos. El nombre básico del objeto PDO es 'pdo'.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es el nombre principal del paquete de PHP para conectar a una base de datos?",
+        "opciones": {
+            "A": "PDO",
+            "B": "MySQLi",
+            "C": "mysqli",
+            "D": "sqlite3"
+        },
+        "respuesta": "A",
+        "explicacion": "El paquete PDO (PHP Data Objects) es un modelo de acceso a la base de datos que permite interactuar con diferentes bases de datos de manera uniforme.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es el nombre principal del paquete de PHP para conectar a una base de datos?",
+        "opciones": {
+            "A": "PDO",
+            "B": "MySQLi",
+            "C": "mysqli",
+            "D": "sqlite3"
+        },
+        "respuesta": "A",
+        "explicacion": "El paquete PDO (PHP Data Objects) es un modelo de acceso a la base de datos que permite interactuar con diferentes bases de datos de manera uniforme.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es el nombre principal del paquete de PHP para conectar a una base de datos?",
+        "opciones": {
+            "A": "PDO",
+            "B": "MySQLi",
+            "C": "mysqli",
+            "D": "sqlite3"
+        },
+        "respuesta": "A",
+        "explicacion": "El paquete PDO (PHP Data Objects) es un modelo de acceso a la base de datos que permite interactuar con diferentes bases de datos de manera uniforme.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es el nombre principal del paquete de PHP para conectar a una base de datos?",
+        "opciones": {
+            "A": "PDO",
+            "B": "MySQLi",
+            "C": "mysqli",
+            "D": "sqlite3"
+        },
+        "respuesta": "A",
+        "explicacion": "El paquete PDO (PHP Data Objects) es un modelo de acceso a la base de datos que permite interactuar con diferentes bases de datos de manera uniforme.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cómo configurar la conexión a una base de datos SQL Server utilizando PDO?",
+        "opciones": {
+            "A": "Utilizar el método $conn->connect()",
+            "B": "Utilizar el método $conn->query()",
+            "C": "Utilizar el método $conn->exec()",
+            "D": "Utilizar el método $conn->close()"
+        },
+        "respuesta": "A",
+        "explicacion": "La conexión a la base de datos se configura utilizando el método connect(), que acepta una cadena de conexión.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cómo obtener los resultados de una consulta SQL utilizando PDO?",
+        "opciones": {
+            "A": "Utilizar el método $conn->query()",
+            "B": "Utilizar el método $conn->execute()",
+            "C": "Utilizar el método $conn->fetchAll()",
+            "D": "No utilizar el método fetchAll()"
+        },
+        "respuesta": "C",
+        "explicacion": "Los resultados de una consulta SQL se pueden obtener utilizando el método fetchAll(), que devuelve un arreglo de resultados.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la forma más eficiente de conectar a una base de datos utilizando PDO?",
+        "opciones": {
+            "A": "La función 'exec' en PDO",
+            "B": "La función 'query' en PDO",
+            "C": "La función 'prepare' en PDO",
+            "D": "Ninguna de las anteriores opciones"
+        },
+        "respuesta": "C",
+        "explicacion": "La respuesta correcta es C, ya que la función 'prepare' es especialmente eficiente para conectar a una base de datos utilizando PDO. La función 'exec' también es utilizada, pero se utiliza más cuando se necesita ejecutar una consulta SQL completa.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de utilizar PDO en una conexión a Base de Datos?",
+        "opciones": {
+            "A": "Crear una base de datos",
+            "B": "Realizar consultas SQL",
+            "C": "Manejar archivos de archivo",
+            "D": "Comunica con aplicaciones móviles"
+        },
+        "respuesta": "B",
+        "explicacion": "La función principal de utilizar PDO es crear una conexión a Base de Datos, lo que permite realizar consultas SQL y manipular los datos de manera independiente.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la opción correcta para establecer una conexión a la base de datos utilizando PDO?",
+        "opciones": {
+            "A": "PDO",
+            "B": "mysqli",
+            "C": "mysql_query",
+            "D": "pdo"
+        },
+        "respuesta": "A",
+        "explicacion": "La opción correcta para establecer una conexión a la base de datos utilizando PDO es PDO, ya que es la forma más moderna y segura de interactuar con las bases de datos.",
+        "dificultad": "dificil"
+    }
+]

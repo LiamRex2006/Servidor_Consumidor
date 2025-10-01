@@ -1,0 +1,123 @@
+[
+  {
+    "pregunta": "¿Qué tipo de condición se utiliza para expresar una condición falsa en JavaScript?",
+    "opciones": {
+      "A": "Variable booleana",
+      "B": "Función creada en el futuro",
+      "C": "Se utiliza como resultado de un operador",
+      "D": "Función creada con un parámetro booleano"
+    },
+    "respuesta": "C",
+    "explicacion": "La expresión condicional es un tipo de condición que se puede utilizar para dar respuesta a una acción si se cumple una o más condiciones.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Cuál es el uso común de la función `if` en JavaScript?",
+    "opciones": {
+      "A": "Crear un bucle",
+      "B": "Evaluar una condición falsa",
+      "C": "Creación de un objeto",
+      "D": "Llamada a una función"
+    },
+    "respuesta": "B",
+    "explicacion": "La función `if` es utilizada para evaluar una condición y tomar acción si se cumple, o para ejecutar código si no lo hace.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cómo se puede crear una condición que sea falsa utilizando la condición de igualdad?",
+    "opciones": {
+      "A": "El operador `===`",
+      "B": "La función `!==`",
+      "C": "El operador `==`",
+      "D": "La condición de igualidad no tiene sentido en este contexto"
+    },
+    "respuesta": "A",
+    "explicacion": "La condición de igualdad es falsa cuando se cumple la segunda variable, lo que significa que se puede crear una condición falsa utilizando el operador `===`.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué tipo de condición se utiliza para expresar una condición verdadera en JavaScript?",
+    "opciones": {
+      "A": "Variable booleana",
+      "B": "Función creada en el futuro",
+      "C": "Se utiliza como resultado de un operador",
+      "D": "Se puede utilizar con cualquier valor",
+      "E": "No hay ninguna forma de expresar una condición verdadera"
+    },
+    "respuesta": "A",
+    "explicacion": "La condición verdadera es equivalente a la variable booleana `true`.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Cuál es el uso común de la función `switch` en JavaScript?",
+    "opciones": {
+      "A": "Crear un bucle",
+      "B": "Evaluar una condición falsa",
+      "C": "Creación de un objeto",
+      "D": "Llamada a una función"
+    },
+    "respuesta": "A",
+    "explicacion": "La función `switch` es utilizada para cambiar el valor de una variable según la asignatura del parámetro, lo que permite realizar operaciones dependiendo de diferentes condiciones.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Cuál es la sintaxis básica para una condición en JavaScript?",
+    "opciones": {
+      "A": "if (expression) return statement",
+      "B": "else if expression then statement",
+      "C": "return true; else false;",
+      "D": "console.log('Condición incorrecta');"
+    },
+    "respuesta": "A",
+    "explicacion": "Una condición en JavaScript es una expresión que se evalúa como verdadera o falsa. La sintaxis básica para una condición es utilizar el operador de igualdad `==` y la función `if`. Por ejemplo: `if (x > 5) { console.log('x es mayor que 5'); }`.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué es un bucle en JavaScript?",
+    "opciones": {
+      "A": "Una instrucción de control que se ejecuta una cantidad determinada de veces",
+      "B": "Una función que toma argumentos y los devuelve",
+      "C": "Un bloque de código que se ejecuta cuando se realice una operación específica",
+      "D": "Un objeto que contiene información sobre un individuo"
+    },
+    "respuesta": "A",
+    "explicacion": "Un bucle en JavaScript es un bloque de código que se ejecuta una cantidad determinada de veces. Por ejemplo: `while (x > 5) { console.log('x es mayor que 5'); x++; }`.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Cuál es la sintaxis básica para evaluar condicional en JavaScript?",
+    "opciones": {
+      "A": "if (a) return b;",
+      "B": "if (!a) return c;",
+      "C": "if (a && !b) return d;",
+      "D": "else { e = f; }"
+    },
+    "respuesta": "D",
+    "explicacion": "Para evaluar condicionales en JavaScript, se utiliza la sintaxis if con dos condiciones o la sintaxis else if para evaluar condicionales más complejos.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Cómo se evalúa el valor de una variable condicional en JavaScript?",
+    "opciones": {
+      "A": "El valor está definido cuando la condición es verdadera.",
+      "B": "El valor está definido cuando la condición es falsa.",
+      "C": "El valor depende del resultado de la condición.",
+      "D": "El valor se calcula automáticamente en el lugar de uso."
+    },
+    "respuesta": "A",
+    "explicacion": "En JavaScript, el valor de una variable condicional es definido cuando la condición es verdadera. Si la condición es falsa, el valor no está definido.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Cuál es el resultado de la siguiente expresión?",
+    "opciones": {
+      "A": "1 + 2",
+      "B": "3 - 4",
+      "C": "5 * 6",
+      "D": "7 / 8"
+    },
+    "respuesta": "A",
+    "explicacion": "La expresión resulta en 9.",
+    "dificultad": "facil"
+  }
+]

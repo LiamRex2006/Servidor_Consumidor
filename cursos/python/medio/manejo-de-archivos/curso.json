@@ -1,0 +1,42 @@
+{
+  "tema": "python",
+  "subtema": "Manejo de Archivos",
+  "dificultad": "medio",
+  "contenido": {
+    "introduccion": "\n\nEstructura de archivos en Python es fundamental para organizar y manipular información. En este curso, exploraremos los conceptos básicos y prácticos de manejo de archivos.",
+    "conceptos_clave": [
+      "importar bibliotecas",
+      " crear directorios",
+      "reorganizar contenido"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "\n\nfrom os import mkdir, walk\nimport os\n# Crea un nuevo directorio llamado ejemplo",
+        "explicacion": "\nCrear un nuevo directorio es una función de la biblioteca os. Esto crea un nuevo directorio llamado 'ejemplo'.",
+        "tipo_de_archivo": "Directorio"
+      },
+      {
+        "codigo": "\n\nfrom os import walk, rmdir\nimport os\n# Crea el directorio ejemplo y luego elimina todo que esté dentro de él",
+        "explicacion": "\nCrear y eliminar un directorio es una función de la biblioteca os. Esto crea el directorio 'ejemplo' y luego elimina todo que esté dentro de él.",
+        "tipo_de_archivo": "Directorio"
+      }
+    ],
+    "errores_comunes": [
+      "separar comillas",
+      "código incorrecto de archivo"
+    ],
+    "buenas_practicas": [
+      "pedir permisos antes de escribir archivos",
+      "verificar el tipo de archivo creado"
+    ],
+    "aplicaciones": [
+      "Crear directorios para proyectos",
+      "Reorganizar contenido para mejorar la organización de los datos"
+    ],
+    "ejemplos_extra_texto": [
+      "\n\nEl modo 'a' de escribir permite escribir hasta el final del archivo.\n El modo 'w' para crear un nuevo archivo se utiliza cuando no se busca el archivo existente.",
+      "\n\nLa función 'os.path.join()' permite concatenar directorios y archivos en Python. Esto puede ser muy útil para organizar información de manera lógica.",
+      "\n\nLos módulos 'shutil' y 'io' permiten manipular archivos y otros tipos de datos.\n Estos módulos son muy útiles cuando necesitas transferir datos entre dispositivos."
+    ]
+  }
+}

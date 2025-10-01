@@ -1,0 +1,34 @@
+{
+  "tema": "python",
+  "subtema": "Funciones y Alcance",
+  "dificultad": "medio",
+  "contenido": {
+    "introduccion": "\n\ntener en cuenta que las funciones son una herramienta poderosa de programación en Python.\n\nLas funciones permiten escribir código más conciso y organizado.",
+    "conceptos_clave": [
+      "Funciones definidas dentro del escopo de la variable global",
+      "Funciones definidas usando def"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "// Importando las bibliotecas necesarias.\nimport math\nprint(math.sqrt(2))"
+      },
+      {
+        "codigo": "// Definiendo una función personalizada.\ndef suma(a, b):\n  return a + b\nprint(suma(5, 3))"
+      }
+    ],
+    "errores_comunes": [
+      "- No definir un nombre de función con múltiples palabras"
+    ],
+    "buenas_practicas": [
+      "- Utilizar las funciones para escribir código más conciso y menos redundante"
+    ],
+    "aplicaciones": [
+      "Llamer a otras funciones",
+      "Realizar cálculos complejos utilizando funciones"
+    ],
+    "ejemplos_extra_texto": [
+      "\\n\\tEl uso de las funciones en la programación es muy útil para\n\\tllevar código repetitivo y escribir código más eficiente.",
+      "\n\\tPor ejemplo, podemos definir una función llamada \"recorrer Archivos\" que\ngiremos un directorio de archivos con while loop.\n"
+    ]
+  }
+}

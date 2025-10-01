@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Cuál es la diferencia clave entre la promesa y el uso de async/await en JavaScript?",
+        "opciones": {
+            "A": "La promesa se utiliza para gestionar la lógica de negocio, mientras que el uso de async/await se centra en la sincronía.",
+            "B": "El uso de async/await permite desplazar la lógica de ejecución a la línea de comandos, mientras que la promesa es una estructura más alta que requiere un bucle.",
+            "C": "La promesa es más ligera y flexible que el uso de async/await, lo que la hace ideal para proyectos pequeños o dinámicos.",
+            "D": "El uso de async/await es más potente y eficiente que la promesa, lo que puede mejorar significativamente la velocidad del código."
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A. La promesa se utiliza para gestionar la lógica de negocio, mientras que el uso de async/await se centra en la sincronía.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre los eventos 'resolve' y 'reject' en JavaScript?",
+        "opciones": {
+            "A": "Los eventos 'resolve' se utilizan para comunicar un resultado exitoso a una llamada asincrona.",
+            "B": "Los eventos 'reject' se utilizan para comunicar un error dentro de una llamada asincrona.",
+            "C": "Los eventos 'resolve' se utilizan para enviar información adicional al cliente después de la respuesta del servidor.",
+            "D": "Los eventos 'reject' se utilizan para cancelar una llamada asincrona."
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A. Los eventos 'resolve' y 'reject' son utilizados para comunicar resultados exitosos y errores dentro de llamadas asincronas, respectivamente.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia clave entre un bloque de código asincrónico (`async/await`) y una función sin símbol de llamada (`callback`)?",
+        "opciones": {
+            "A": "Un bloque de código asincrónico (`async/await`) es más eficiente en términos de tiempo, mientras que una función sin símbol de llamada (`callback`) puede ser menos seguro y requerir más codigos.",
+            "B": "Una función sin símbol de llamada (`callback`) es más flexible y fácil de utilizar, mientras que un bloque de código asincrónico (`async/await`) requiere más conocimientos técnicos y podría ser más difícil de entender para ciertos usuarios.",
+            "C": "Un bloque de código asincrónico (`async/await`) tiene una mejor integración con los frameworks como Node.js, mientras que una función sin símbol de llamada (`callback`) es más compatible con otros entornos de desarrollo.",
+            "D": "Una función sin símbol de llamada (`callback`) es más adecuada para aplicaciones que requieren un alto nivel de control sobre la programación, mientras que un bloque de código asincrónico (`async/await`) es más ideal para aplicaciones con una mayor flexibilidad y escalabilidad."
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A. Un bloque de código asincrónico (`async/await`) se ejecuta en paralelo, mientras que una función sin símbol de llamada (`callback`) requiere un bloque de ejecución separado.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre los métodos `.then()` y `async/await` en JavaScript?",
+        "opciones": {
+            "A": "Ambos métodos se utilizan para ejecutar una llamada a un método o función que devuelve una promesa.",
+            "B": "Con `.then()`, se puede manejar el estado de la respuesta de una solicitud HTTP mientras se procesa otra tarea, mientras que con `async/await`, se procesa una tarea en bloque antes de obtener la respuesta de una solicitud HTTP.",
+            "C": "Con `.then()` se utilizan para ejecutar una llamada a un método o función después de que la solicitud haya sido realizada, mientras que con `async/await`, se utiliza para realizar la solicitud y luego procesar la respuesta.",
+            "D": "Ambos métodos pueden ser utilizados para manejar respuestas de solicitudes HTTP."
+        },
+        "respuesta": "B",
+        "explicacion": "Con `.then()`, se puede manejar el estado de la respuesta de una solicitud HTTP mientras se procesa otra tarea, mientras que con `async/await`, se procesa una tarea en bloque antes de obtener la respuesta de una solicitud HTTP.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre un callback y una promesa en JavaScript?",
+        "opciones": {
+            "A": "Una promesa es un objeto que representa un estado de pending, mientras que un callback es una función que se ejecuta cuando la promesa resolve",
+            "B": "Una promesa es similar a un callback, pero tiene más características y funcionalidades",
+            "C": "Un callback es una función que se ejecuta automáticamente cuando la promesa se resuelve, mientras que una promesa es un objeto que requiere ser resuelto",
+            "D": "Ambas opciones son correctas"
+        },
+        "respuesta": "B",
+        "explicacion": "Una promesa es un objeto que representa un estado de pending, mientras que un callback es una función que se ejecuta cuando la promesa resolve. Una diferencia clave entre ambas es que una promesa tiene más características y funcionalidades, como el manejo de errores y la resolución de excepciones.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la forma principal de implementar asincronía en JavaScript?",
+        "opciones": {
+            "A": "Utilizar callbacks",
+            "B": "Crear un bloque de código que se ejecuta secuencialmente",
+            "C": "Usar Promesas o Async/Await para asegurarse de que el resultado esté disponible antes de continuar con la siguiente tarea",
+            "D": "Usar eventos y listeners"
+        },
+        "respuesta": "C",
+        "explicacion": "La respuesta correcta es C. Asincronía en JavaScript se refiere a la capacidad de ejecutar código sin bloquear el flujo principal del programa, utilizando técnicas como Promesas o Async/Await para asegurarse de que el resultado esté disponible antes de continuar con la siguiente tarea.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre una función asíncrona y una función síncrona en JavaScript?",
+        "opciones": {
+            "A": "Una función asíncrona se ejecuta de manera paralela con otras funciones, mientras que una función síncrona se ejecuta de manera secundaria",
+            "B": "Una función asíncrona devuelve valores en lugar de hacer cambios inmediatos a la variable, mientras que una función síncrona realiza cambios inmediatos a la variable",
+            "C": "Una función asíncrona utiliza el método `Promise` para manejar la asincronicidad, mientras que una función síncrona utiliza la lógica de programación tradicional",
+            "D": "Una función asíncrona es más rápida y eficiente en términos de recursos, mientras que una función síncrona es más lenta y requiere más recursos"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es la A. Una función asíncrona se ejecuta de manera paralela con otras funciones, mientras que una función síncrona se ejecuta de manera secundaria.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la forma principal de implementar asincronía en JavaScript?",
+        "opciones": {
+            "A": "Usando callbacks",
+            "B": "Usando Promises",
+            "C": "Usando async/await",
+            "D": "No hay una forma directa"
+        },
+        "respuesta": "B",
+        "explicacion": "{\"Respuesta correcta: B. Usar un Promise es una forma elegante de manejar asincronía en JavaScript, ya que permite crear una promesa y luego resolverla cuando esté lista.\"}",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre Promesas y Async/Await en JavaScript?",
+        "opciones": {
+            "A": "Promesas se utilizan para manejar errores de forma asincrona",
+            "B": "Async/Await se utiliza para crear promises asíncronas, pero no está relacionado con la diferencia entre Promesas y Async/Await",
+            "C": "Ambas Promesas y Async/Await están diseñadas para manejar asincronicamente los datos del servidor",
+            "D": "Promesas se utilizan principalmente para manejar errores de forma asincrona, mientras que Async/Await se utiliza principalmente para crear promises asíncronas"
+        },
+        "respuesta": "D",
+        "explicacion": "La respuesta correcta es D. Ambas Promesas y Async/Await están diseñadas para manejar asincronicamente los datos del servidor. La diferencia clave entre las dos opciones es que Promesas se utilizan principalmente para manejar errores de forma asincrona, mientras que Async/Await se utiliza principalmente para crear promises asíncronas.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia clave entre un callback y una promesa en JavaScript?",
+        "opciones": {
+            "A": "Un callback es un método de llamada a un objeto que se invoca cuando se cumple una acción específica.",
+            "B": "Una promesa es una forma de manejar el estado de una operación compleja en JavaScript.",
+            "C": "Un callback es similar a una función o una tarea que se ejecuta cuando se cumple una acción específica.",
+            "D": "Una promesa es como un objeto que contiene la información sobre si la operación ha sido realizada o no."
+        },
+        "respuesta": "B",
+        "explicacion": "En JavaScript, una promesa representa el estado de una tarea compleja. En cambio, un callback es una función que se ejecuta cuando se cumple una acción específica. Esto significa que una promesa puede ser considerada como un resultado o una respuesta a otra operación, mientras que un callback es una tarea independiente que no tiene relación con la operación principal.",
+        "dificultad": "dificil"
+    }
+]

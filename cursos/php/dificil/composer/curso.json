@@ -1,0 +1,50 @@
+{
+  "tema": "php",
+  "subtema": "Composer",
+  "dificultad": "dificil",
+  "contenido": {
+    "introduccion": "\\n\n            Composer es una herramienta de gestión de paquetes para PHP que permite instalar, actualizar y mantener los paquetes necesario para el desarrollo web. Es una herramienta muy útil para proyectos pequeños y grandes.",
+    "conceptos_clave": [
+      "Instalación de Composer",
+      "Verificación de la versión de Composer"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "\\n\n            composer require doctrine/dbal:~2.13.0-1  # Instala la biblioteca doctrine/dbal necesaria para el desarrollo de aplicaciones basadas en arquitecturas de objetos.",
+        "explicacion": "\\n\n            Esto instala la biblioteca doctrine/dbal, que es una herramienta muy útil para el desarrollo de aplicaciones que requieren la gestión de bases de datos de manera eficiente."
+      },
+      {
+        "codigo": "\\n\n            composer require fiddle/fiddle:~1.0.2  # Instala la biblioteca fiddle/fiddle necesaria para el desarrollo de aplicaciones que requieren la creación y manipulación de documentos JSON.",
+        "explicacion": "\\n\n            Esto instala la biblioteca fiddle/fiddle, que es una herramienta muy útil para crear y manipular documentos JSON."
+      }
+    ],
+    "errores_comunes": [
+      {
+        "error1": "\\n\n                    El comando composer requires a valid version string.",
+        "error2": "\\n\n                    Un problema con la configuración de Composer se produjo.",
+        "mensaje": "Debes instalar el paquete correcto para resolver este error."
+      }
+    ],
+    "buenas_practicas": [
+      {
+        "practica1": "\\n\n            Es importante utilizar Composer en todos los proyectos para asegurarte de que tengas todas las bibliotecas necesarias instaladas.",
+        "mensaje": "Asegúrate de instalar todos los paquetes correctos antes de empezar a trabajar con un nuevo proyecto."
+      }
+    ],
+    "aplicaciones": [
+      {
+        "aplicacion 1": "\\n\n            Es una aplicación web que utiliza el framework Symfony.",
+        "mensaje": "Esta aplicación es una ejemplo de cómo usar Composer para instalar y mantener los paquetes necesarios para el desarrollo web con Symfony."
+      },
+      {
+        "aplicacion 2": "\\n\n            Es un sistema de gestión de datos que utiliza la base de datos MySQL.",
+        "mensaje": "Este sistema es otro ejemplo de cómo utilizar Composer para asegurarte de tener todas las bibliotecas necesarias instaladas y configuradas correctamente."
+      }
+    ],
+    "ejemplos_extra_texto": [
+      "18 // 5 = 3  (división entera en Python)",
+      "7 % 2 = 1  (módulo, resto de la división)",
+      "type(\"Hola\") = str  (tipo de dato string)"
+    ]
+  }
+}

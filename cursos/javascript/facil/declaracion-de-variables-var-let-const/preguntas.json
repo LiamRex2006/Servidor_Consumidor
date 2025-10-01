@@ -1,0 +1,122 @@
+[
+  {
+    "pregunta": "¿Qué es una variable en JavaScript?",
+    "opciones": {
+      "A": "Una variable es un nombre que se utiliza para acceder a un valor almacenado en el escenario del programa.",
+      "B": "Una variable es el resultado de la ejecución de una expresión.",
+      "C": "Una variable es un atributo de un objeto.",
+      "D": "Una variable es un bloque de código que se ejecuta automáticamente."
+    },
+    "respuesta": "A",
+    "explicacion": "El nombre y la asignación de una variable en JavaScript.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Cómo declarar y utilizar una variable en JavaScript?",
+    "opciones": {
+      "A": "var varname = valor",
+      "B": "let letname = valor; const constname = valor;",
+      "C": "var varname =",
+      "D": "const constname = {}"
+    },
+    "respuesta": "A",
+    "explicacion": "La forma de declarar y utilizar variables en JavaScript.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Por qué debemos utilizar la palabra reservada 'let' o 'const' para declarar variables?",
+    "opciones": {
+      "A": "Para evitar errores de type casting",
+      "B": "Para mejorar la legibilidad y mantener la organización del código.",
+      "C": "Para evitar conflictos con otros nombres ya existentes en el escenario.",
+      "D": "Para garantizar que las variables sean lecturas únicas"
+    },
+    "respuesta": "A",
+    "explicacion": "El papel de 'let' y 'const' en JavaScript.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Cuál es el uso recomendado para declarar variables en una función en JavaScript?",
+    "opciones": {
+      "A": "var varname = valor",
+      "B": "let letname = valor; const constname = valor;",
+      "C": "var varname =",
+      "D": "const constname = {}"
+    },
+    "respuesta": "B",
+    "explicacion": "La forma de declarar variables en una función.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Cómo verificar si una variable está definida en JavaScript?",
+    "opciones": {
+      "A": "var varname; if (varname) console.log('¡La variable es definida!');",
+      "B": "let letname = undefined; if (letname) console.log('¡La variable es definida!');",
+      "C": "const constname = 0; if (constname) console.log('¡La variable es definida!');",
+      "D": "var varname = 1; if (varname) console.log('¡La variable es definida!')"
+    },
+    "respuesta": "A",
+    "explicacion": "El método para verificar la definición de una variable en JavaScript.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Qué tipo de variable es en JavaScript?",
+    "opciones": {
+      "A": "global",
+      "B": "local",
+      "C": "regional",
+      "D": "no definida"
+    },
+    "respuesta": "B",
+    "explicacion": "En JavaScript, se pueden asignar diferentes tipos de variables a cada elemento.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Cómo hacer que una variable sea constante en JavaScript?",
+    "opciones": {
+      "A": "usando =",
+      "B": "const",
+      "C": "let",
+      "D": "var"
+    },
+    "respuesta": "B",
+    "explicacion": "Usar el símbolo const para declarar una variable como const.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Cuál es la diferencia entre var y let en JavaScript?",
+    "opciones": {
+      "A": "var es utilizada para declarar variables globales",
+      "B": "let es utilizada para declarar variables locales",
+      "C": "var es utilizada para declarar variables locales y globales",
+      "D": "Var es utilizado en lugar de var"
+    },
+    "respuesta": "A",
+    "explicacion": "El valor de la variable está determinado por el bloque donde se declara.",
+    "dificultad": "facil"
+  },
+  {
+    "pregunta": "¿Por qué no podemos asignar un valor a una variable const en JavaScript?",
+    "opciones": {
+      "A": "Es necesario utilizar los operadores de asignación",
+      "B": "Se puede usar const como variable local",
+      "C": "Se puede reutilizar el mismo valor",
+      "D": "No se puede asignar un valor adicional"
+    },
+    "respuesta": "B",
+    "explicacion": "Se utiliza para declarar variables no modificables.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cuál es la diferencia entre `let` y `const` en JavaScript?",
+    "opciones": {
+      "A": "el primer parámetro debe estar definido dentro del bloque en el que se utiliza",
+      "B": "el segundo parámetro está definido por definición de variables, no por declaración",
+      "C": "ambas variables son reemplazables",
+      "D": "no puede ser reutilizado"
+    },
+    "respuesta": "A",
+    "explicacion": "En JavaScript, `let` y `const` son tipos de variables que se pueden utilizar dentro de un bloque. El primero requiere una definición dentro del bloque en el que se utiliza, mientras que el segundo no. Esto permite a los programadores definir variables con valor dinámico",
+    "dificultad": "facil"
+  }
+]

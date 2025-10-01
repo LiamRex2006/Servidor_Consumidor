@@ -1,0 +1,36 @@
+{
+  "tema": "php",
+  "subtema": "Arrays Simples",
+  "dificultad": "facil",
+  "contenido": {
+    "introduccion": "\\n El array es un recibo de datos que se puede manipular con PHP \\n y puedes acceder a sus elementos de manera segura\\n \\n Para trabajar con arrays, debes utilizar la función \\\\",
+    "conceptos_clave": [
+      "Definición de un array",
+      "Acceso a los elementos del array"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "\\n array $array = [1, 2, 3]; print_r($array);"
+      },
+      {
+        "codigo": "\\n $array = [4, 5, 6]; echo $array[0] . ' ' . $array[1] . ' ' . $array[2];"
+      }
+    ],
+    "errores_comunes": [
+      "Error de sintaxis",
+      "Errore de tipo"
+    ],
+    "buenas_practicas": [
+      "Crear arrays para almacenar datos",
+      "Usar array_filter para filtrar datos"
+    ],
+    "aplicaciones": [
+      "Crear un sistema de gestión de datos",
+      "Almacenar y recuperar datos en un archivo externo"
+    ],
+    "ejemplos_extra_texto": [
+      "\n\\n Puedes utilizar funciones de PHP como array_map, array_filter y sort para manipular tus arrays \\n e incluso acceder a los elementos por posición o clave",
+      "\\n\\n Por ejemplo, puedes crear un array con valores aleatorios y luego filtrar o ordenar los elementos \\n de manera que te quede lo siguiente: \\n $array = [1, 2, 3, 4, 5]; $array_filtrado = array_filter($array, 'is_int'); echo print_r($array_filtrado);"
+    ]
+  }
+}

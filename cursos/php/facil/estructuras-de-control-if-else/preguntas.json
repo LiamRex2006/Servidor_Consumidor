@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Qué tipo de condición se utiliza para determinar el estado inicial en un control if?",
+        "opciones": {
+            "A": " Condición igual",
+            "B": " Condición diferente a cero",
+            "C": " Condición falsa",
+            "D": " Nula"
+        },
+        "respuesta": "A",
+        "explicacion": "La condición de igualidad.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es el propósito principal del control if?",
+        "opciones": {
+            "A": "Realizar una acción si es verdadero",
+            "B": "Realizar una acción si es falso",
+            "C": "Validar la condición antes de tomar una decisión",
+            "D": "No tener un estado inicial"
+        },
+        "respuesta": "A",
+        "explicacion": "El control if.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es el valor por defecto de la variable $var en un bloque if?",
+        "opciones": {
+            "A": "NULL",
+            "B": "NO SE PUEDE OBLIGAR",
+            "C": "NO SE PUEDE OBLIGAR",
+            "D": "$var"
+        },
+        "respuesta": "B",
+        "explicacion": "El valor por defecto de la variable $var es NO SE PUEDE OBLIGAR.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué debe hacer el bloque if para cumplir con un requisito de seguridad en PHP?",
+        "opciones": {
+            "A": "Solo si el usuario es un administrador",
+            "B": "Solo si el usuario tiene la autorización necesaria",
+            "C": "Solo si es una cadena válida",
+            "D": "$var"
+        },
+        "respuesta": "B",
+        "explicacion": "El bloque if debe ser ambiguo para cumplir con un requisito de seguridad en PHP.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la forma correcta para condicionar el código PHP utilizando 'if'?",
+        "opciones": {
+            "A": "Una condición válida",
+            "B": "El valor del parámetro",
+            "C": "La función de evaluación condicional",
+            "D": "Una estructura de control básica"
+        },
+        "respuesta": "A",
+        "explicacion": "Si bien el valor del parámetro no es la forma correcta para condicionar el código PHP, los valores de parámetros y la función de evaluación condicional pueden ser utilizados. La opción D está incorrecta ya que una estructura de control básica como if no es común en este contexto.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Por qué se utiliza el 'else' en PHP?",
+        "opciones": {
+            "A": "Para agregar otra condición al bloque de código",
+            "B": "Para completar la estructura de control básica",
+            "C": "Para reemplazar una condición por un bloque de código",
+            "D": "Para cancelar el bloque de código"
+        },
+        "respuesta": "A",
+        "explicacion": "El 'else' se utiliza para agregar otra condición al bloque de código. La opción B está incorrecta ya que completar la estructura de control básica es lo mismo que reemplazar una condición por un bloque de código.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia clave entre las variables const y let en PHP?",
+        "opciones": {
+            "A": "variables const",
+            "B": "Variables letricas",
+            "C": "Variables funciones",
+            "D": "No se pueden utilizar con control de lógica"
+        },
+        "respuesta": "A",
+        "explicacion": "En PHP, variables const tienen un valor fijo y no se pueden cambiar durante el ejecución del programa.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la sintaxis para crear una función en PHP?",
+        "opciones": {
+            "A": "require_once",
+            "B": "function {",
+            "C": "function myFunction(",
+            "D": "def myFunction"
+        },
+        "respuesta": "B",
+        "explicacion": "La sintaxis correcta es `function nombre de la función { ... }`.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué es el tipo de condición en PHP que se utiliza para dar instrucciones a la función \"if\"?",
+        "opciones": {
+            "A": "condicionales si",
+            "B": "condicionales no",
+            "C": "condicionales si y else",
+            "D": "condicionales si o else"
+        },
+        "respuesta": "A",
+        "explicacion": "Esta condición se utiliza para dar instrucciones a la función \"if\".",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre un if y una condición? ¿Qué se utiliza para verificar si un valor es verdadero o falso?",
+        "opciones": {
+            "A": "Una condición que verifica si un valor es verdadero.",
+            "B": "Un if, que se utiliza para realizar acciones dependiendo de la condición.",
+            "C": "Un condicional, que se utiliza para verificar si un valor es verdadero o falso.",
+            "D": "No hay diferencia entre un if y una condición."
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es 'B'. Un if es una estructura de control que verifica si un valor es verdadero, mientras que una condición es una expresión lógica que se utiliza para determinar si un valor debe ser verdadero o falso.",
+        "dificultad": "facil"
+    }
+]

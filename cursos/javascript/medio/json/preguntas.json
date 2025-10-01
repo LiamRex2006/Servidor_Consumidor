@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Qué es un objeto en JavaScript?",
+        "opciones": {
+            "A": "Un objeto es una estructura de datos en el que los valores son asociados a keys.",
+            "B": "Un objeto es una representación lógica del contenido.",
+            "C": "Un objeto es solo una estructura de datos dinámico.",
+            "D": "Un objeto es un tipo de variable."
+        },
+        "respuesta": "A",
+        "explicacion": "El objeto en JavaScript es una representación lógica del contenido. Una propiedad y un valor se asocian, y el valor puede ser una otra propiedad o un valor literal.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Por qué usar objetos de objetos en JavaScript?",
+        "opciones": {
+            "A": "Para organizar grandes cantidades de datos.",
+            "B": "Para hacer que la programación sea más sencilla y manejable.",
+            "C": "Para mejorar la legibilidad del código.",
+            "D": "Porque es más seguro."
+        },
+        "respuesta": "A",
+        "explicacion": "Los objetos de objetos en JavaScript permiten organizar grandes cantidades de datos de manera jerárquica, lo que facilita la manipulación y el acceso a los datos.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Qué es un tipo de objeto dinámico en JavaScript?",
+        "opciones": {
+            "A": "Un objeto establecido",
+            "B": "Un objeto dinámico",
+            "C": "Un objeto con propiedades y valores fijos",
+            "D": "Un objeto que se puede cambiar a partir del código."
+        },
+        "respuesta": "B",
+        "explicacion": "Un objeto dinámico en JavaScript es un tipo de objeto que se puede crear y modificar después de su creación.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo puedo crear un objeto dinámico en JavaScript?",
+        "opciones": {
+            "A": "Usando la función `new`",
+            "B": "Usando el constructor de objeto",
+            "C": "Usando la sintaxis de objeto closures",
+            "D": "Usando la sintaxis de objeto prototipos."
+        },
+        "respuesta": "A",
+        "explicacion": "Puedes crear un objeto dinámico en JavaScript usando la función `new` o el constructor de objeto.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Por qué es importante utilizar objetos dinámicos en JavaScript?",
+        "opciones": {
+            "A": "Para mejorar la legibilidad del código",
+            "B": "Para hacer que la programación sea más eficiente",
+            "C": "Para crear estructuras de datos complejas",
+            "D": "Porque es necesario para trabajar con APIs."
+        },
+        "respuesta": "A",
+        "explicacion": "Los objetos dinámicos en JavaScript permiten crear estructuras de datos complejas y mejorar la legibilidad del código.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Qué tipo de objeto es?",
+        "opciones": {
+            "A": "clave",
+            "B": "valor",
+            "C": "objeto",
+            "D": "array"
+        },
+        "respuesta": "A",
+        "explicacion": "Un objeto es un grupo de atributos y valores que se almacenan en una variable.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Por qué no puede ser creado como un array?",
+        "opciones": {
+            "A": "de claves",
+            "B": "de valores",
+            "C": "de objetos",
+            "D": "es un objeto"
+        },
+        "respuesta": "A",
+        "explicacion": "Debido a que los objetos son definidos por la presencia de atributos, no se pueden crear como arrays.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la sintaxis básica para crear un objeto en JavaScript?",
+        "opciones": {
+            "A": "objeto literal",
+            "B": "programa condicional",
+            "C": "función",
+            "D": "encabezado"
+        },
+        "respuesta": "A",
+        "explicacion": "Un objeto es una estructura de datos que puede contener valores de diferentes tipos. En JavaScript, se crea utilizando la sintaxis básica {nombre del objeto: valor1; nombre del objeto: valor2; ...}",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo se puede mostrar un array en pantalla?",
+        "opciones": {
+            "A": "mostrarlo como una cadena",
+            "B": "mostrarlo como un número",
+            "C": "mostrarlo como un objeto",
+            "D": "no mostrarlo"
+        },
+        "respuesta": "C",
+        "explicacion": "En JavaScript, se puede mostrar un array utilizando la función Array.prototype.forEach o la propiedad 'length' de la variable array.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la forma correcta de escribir un objeto en JSON?",
+        "opciones": {
+            "A": "De forma directa utilizando el método JSON.stringify()",
+            "B": "En formato JSON con el uso de JSON.stringify() y una apertura y cierre especiales para darle a los objetos una estructura similar a las de la hoja de cálculo",
+            "C": "Utilizando la sintaxis de JavaScript en lugar de JSON",
+            "D": "Utilizando un objeto en JavaScript para representar el objeto que quiero enviar"
+        },
+        "respuesta": "A",
+        "explicacion": "La forma correcta es utilizar el método JSON.stringify() para convertir un objeto en JSON. De esta manera, se obtendrá una cadena de texto con el formato adecuado.",
+        "dificultad": "medio"
+    }
+]

@@ -1,0 +1,39 @@
+{
+  "tema": "javascript",
+  "subtema": "Prototipos",
+  "dificultad": "dificil",
+  "contenido": {
+    "introduccion": "\nEscribir un prototipo en JavaScript implica definir el diseño de una aplicación o servicio.",
+    "conceptos_clave": [
+      "Funciones reutilizables",
+      "Modelo del objeto",
+      "Controlador y vistas"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "function sayHello(name) {\n  return `Hola, ${name}!`;\n}\nsayHello('Juan');\n",
+        "explicacion": "\nEste ejemplo define una función que devuelve un mensaje personalizado."
+      },
+      {
+        "codigo": "class Person {\n  constructor(name, age) {\n    this.name = name;\n    this.age = age;\n  }\n}\nconst person = new Person('Juan', 30);\n",
+        "explicacion": "\nEste ejemplo define un clase para representar a una persona y crea un objeto que se puede utilizar."
+      }
+    ],
+    "errores_comunes": [
+      "Error al crear el prototipo (ya sea, falta de variables o parámetros correctos)",
+      "Problemas con la implementación del protocolo (como errores en los controladores)"
+    ],
+    "buenas_practicas": [
+      "Usar un lenguaje de programación orientado a objetos (OOP) como JavaScript.",
+      "Definir claramente las funciones y el modelo de datos."
+    ],
+    "aplicaciones": [
+      "Crear una aplicación web utilizando React o Angular",
+      "Desarrollar un plugin para una biblioteca externa"
+    ],
+    "ejemplos_extra_texto": [
+      "\n\nEstos ejemplos proporcionan información adicional sobre los conceptos de JavaScript.",
+      "También incluyen soluciones a problemas comunes en el desarrollo de aplicaciones web y móviles."
+    ]
+  }
+}

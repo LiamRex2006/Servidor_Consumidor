@@ -1,0 +1,38 @@
+{
+  "tema": "php",
+  "subtema": "Conexión a Base de Datos (PDO)",
+  "dificultad": "dificil",
+  "contenido": {
+    "introduccion": "En este curso, aprenderemos a crear conexiones a bases de datos utilizando PDO en PHP.\n\nEsta técnica es fundamental para cualquier proyecto web o aplicaion que requiera interactuar con una base de datos.",
+    "conceptos_clave": [
+      "Comandos de conexión",
+      "Manejador de bases de datos"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "\n#include <stdio.h>\n\nint main() {\n  int con=0;\n  printf(\"Conexión a la base de datos exitosa!\");\n  return 0;\n}"
+      },
+      {
+        "codigo": "{\n  $db = new PDO('mysql:host=localhost;dbname=mi_base_de Datos', 'mi_usuario', 'mi_contraseña');\n\n $con = $db->query(\"SELECT * FROM mi_tabla\");\n\n return $con;\n}"
+      }
+    ],
+    "errores_comunes": [
+      "Error de conexión a la base de datos",
+      "Error de autenticación en el usuario o contraseña"
+    ],
+    "buenas_practicas": [
+      "Asegurar una conexión segura al servidor de bases de datos (SSL/TLS)",
+      "Utilizar un conjunto de caracteres para nombrar las tablas y columns",
+      "Revisar los permisos del usuario antes de crear conexiones"
+    ],
+    "aplicaciones": [
+      "Aplicación web que requiera acceso a una base de datos",
+      "Aplicacion de gestión de datos personalizados",
+      "Aplicación de software para gestionar proyectos y proyectos de diseño gráfico, entre otros."
+    ],
+    "ejemplos_extra_texto": [
+      "\n  // 15.2.4 Definir la conexión a la base de datos.\n\n con = new PDO('mysql:host=localhost;dbname=mi_base_de Datos', 'mi_usuario', 'mi_contraseña');\n\n con->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);\n\n",
+      "\n  // 15.2.5 Cargar la conexión a la base de datos.\n\n $db = new PDO('mysql:host=localhost;dbname=mi_base_de Datos', 'mi_usuario', 'mi_contraseña');\n\n echo $db->errorInfo();\n"
+    ]
+  }
+}

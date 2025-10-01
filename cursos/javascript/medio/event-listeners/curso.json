@@ -1,0 +1,37 @@
+{
+  "tema": "javascript",
+  "subtema": "Event Listeners",
+  "dificultad": "medio",
+  "contenido": {
+    "introduccion": "\n\nUna lista de eventos es un conjunto de acciones que se realizan cuando ocurre un evento en una interfaz de usuario.\nEs una forma de manejar eventos de manera más personalizada y eficiente.",
+    "conceptos_clave": [
+      "Eventos",
+      "Event Listeners"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "\n// Evento de clic en un botón\nfunction clicBoton() {\n  alert('Clicado!');\n}"
+      },
+      {
+        "codigo": "\n// Evento de blur en un campo de texto\nfunction blurCampo() {\n  alert('Fallo!');\n}"
+      }
+    ],
+    "errores_comunes": [
+      "Event Listener",
+      "Error de evento"
+    ],
+    "buenas_practicas": [
+      "Obtener el objeto Evento de manera correcta",
+      "Usar el método preventDefault() para evitar el comportamiento por defecto"
+    ],
+    "aplicaciones": [
+      "\n\nA aplicaciones web y móviles, los event listeners son fundamentales para darle un sentido de interacción a las interfaces.",
+      "\n\nPueden ser usados para manejar eventos como clics, blur,FocusIn/FocusOut, etc."
+    ],
+    "ejemplos_extra_texto": [
+      "\\n\n    \"Dividir los eventos en categorías. Por ejemplo, la respuesta al clic de un botón, el blur de un campo de texto, o el Focus In/Focus Out de un elemento.",
+      "\n    \"Usar una estructura de categorías para organizar y facilitar el uso de event listeners.",
+      "\n    \"Revisar las reglas de concurrencia para asegurarse que los eventos se manejen correctamente en entornos concurrentes."
+    ]
+  }
+}

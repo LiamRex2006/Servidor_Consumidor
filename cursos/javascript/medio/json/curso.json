@@ -1,0 +1,36 @@
+{
+  "tema": "javascript",
+  "subtema": "JSON",
+  "dificultad": "medio",
+  "contenido": {
+    "introduccion": "\\n\\n\n Una forma de representar datos estructurados en JavaScript es mediante JSON (JavaScript Object Notation). Es una forma estándar para la representación de objetos en el lenguaje.\\n\\n\\nLa primera versión de JSON fue publicada en 1995 por Douglas Crockford, y se convirtió en el estándar para la Representación de Datos Objeto en JavaScript a partir de 2014.",
+    "conceptos_clave": [
+      "Objetos",
+      "Combas"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "const data = {name: 'Juan', edad: 30};"
+      },
+      {
+        "codigo": "let datos = [1, 2, 3]"
+      }
+    ],
+    "errores_comunes": [
+      "\\n\\t El tipo de dato incorrecto.",
+      "\\n\\t La clave no existe en el objeto."
+    ],
+    "buenas_practicas": [
+      "\\n\\t Objetos y combas son fundamentales en la programación JavaScript.",
+      "\\n\\t Es importante mantener los datos organizados y de fácil acceso."
+    ],
+    "aplicaciones": [
+      "La creación de objetos dinámicos para representar datos realistas.",
+      "El uso de combas para almacenar y manipular grandes cantidades de datos."
+    ],
+    "ejemplos_extra_texto": [
+      "\\n\\n\n Una forma de representar datos estructurados en JavaScript es mediante JSON. Es una forma estándar para la representación de objetos en el lenguaje.",
+      "\\n\\n\\nLa primera versión de JSON fue publicada en 1995 por Douglas Crockford, y se convirtió en el estándar para la Representación de Datos Objeto en JavaScript a partir de 2014."
+    ]
+  }
+}

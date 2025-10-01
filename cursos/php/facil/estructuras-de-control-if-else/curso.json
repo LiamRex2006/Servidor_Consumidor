@@ -1,0 +1,38 @@
+{
+  "tema": "php",
+  "subtema": "Estructuras de Control (if, else)",
+  "dificultad": "facil",
+  "contenido": {
+    "introduccion": "Si se ejecuta una instrucción del lenguaje PHP, la variable $var1 y $var2 son fijas.\n\nPor lo tanto, cualquier cosa que diga si o no es igual a True será un valor verdadero.\n\nEn este curso te enseñaremos a usar las estructuras de control (if-else) en PHP para hacer decisiones en nuestras aplicaciones",
+    "conceptos_clave": [
+      "if"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "if ($var1 > 5):\n  echo \"¡El valor de var1 es mayor que 5!\";\n  else:\n    echo \"El valor de var1 no es mayor que 5!\";",
+        "explicacion": "Este código verifica si el valor de $var1 es mayor que 5 y, en ese caso, imprime la frase de ejemplo"
+      },
+      {
+        "codigo": "if ($var2 == 'Hola'):",
+        "explicacion": "Este código verifica si el valor de $var2 es igual a 'Hola'"
+      }
+    ],
+    "errores_comunes": [
+      "división por cero",
+      "Tipo de dato incorrecto"
+    ],
+    "buenas_practicas": [
+      "Usar paréntesis para evitar errores",
+      "Usar una variable local en lugar de la variable global",
+      "Verificar el tipo de dato antes de usarlo"
+    ],
+    "aplicaciones": [
+      "Crear un programa que muestre cuántos números impares hay en un array de números enteros",
+      "Crear un programa que calcule el promedio de tres números enteros"
+    ],
+    "ejemplos_extra_texto": [
+      "\n\nEste es un texto extra. Si se modifica, no debería aparecer.",
+      "\n\nEsto también no debería aparecer."
+    ]
+  }
+}

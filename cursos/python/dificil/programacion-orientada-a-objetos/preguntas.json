@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre la programación orientada a objetos y la programación orientada al objeto?",
+        "opciones": {
+            "A": "La programación orientada al objeto permite la creación de clases y objetos personalizados.",
+            "B": "La programación orientada a objetos permite el manejo de múltiples objetos simultáneamente.",
+            "C": "La programación orientada al objeto es más lenta que la programación orientada a objetos.",
+            "D": "No hay diferencia entre ambas"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A. La programación orientada al objeto permite la creación de clases y objetos personalizados, mientras que la programación orientada a objetos permite el manejo de múltiples objetos simultáneamente.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Qué es un objeto en programación orientada a objetos?",
+        "opciones": {
+            "A": "Un conjunto de variables que se asignan valores para representar objetos reales.",
+            "B": "Una variable que puede tener diferentes tipos de datos.",
+            "C": "Un bloque de código que se ejecuta en un solo momento.",
+            "D": "Un atributo que se aplica a una variable."
+        },
+        "respuesta": "A",
+        "explicacion": "Un objeto es un concepto fundamental en programación orientada a objetos. Es una estructura que se define con atributos y métodos, lo que permite organizar el código de manera lógica y mantenerlo organizado. Por ejemplo, la clase 'Persona' puede tener atributos como nombre e id y métodos como mostrarNombre y calcularSalario.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre la estructura de objetos y la estructura de clases?",
+        "opciones": {
+            "A": "La estructura de objetos se utiliza para representar objetos en el sistema, mientras que la estructura de clases se utiliza para crear un nuevo tipo de objeto",
+            "B": "La estructura de objetos es más flexible que la estructura de clases",
+            "C": "El flujo de ejecución está determinado por la estructura de objetos",
+            "D": "La estructura de clases es más rápida que la estructura de objetos"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A, porque la estructura de objetos se utiliza para representar objetos en el sistema, mientras que la estructura de clases se utiliza para crear un nuevo tipo de objeto. La diferencia principal entre ambas es que la estructura de objetos permite una mayor flexibilidad y capacidad de creación de objetos complejos, mientras que la estructura de clases proporciona una mayor estabilidad y reutilización de código.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es el concepto clave de la programación orientada a objetos en Python?",
+        "opciones": {
+            "A": "La estructura de clases y objetos",
+            "B": "El patrón de diseño Singleton",
+            "C": "La implementación de metodos staticos",
+            "D": "El uso de diccionarios para almacenar datos"
+        },
+        "respuesta": "A",
+        "explicacion": "La programación orientada a objetos en Python se enfoca en la creación de objetos que representan entidades realistas, como personas, vehículos o edificios. Estos objetos pueden tener propiedades y comportamientos para simular su comportamiento real.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la principal ventaja de utilizar Python para programación orientada a objetos?",
+        "opciones": {
+            "A": "Python es ligero y rápido",
+            "B": "Python tiene una gran comunidad de desarrolladores",
+            "C": "Python es un lenguaje de alta nivel",
+            "D": "Python es compatible con múltiples sistemas operativos"
+        },
+        "respuesta": "C",
+        "explicacion": "La respuesta correcta es C porque Python es una de las opciones más populares y ampliamente utilizadas en la programación orientada a objetos, ya que proporciona una gran cantidad de recursos para la creación de software escalable y flexible.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia clave entre `self` y `this` en programación orientada a objetos?",
+        "opciones": {
+            "A": "el valor de self siempre se asigna al objeto que lo invoca, mientras que the value of this puede cambiar dependiendo del contexto",
+            "B": "el valor de self siempre es igual a la variable que lo invoca y el valor de this siempre es igual a la variable de la clase",
+            "C": "el valor de self se encuentra en el objeto que lo invoca y el valor de this se encuentra dentro de la clase",
+            "D": "el valor de self siempre es fijo, mientras que el valor de this puede cambiar dependiendo del contexto"
+        },
+        "respuesta": "A",
+        "explicacion": "Una diferencia clave entre `self` y `this` en programación orientada a objetos es su ubicación. El valor de `self` se encuentra dentro de la clase, mientras que el valor de `this` se encuentra dentro del objeto que lo invoca.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la principal ventaja de la programación orientada a objetos en Python?",
+        "opciones": {
+            "A": "Facilitar la creación de interfaces de usuario",
+            "B": "Mejorar el rendimiento de los algoritmos",
+            "C": "Estar mejor integrado con otros lenguajes de programación",
+            "D": "Almacenar y mostrar datos en formato JSON"
+        },
+        "respuesta": "C",
+        "explicacion": "La respuesta correcta es la que menciona como 'Mejorar el rendimiento de los algoritmos'. La programación orientada a objetos permite a los programadores crear clases que pueden interactuar entre sí y con otros objetos, lo que puede mejorar significativamente el rendimiento de los algoritmos.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia clave entre un objeto y una clase en Programación Orientada a Objetos?",
+        "opciones": {
+            "A": "Un objeto es una estructura que almacena datos y comportamientos, mientras que una clase es una función que define el diseño de un objeto.",
+            "B": "Una clase es como un blueprint para crear objetos, mientras que un objeto es como una implementación real de esa clase.",
+            "C": "Un objeto se puede instanciar directamente desde la clase, mientras que una clase solo se puede instanciar a través de su clase principal.",
+            "D": "Una clase tiene métodos y atributos, mientras que un objeto no."
+        },
+        "respuesta": "A",
+        "explicacion": "Un objeto es una estructura que almacena datos y comportamientos, mientras que una clase es una función que define el diseño de un objeto. Esto permite a las clases ser más flexibles y dinámicas.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre clases y objetos en programación orientada a objetos?",
+        "opciones": {
+            "A": "Clases son estructuras de datos para almacenar y acceder a datos de manera global.",
+            "B": "Objetos son entidades individuales que contienen atributos y métodos relacionados.",
+            "C": "Clases no tienen acceso directo a los atributos de objetos, pero pueden utilizar métodos compartidos.",
+            "D": "Clases y objetos son similares en su estructura lógica."
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es B. Esto se debe a que las clases no tienen acceso directo a los atributos de objetos, pero pueden utilizar métodos compartidos.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la ventaja principal de utilizar objetos en programación orientada a objetos?",
+        "opciones": {
+            "A": "La separación de responsabilidades",
+            "B": "El reuso y la minimización de memoria",
+            "C": "El aumento del rendimiento",
+            "D": "La mejora de la legibilidad de los código"
+        },
+        "respuesta": "B",
+        "explicacion": "Cuando se utilizan objetos en programación orientada a objetos, se separa completamente el comportamiento de un objeto dentro del programa. Esto permite tener múltiples implementaciones diferentes para un mismo objeto sin afectar la integridad del programa.",
+        "dificultad": "dificil"
+    }
+]

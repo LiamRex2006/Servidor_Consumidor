@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Cuál es la forma más común de enviar datos por la consola en un programa de Python?",
+        "opciones": {
+            "A": "Utilizando sys.stdin.readline()",
+            "B": "Utilizando sys.stdout.write()",
+            "C": "Usando a subprocess.Popen('python -c')",
+            "D": "Utilizando requests.post()"
+        },
+        "respuesta": "A",
+        "explicacion": "Cuando se desea enviar datos por la consola de un programa de Python, el modo 'input' es el más común. Esto permite recibir datos desde cualquier parte del programa.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué función realiza un archivo de texto en Python?",
+        "opciones": {
+            "A": "Crear un nuevo archivo o guardarlo existente",
+            "B": "Imprimir el contenido del archivo",
+            "C": "Abrir el archivo para edición",
+            "D": "Guardar cambios al archivo"
+        },
+        "respuesta": "C",
+        "explicacion": "En Python, la función `open()` se utiliza para abrir archivos de texto. Se puede utilizar para leer o escribir datos en el archivo.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la forma adecuada para obtener los datos de salida desde una aplicación web utilizando Python?",
+        "opciones": {
+            "A": "Usar la función `requests`",
+            "B": "Usar la clase `socket`",
+            "C": "Usar la biblioteca `urllib3`",
+            "D": "Usar la función `os.system`"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A, ya que el uso de la función `requests` proporciona una forma fácil y limpiada de obtener los datos de salida desde una aplicación web utilizando Python.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la forma más común de enviar datos entre un cliente y una aplicación web usando Python?",
+        "opciones": {
+            "A": " solicitar datos por postman",
+            "B": " utilizar sockets para hacer peticiones HTTP",
+            "C": "enviar datos mediante XML-RPC",
+            "D": "solicitar datos a través de la API REST"
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es B, ya que sockets son una forma segura y eficiente de enviar datos entre un cliente y una aplicación web usando Python.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué tipo de entrada se utiliza en Python para pasar datos a un programa? ",
+        "opciones": {
+            "A": "Entrada estándar",
+            "B": "Entrada por teclado",
+            "C": "Entrada desde una fuente externa (como un dispositivo)",
+            "D": "Entrada de archivo"
+        },
+        "respuesta": "A",
+        "explicacion": "En Python, la entrada se utiliza para pasar datos a un programa. Una de las formas más comunes es mediante la entrada estándar, que permite pasar datos directamente desde el teclado.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la forma principal de enviar datos entre un servidor web y su aplicación cliente utilizando Python?",
+        "opciones": {
+            "A": "Utilizando HTTP",
+            "B": "Utilizando FTP",
+            "C": "Utilizando HTTPS",
+            "D": "Utilizando WebSockets"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A, ya que HTTP es la forma más comúnmente utilizada para enviar datos entre un servidor web y su aplicación cliente. La otra opciones son menos comunes o no están bien establecidas para este propósito.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué tipo de comunicación se utiliza para leer datos del teclado en un programa Python?",
+        "opciones": {
+            "A": "Comunicación por Red",
+            "B": "Comunicación por Conectividad",
+            "C": "Comunicación por Programa",
+            "D": "Comunicación por Software"
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es B. Comunicación por Conectividad, ya que permite la comunicación directa entre el programa y los dispositivos USB.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la forma más común de enviar datos desde una aplicación en Python?",
+        "opciones": {
+            "A": "Peticion a Internet",
+            "B": "Se envían datos por SMS o correo electrónico",
+            "C": "Se utilizan APIs para obtener los datos",
+            "D": "Se utilizan archivos de texto"
+        },
+        "respuesta": "A",
+        "explicacion": "La forma más común de enviar datos desde una aplicación en Python es a través de la conexión a Internet.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la forma más común de enviar datos desde un programa Python a un servidor?",
+        "opciones": {
+            "A": "Utilizando el protocolo HTTP",
+            "B": "Utilizando el protocolo HTTPS",
+            "C": "Utilizando el protocolo FTP",
+            "D": "Utilizando el protocolo SSH"
+        },
+        "respuesta": "A",
+        "explicacion": "Cuando se requiere enviar datos a un servidor, es común utilizar el protocolo HTTP para obtener respuestas. Este protocolo permite que los clientes y servidores se comuniquen de manera segura y eficiente.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es el método principal para manejar datos en formato texto en Python?",
+        "opciones": {
+            "A": "Cargar datos desde un archivo.",
+            "B": "Manipular datos directamente utilizando funciones.",
+            "C": "Utilizar bibliotecas como 'tabulate' o 'prettytable'.",
+            "D": "Usar el módulo 'json' para serializar y deserializar datos."
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A) Cargar datos desde un archivo. Esto se debe a que, en Python, los datos pueden ser cargados directamente de archivos utilizando la función open(), como se muestra a continuación.",
+        "dificultad": "facil"
+    }
+]

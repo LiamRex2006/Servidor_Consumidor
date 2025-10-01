@@ -1,0 +1,134 @@
+[
+  {
+    "pregunta": "¿Cuál es el nombre del módulo más común en Python?",
+    "opciones": {
+      "A": "BOM",
+      "B": "pandas",
+      "C": "numpy",
+      "D": "matplotlib"
+    },
+    "respuesta": "A",
+    "explicacion": "El módulo más común es `pandas` para manipulación de datos.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cuál es la diferencia entre una función y una variable en Python?",
+    "opciones": {
+      "A": "Una función es una sección de código que realiza una tarea específica.",
+      "B": "Una variable es un nombre dado para una cantidad o conjunto de datos.",
+      "C": "Una función es un tipo de variable.",
+      "D": "No hay diferencia entre una función y una variable"
+    },
+    "respuesta": "A",
+    "explicacion": "En Python, una función es una sección de código que realiza una tarea específica, mientras que una variable es un nombre dado para una cantidad o conjunto de datos.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Por qué es importante el uso de módulos en Python?",
+    "opciones": {
+      "A": "Para mejorar la organización del código.",
+      "B": "Para simplificar las tareas repetitivas.",
+      "C": "Para hacer que el código sea más fácil de leer.",
+      "D": "No hay necesidad de usar módulos"
+    },
+    "respuesta": "B",
+    "explicacion": "El uso de módulos en Python permite organizar el código de manera eficiente, simplifica las tareas repetitivas y hace que el código sea más fácil de leer.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Qué es el concepto de encapsulamiento en programación?",
+    "opciones": {
+      "A": "Es la práctica de mantener las variables privadas dentro del programa.",
+      "B": "No hay relación con el concepto de encapsulamiento.",
+      "C": "Es una técnica para mejorar la seguridad y la estabilidad del código.",
+      "D": "Es un concepto relacionado con la lógica de programación."
+    },
+    "respuesta": "A",
+    "explicacion": "El concepto de encapsulamiento es la práctica de mantener las variables privadas dentro del programa, lo que ayuda a mejorar la seguridad y la estabilidad del código.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cuál es el nombre del módulo principal en Python?",
+    "opciones": {
+      "A": "Pantalla gráfica",
+      "B": "Lenguaje sintáctico",
+      "C": "Interfaz de usuario",
+      "D": "Inteligencia artificial"
+    },
+    "respuesta": "C",
+    "explicacion": "El módulo principal en Python es la biblioteca que contiene las funciones y funciones para manipular datos.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cuál es el nombre del módulo que se utiliza para crear una cuenta en Flask?",
+    "opciones": {
+      "A": "login",
+      "B": "register",
+      "C": "auth",
+      "D": "index"
+    },
+    "respuesta": "A",
+    "explicacion": "El módulo que se utiliza para crear una cuenta en Flask es login.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cuál es el nombre de la función que se utiliza para verificar si un usuario está autenticado?",
+    "opciones": {
+      "A": "login",
+      "B": "register",
+      "C": "auth",
+      "D": "index"
+    },
+    "respuesta": "B",
+    "explicacion": "La función que verifica si un usuario está autenticado es register.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cuál es el nombre básico de una clase en Python?",
+    "opciones": {
+      "A": "clave",
+      "B": "nombre",
+      "C": "método",
+      "D": "valor"
+    },
+    "respuesta": "B",
+    "explicacion": "En Python, una clase se conoce como una 'clase'.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cómo crear un objeto de una clase en Python?",
+    "opciones": {
+      "A": "con la palabra clave 'class'",
+      "B": "con parámetros",
+      "C": "con el uso de funciones",
+      "D": "con la sintaxis del directorio"
+    },
+    "respuesta": "A",
+    "explicacion": "Para crear un objeto de una clase, puedes utilizar la palabra clave 'class' y especificar los parámetros o las funciones necesarias.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cuál es el tipo principal de módulo utilizado en Python?",
+    "opciones": {
+      "A": "modulo escrito",
+      "B": "modulo dinámico",
+      "C": "modulo ejecutado con la llave sys module",
+      "D": "modulo que se utiliza para hacer llamadas a otras aplicaciones"
+    },
+    "respuesta": "B",
+    "explicacion": "El módulo escrito es el tipo más común, ya que permite escribir y compartir código de manera directa.",
+    "dificultad": "medio"
+  },
+  {
+    "pregunta": "¿Cuál es la diferencia entre un módulo y una función?",
+    "opciones": {
+      "A": "Un módulo es una clase que se puede utilizar como función",
+      "B": "Una función es una clase que no puede ser utilizada como módulo",
+      "C": "Un módulo es heredable, mientras que una función no lo es",
+      "D": "El módulo está contenido en un archivo separado de la aplicación"
+    },
+    "respuesta": "A",
+    "explicacion": "Un módulo es una clase que se puede utilizar como función al ser invocado usando el alias del módulo.",
+    "dificultad": "dificil"
+  }
+]

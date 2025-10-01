@@ -1,0 +1,38 @@
+{
+  "tema": "php",
+  "subtema": "Include/Require",
+  "dificultad": "medio",
+  "contenido": {
+    "introduccion": "\nEste curso se centra en la importancia de incluir y requerir archivos externos en PHP.",
+    "conceptos_clave": [
+      "\nEn PHP, incluir y requerir archivos externos es fundamental para acceder a funciones y bibliotecas que no sean parte del propio código.",
+      "\nEsto nos permite automatizar tareas complejas, mejorar la seguridad de nuestro programa y hacerlo más escalable."
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "\ncarregar archivo de texto \"example.txt\" en PHP para acceder a su contenido",
+        "explicacion": "En este ejemplo, se carga el archivo \"example.txt\" usando la función `file_get_contents()` y se le devuelve su contenido.\n"
+      },
+      {
+        "codigo": "\ncargar archivo CSV \"data.csv\" en PHP para manipular sus registros",
+        "explicacion": "El ejemplo aquí muestra cómo cargar un archivo CSV utilizando la función `fopen()` y `fscanf()`. Se utilizan funciones como `fgetcsv()` para leer los datos.\n"
+      }
+    ],
+    "errores_comunes": [
+      "\nErrores comunes al incluir archivos externos en PHP",
+      "\n* Falta de permisos correctos para el archivo. \n* Errore de lectura o escritura en el archivo. \n* Falta de conexión a Internet."
+    ],
+    "buenas_practicas": [
+      "\nCuidado al incluir archivos externos en PHP",
+      "\nVerificar los permisos correctos para cada archivo antes de incluirlo.\nEjemplo:\nrequire_once \"example.txt\";\n"
+    ],
+    "aplicaciones": [
+      "\nAplicación realista de la importancia de incluir archivos externos en PHP",
+      "\nEn este ejemplo, se muestra cómo utilizar archivos externos para realizar tareas complejas como la lectura y escritura de datos.\n"
+    ],
+    "ejemplos_extra_texto": [
+      "\nUso del sistema de archivos del servidor para almacenar archivos externos.",
+      "\nCómo manejar errores internos relacionados con el acceso a archivos.\n"
+    ]
+  }
+}

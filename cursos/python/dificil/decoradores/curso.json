@@ -1,0 +1,33 @@
+{
+  "tema": "python",
+  "subtema": "Decoradores",
+  "dificultad": "dificil",
+  "contenido": {
+    "introduccion": "\\n\\nEsta clase va a explicar los conceptos y ejemplos de decoradores en Python.",
+    "conceptos_clave": [
+      "decorador",
+      "funcionalidad",
+      "efectividad"
+    ],
+    "ejemplos_practicos": [
+      "\\n{\\ndef\\n   \\n    @functoidone(\\n       return 1)\\n}\\n}",
+      "\\n{\\n@functoidone(\\n   return 2)\\n}\\n}"
+    ],
+    "errores_comunes": [
+      "devuélvese el error",
+      "utiliza la palabra clave @before"
+    ],
+    "buenas_practicas": [
+      "utiliza la palabra clave @wraps para utilizar las metófilos de wrapper",
+      "utiliza la palabra clave @classmethod"
+    ],
+    "aplicaciones": [
+      "\\n@functoidone(\\n   def add(a, b):\\n       return a + b\\n)\\n}",
+      "\\n@functoidone(\\n   def sub(a, b):\\n       return a - b\\n)\\n}"
+    ],
+    "ejemplos_extra_texto": [
+      "El decorator @functoidone puede ser utilizado para agregar funcionalidad a la función.",
+      "El decorator @functoidone es una de las formas más populares de utilizar decoradores en Python."
+    ]
+  }
+}

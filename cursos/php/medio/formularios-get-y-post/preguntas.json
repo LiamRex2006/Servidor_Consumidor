@@ -1,0 +1,121 @@
+[
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre los métodos GET y POST en un formulario de PHP?",
+        "opciones": {
+            "A": "En GET se envían los datos como una cadena separada por espacios.",
+            "B": "En POST se envían los datos como un archivo adjunto.",
+            "C": "En GET, todos los datos son enviados en la URL, mientras que en POST solo se envían los datos únicos.",
+            "D": "En POST, se puede seleccionar múltiples campos a la vez."
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es B. En POST se envían los datos como un archivo adjunto, mientras que en GET solo se envían los datos únicos.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia clave entre el método GET y el método POST para enviar datos a un servidor?",
+        "opciones": {
+            "A": "En el método GET se envían los datos del cuerpo de la solicitud con el formato JSON, mientras que en el método POST se envían los datos como formación.",
+            "B": "En el método GET se envían los datos de manera asincrona, mientras que en el método POST se envían los datos sincronamente.",
+            "C": "El método POST es más seguro que el método GET ya que elimina la información antes de que llegue al servidor.",
+            "D": "La respuesta correcta no está incluida aquí."
+        },
+        "respuesta": "A",
+        "explicacion": "En el método GET se envían los datos del cuerpo de la solicitud con el formato JSON, mientras que en el método POST se envían los datos como formación. La respuesta correcta es A.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre una vista HTML y un script PHP para crear un formulario GET?",
+        "opciones": {
+            "A": "Un script de PHP se encarga de mostrar el formulario de manera dinámica, mientras que una vista HTML se encarga de mostrarlo de manera fija.",
+            "B": "Una vista HTML se encarga de mostrar el formulario de manera fija, mientras que un script de PHP se encarga de hacerlo dinámicamente.",
+            "C": "Un script de PHP se puede utilizar para crear formularios POST en lugar de GET.",
+            "D": "No hay diferencia entre una vista HTML y un script de PHP para crear formularios."
+        },
+        "respuesta": "A",
+        "explicacion": "El objetivo principal de la mayoría de las formas de crear formularios web es mostrar el formulario, pero algunas veces se requiere realizar una acción específica cuando se envía el formulario. En este caso, una vista HTML se encarga de mostrarlo de manera fija mientras que un script de PHP se encarga de mostrarlo de manera dinámica y realizar la acción necesaria cuando se envíe el formulario. Por lo tanto, la respuesta correcta es A.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre un formulario GET y un formulario POST?",
+        "opciones": {
+            "A": "Un formulario GET se envía para obtener datos de manera no persistente.",
+            "B": "Un formulario POST se envía para subir archivos o realizar acciones persistentes.",
+            "C": "Un formulario GET se utiliza para buscar información en un servidor, mientras que un formulario POST se utiliza para crear o actualizar datos en el servidor."
+        },
+        "respuesta": "B",
+        "explicacion": "Una diferencia clave entre los dos estándares de formularios es su alcance temporal. Un formulario GET se envía para obtener datos de manera no persistente, mientras que un formulario POST se utiliza para subir archivos o realizar acciones persistentes.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre un formulario GET y uno POST en PHP?",
+        "opciones": {
+            "A": "Un formulario POST requiere que el usuario se desconecte de la red para enviar los datos.",
+            "B": "Un formulario GET puede enviar datos a cualquier servidor o dispositivo.",
+            "C": "Un formulario POST está diseñado para enviar datos a un servidor en tiempo real.",
+            "D": "No hay diferencia entre un formulario GET y uno POST."
+        },
+        "respuesta": "A",
+        "explicacion": "El objetivo principal de los formularios es almacenar y recuperar datos, pero no todos se utilizan igualmente. Los formularios GET son utilizados para obtener información sin enviar datos, mientras que los formularios POST son utilizados para enviar datos al servidor.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre los métodos GET y POST para enviar datos en un formulario?",
+        "opciones": {
+            "A": "El método GET se utiliza para obtener información de una página web sin realizar anyo operaciones.",
+            "B": "El método POST se utiliza para enviar datos a un servidor web.",
+            "C": "El método GET y POST no son los mismos, pero ambos se utilizan para enviar datos en un formulario.",
+            "D": "El método POST es utilizado para enviar datos de manera diferente que el método GET."
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es B. El método POST se utiliza para enviar datos a un servidor web, mientras que el método GET no realiza ninguna operación y solo devuelve información.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Qué tipo de archivo se encuentra en el servidor cuando se realiza una solicitud GET a un formulario PHP?",
+        "opciones": {
+            "A": ".php",
+            "B": ".html",
+            "C": ".js",
+            "D": ".css"
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es A, ya que los archivos .php se encuentran en el servidor cuando se realiza una solicitud GET a un formulario PHP. Esto permite al servidor manejar las solicitudes y respuestas de manera eficiente.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre los formularios GET y POST?",
+        "opciones": {
+            "A": "Los formularios GET son utilizados para enviar datos a un servidor web sin alterar el estado de la solicitud.",
+            "B": "Los formularios POST permiten realizar cambios en el estado de la solicitud (por ejemplo, guardar información de un usuario).",
+            "C": "Los formularios POST pueden ser enviados por cualquier método de solicitud, incluyendo GET y POST.",
+            "D": "No hay diferencia entre los formularios GET y POST."
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es la B porque mientras que los formularios GET se utilizan para enviar datos sin alterar el estado de la solicitud, los formularios POST permiten realizar cambios en el estado de la solicitud. Esto se debe a que los formularios POST requieren un método de solicitud diferente (POST) y un cuerpo de datos más completo.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre los formularios GET y POST?",
+        "opciones": {
+            "A": "Los formularios GET se utilizan para enviar información a un servidor de forma asincrónica.",
+            "B": "Los formularios POST se utilizan para enviar información de manera sincrónica.",
+            "C": "Los formularios GET son más rápidos que los formularios POST.",
+            "D": "Los formularios GET no requieren autenticación ni autorización."
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es B porque los formularios POST se utilizan para enviar información de manera sincrónica y pueden requerir autenticación y autorización.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre los formularios GET y POST?",
+        "opciones": {
+            "A": "Los formularios GET se utilizan para solicitar datos de forma asincrona.",
+            "B": "Los formularios POST se utilizan para enviar datos a través del servidor y luego recibirlos.",
+            "C": "Los formularios POST son más seguros que los formularios GET ya que protegen la información de entrada.",
+            "D": "Los formularios GET no requieren autenticación o autorización."
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es B porque los formularios POST son más seguros que los formularios GET ya que protegen la información de entrada.",
+        "dificultad": "medio"
+    }
+]

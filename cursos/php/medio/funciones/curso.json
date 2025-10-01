@@ -1,0 +1,39 @@
+{
+  "tema": "php",
+  "subtema": "Funciones",
+  "dificultad": "medio",
+  "contenido": {
+    "introduccion": "\n\n      El objetivo de las funciones en PHP es separar el código recursivo de la lógica condicional, lo que facilita la mantenibilidad y la evolución del código.",
+    "conceptos_clave": [
+      "definir una función",
+      "las funciones deben ser definidas antes de llamar a ellas"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "// Código de ejemplo 1",
+        "explicacion": "\n\n        // Explicación del código 1"
+      },
+      {
+        "codigo": "// Código de ejemplo 2",
+        "explicacion": "\n\n        // Explicación del código 2"
+      }
+    ],
+    "errores_comunes": [
+      "Error al definir una función vacía",
+      "Error al llamar a una función no definida"
+    ],
+    "buenas_practicas": [
+      "Usar las funciones para estructurar el código",
+      "Usar la variable de return para devolver valores exitosos de la función"
+    ],
+    "aplicaciones": [
+      "Crear funciones para manipular datos en una tabla de base de datos",
+      "Implementar patrones comunes, como el patron Factorial y el patron Recursionado"
+    ],
+    "ejemplos_extra_texto": [
+      "\n\n        Asumiendo que estás usando PHP 7.4 o superior, aquí hay un ejemplo de una función con retorno.",
+      "\n\n        Aquí hay otro ejemplo de una función con errores comunes.",
+      "\n\n        Y aquí hay un ejemplo de cómo utilizar las variables de return en una función."
+    ]
+  }
+}

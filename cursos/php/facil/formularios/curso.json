@@ -1,0 +1,40 @@
+{
+  "tema": "php",
+  "subtema": "Formularios",
+  "dificultad": "facil",
+  "contenido": {
+    "introduccion": "\n\tEstructura de un formulario php es muy sencilla: un par de etiquetas <form>\n\t y un bloque de código que define la forma.",
+    "conceptos_clave": [
+      "\n\tLos formularios php se usan para realizar peticiones HTTP desde una aplicación web",
+      "\n\tLos formulariosphp son muy útiles en el desarrollo web, especialmente en aplicaciones webstaticas"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "//  Código de ejemplo 1\n\nestado inicial:\n\t- El usuario ingresa sus datos",
+        "explicacion": "\n\tEste estado inicial representa el momento en que un usuario visita una página web o se inicia sesión"
+      },
+      {
+        "codigo": "//  Código de ejemplo 2\n\nestado final:\n\t- Los datos son enviados al servidor para procesar",
+        "explicacion": "\n\tEste estado final representa el momento en que los datos han sido enviados al servidor y están listos para ser procesados"
+      }
+    ],
+    "errores_comunes": [
+      "//  error1\n\nesta es una excepción común cuando se intenta validar un formulario vacío",
+      "//  error2\n\teesta es otra excepción que ocurre cuando el formulario no está bien formado"
+    ],
+    "buenas_practicas": [
+      "\n\tVerificar la estructura de los formularios para asegurarse de que estén completos y bien formados",
+      "\n\tUtilizar las etiquetas correctas en el código para evitar errores de sintaxis"
+    ],
+    "aplicaciones": [
+      "\n\tEl formulario php es muy utilizado para realizar solicitudes HTTP desde una aplicación webstatica ",
+      "\n\tPor ejemplo, un sitio web que permite al usuario crear registros o actualizar información",
+      "\n\tO incluso un sistema de gestión de usuarios que requiere autenticación y autorización"
+    ],
+    "ejemplos_extra_texto": [
+      "//  Ejemplo de una forma de enviar datos a través de un formulario php\n\n<form action='handler.php' method='post'>",
+      "\n\tNombre: <input type='text' name='nombre'/>\n\tAPELLIDO: <input type='text' name='apellido'/>",
+      "\n\tMensaje: <textarea cols=50 rows=5 name='mensaje'/></textarea> \n\n<form action='handler.php' method='post'>\n"
+    ]
+  }
+}

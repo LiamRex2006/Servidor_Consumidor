@@ -1,0 +1,36 @@
+{
+  "tema": "python",
+  "subtema": "Bucles For y While",
+  "dificultad": "medio",
+  "contenido": {
+    "introduccion": "En Python, las bucles se utilizan para ejecutar una tarea a lo largo de un programa.\n      Se pueden utilizar tanto For como While.",
+    "conceptos_clave": [
+      "For",
+      "While"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "for i in range(5):\n  print(i)",
+        "explicacion": "En este ejemplo, se utiliza un For para iterar sobre los números entre 0 y 4."
+      },
+      {
+        "codigo": "while True:\n  print('Lo siento, no he encontrado nada')\n  time.sleep(1)",
+        "explicacion": "En este ejemplo, se utiliza un While para pedir una respuesta al usuario hasta que el programa se cierre."
+      }
+    ],
+    "errores_comunes": [
+      "DivisionByZero",
+      "TypeError"
+    ],
+    "buenas_practicas": [
+      "Usar los bucles para realizar tareas repetitivas.",
+      "Verificar si la condición es cierta antes de ejecutar la tarea."
+    ]
+  },
+  "aplicaciones": [
+    {
+      "aplicacion": "Generador de números aleatorios",
+      "contenido": "En este ejemplo, se utiliza un For para generar una lista de números aleatorios entre 1 y 10."
+    }
+  ]
+}

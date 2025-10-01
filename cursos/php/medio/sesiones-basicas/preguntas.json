@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Cuál es el resultado del tipo convertir en numeric el valor \"10,5\"?",
+        "opciones": {
+            "A": "9",
+            "B": "10",
+            "C": "11",
+            "D": "12"
+        },
+        "respuesta": "B",
+        "explicacion": "El resultado de la conversión es un número entero.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es el nombre del archivo que se encuentra en el directorio root de un servidor Apache?",
+        "opciones": {
+            "A": "/var/www/html",
+            "B": "/var/www",
+            "C": "/home/user/public_html",
+            "D": "/var/www/html/node"
+        },
+        "respuesta": "A",
+        "explicacion": "El nombre del archivo que se encuentra en el directorio root es un punto y señal.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es el comando para ejecutar un módulo PHP con el nombre \"mymodul\" en un servidor Apache?",
+        "opciones": {
+            "A": "/usr/local/bin/mymodul",
+            "B": "/usr/sbin/mymodul",
+            "C": "/usr/lib/php/mymodul",
+            "D": "/usr/sbin/mymodul"
+        },
+        "respuesta": "B",
+        "explicacion": "El comando para ejecutar un módulo PHP se utiliza con el nombre del archivo.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cómo obtener información sobre las versiones disponibles de php?",
+        "opciones": {
+            "A": "Usando el comando `php -version`",
+            "B": "Utilizando el entorno de desarrollo",
+            "C": "En la documentación oficial",
+            "D": "En línea"
+        },
+        "respuesta": "A",
+        "explicacion": "La información sobre las versiones disponibles de php se puede obtener utilizando diferentes métodos. Las opciones incluyen usar el comando `php -version` para ver la versión actual, utilizar el entorno de desarrollo para verificar la instalación y documentarse en la documentación oficial o línea.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo crear un script en php que envíe un mensaje de correo electrónico?",
+        "opciones": {
+            "A": "Usando la función `mail()`",
+            "B": "Utilizando el motor de correo electrónico",
+            "C": "En la línea de comandos",
+            "D": "En una aplicación web"
+        },
+        "respuesta": "A",
+        "explicacion": "Para crear un script en php que envíe un mensaje de correo electrónico, debes utilizar la función `mail()`. Esta función permite enviar correos electrónicos desde el servidor. La opción correcta es A.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo implementar un sistema de login basado en protocolo OAuth 2.0 utilizando PHP?",
+        "opciones": {
+            "A": "Utilizar Laravel para desarrollar el sistema",
+            "B": "Crear una aplicación web con PHP y utilizar una biblioteca externa",
+            "C": "Implementar el sistema de login manualmente",
+            "D": "No usar protocolo OAuth 2.0"
+        },
+        "respuesta": "A",
+        "explicacion": "El sistema de login basado en protocolo OAuth 2.0 utiliza la autenticación y autorización de usuarios para garantizar la seguridad de los datos.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo crear una función que devuelva un mensaje personalizado utilizando PHP?",
+        "opciones": {
+            "A": "Usar el `echo` statement",
+            "B": "Crear una función para ejecutar código PHP internamente",
+            "C": "Utilizar un framework como Laravel o CodeIgniter",
+            "D": "No crear ninguna función que devuelva un mensaje personalizado"
+        },
+        "respuesta": "C",
+        "explicacion": "La función en PHP se define con la sintaxis `function nombreDelFuncion { ... }` y se puede utilizar para enviar mensajes a los usuarios.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la forma adecuada para iniciar una sesión en un servidor de PHP?",
+        "opciones": {
+            "A": "Utilizar el protocolo HTTP/1.1 y el método GET",
+            "B": "Utilizar el protocolo HTTPS y el método POST",
+            "C": "Utilizar el protocolo FTPS y el método PUT",
+            "D": "Utilizar el protocolo SSH y el método SFTP"
+        },
+        "respuesta": "A",
+        "explicacion": "La forma adecuada para iniciar una sesión en un servidor de PHP es utilizando el protocolo HTTP/1.1 y el método GET.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre una session start() y una session init() en PHP?",
+        "opciones": {
+            "A": "La session start() se utiliza para iniciar una nueva sesión de PHP.",
+            "B": "La session init() se utiliza para inicializar un socket de conexión de cliente.",
+            "C": "La session start() se utiliza para iniciar una nueva sesión de PHP, mientras que la session init() se utiliza para inicializar un socket de conexión de cliente.",
+            "D": "No hay diferencia entre las dos."
+        },
+        "respuesta": "A",
+        "explicacion": "Si deseas crear una nueva sesión de PHP, debes usar `session_start()` antes de cualquier llamada a una función o variable. De esta manera, la sesión se crea automáticamente cuando estés listo para acceder a ella.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la opción correcta para configurar una sesión de inicio en un servidor web usando PHP?",
+        "opciones": {
+            "A": "Obtenida desde el usuario mediante autenticación con datos de acceso",
+            "B": "Generada automáticamente por el sistema de gestión de sesiones de Apache",
+            "C": "Utilizada para almacenar información temporal sobre el acceso a la aplicación",
+            "D": "Debido a que no se requiere un cambio de contraseña"
+        },
+        "respuesta": "A",
+        "explicacion": "La opción correcta es obtener la sesión del usuario desde el sistema de autenticación con datos de acceso, ya que permite una conexión segura y personalizada.",
+        "dificultad": "medio"
+    }
+]

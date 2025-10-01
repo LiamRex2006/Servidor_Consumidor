@@ -1,0 +1,37 @@
+{
+  "tema": "javascript",
+  "subtema": "Funciones Básicas",
+  "dificultad": "facil",
+  "contenido": {
+    "introduccion": "\n\nEstructura de funciones en JavaScript es muy sencilla: una función tiene parámetros, un cuerpo y una salida.\nEs como escribir un programa, pero sin programar.",
+    "conceptos_clave": [
+      "let",
+      "const"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "// Escribir una función en JavaScript\nfunction suma(a, b) {\n  return a + b;\n}",
+        "explicacion": "\nUna función puede recibir parámetros y devolver un valor.\n"
+      },
+      {
+        "codigo": "// Escribir una función con parámetros y cuerpo\nfunction saludar(nombre) {\n  console.log(\"Hola, \" + nombre);\n}\n",
+        "explicacion": "\nPuede tener un nombre único y un cuerpo que se llame cuando la función es llamada.\n"
+      }
+    ],
+    "errores_comunes": [
+      "SyntaxError",
+      "TypeError"
+    ],
+    "buenas_practicas": [
+      "var",
+      "console.log"
+    ],
+    "aplicaciones": [
+      "Validación de datos",
+      "Calcular promedio"
+    ],
+    "ejemplos_extra_texto": [
+      "\n\nEn JavaScript, puedes usar la función `let` para crear una variable que se modifica en el contexto local,\n o el parámetro `const` para crear una constante.\n"
+    ]
+  }
+}

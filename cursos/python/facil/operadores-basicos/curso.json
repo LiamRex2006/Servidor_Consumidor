@@ -1,0 +1,38 @@
+{
+  "tema": "python",
+  "subtema": "Operadores Básicos",
+  "dificultad": "facil",
+  "contenido": {
+    "introduccion": "\n\nIntroducción a los operadores básicos de Python.",
+    "conceptos_clave": [
+      "if",
+      "else",
+      "elif"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "x = 5\ny = x + 3\nprint(y)",
+        "explicacion": "\nEjemplo de uso de if:\nx = 5, si x es mayor que 3 entonces se imprime 6"
+      },
+      {
+        "codigo": "z = 10\nif z > 15: print(\"Z es mayor que 15\")\n",
+        "explicacion": "\nEjemplo de uso de else:\nz = 20, si z no es mayor que 5 entonces se imprime 0"
+      },
+      {
+        "codigo": "w = 7\nprint(w / 2)",
+        "explicacion": "\nEjemplo de uso de elif:\nw = 10, si w es menor que 3 entonces se imprime 1"
+      }
+    ],
+    "errores_comunes": [
+      "TypeError",
+      "ValueError"
+    ],
+    "buenas_practicas": [
+      "print(\"Hola mundo\")"
+    ],
+    "aplicaciones": [
+      "Programa de calculadora simple",
+      "Programa de toma de decisiones"
+    ]
+  }
+}

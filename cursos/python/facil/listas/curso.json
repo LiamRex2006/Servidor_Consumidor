@@ -1,0 +1,46 @@
+{
+  "tema": "python",
+  "subtema": "Listas",
+  "dificultad": "facil",
+  "contenido": {
+    "introduccion": "Listas son estructuras en el lenguaje python que se utilizan para almacenar y manipular data. Son muy útiles para organizar y recuperar información de manera eficiente.\n\n\nLos elementos de una lista pueden ser de cualquier tipo, incluyendo números, frases, cadenas, etc.",
+    "conceptos_clave": [
+      "Listas",
+      "Estructuras de datos",
+      "Manipulación de datos"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "a = [1, 2, 3, 4, 5]",
+        "explicacion": "En este ejemplo, creamos una lista vacía y la rellenamos con valores aleatorios"
+      },
+      {
+        "codigo": "b = [1, 'uno', 3, 'tres']",
+        "explicacion": "Aquí creamos una lista que contiene un número entero, una cadena y otro número entero"
+      }
+    ],
+    "errores_comunes": [
+      "Lista vacía",
+      "Tipo de dato no válido"
+    ],
+    "buenas_practicas": [
+      "Utilizar listas para organizar datos",
+      "Usar la función enumerate para iterar sobre listas"
+    ],
+    "aplicaciones": [
+      {
+        "codigo": "nombres = ['Juan', 'Maria', 'Pedro']",
+        "explicacion": "En este ejemplo, creamos una lista de nombres y los usamos para almacenar información de personas"
+      },
+      {
+        "codigo": "edad = [20, 21, 19]",
+        "explicacion": "Aquí creamos una lista que contiene las edades de tres personas"
+      }
+    ],
+    "ejemplos_extra_texto": [
+      "\n\n   Es importante recordar que las listas son ordered, lo que significa que los elementos están organizados en orden cronológico.",
+      "\n\n   Las listas también tienen un método para agregar nuevos elementos: append(), insérer (insertar), indexar (agregar el elemento a la posición deseesada) y insertar (unir dos listas).",
+      "\n\n   De manera similar, las listas pueden ser iteradas usando for: enumerate() y los elementos de una lista pueden ser consultados utilizando indexing"
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Qué tipo de variable es en PHP?",
+        "opciones": {
+            "A": "Variable dinámica",
+            "B": "Variable constante",
+            "C": "Variable global",
+            "D": "Variable local"
+        },
+        "respuesta": "A",
+        "explicacion": "Una variable en PHP es una asignación de un valor a un identificador.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cómo se define y se utiliza la función `var_dump()`?",
+        "opciones": {
+            "A": "Asignar el valor de una variable al objeto.",
+            "B": "Definir una función que imprima los datos del objeto.",
+            "C": "Usar la función `var_dump()` para mostrar los datos del objeto.",
+            "D": "Pasar los datos del objeto a otros métodos de PHP."
+        },
+        "respuesta": "C",
+        "explicacion": "La función `var_dump()` se utiliza para mostrar los valores y tipos de variables.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cómo se define una variable en PHP?",
+        "opciones": {
+            "A": "Definir un valor para la variable.",
+            "B": "Asignar un valor al identificador de la función.",
+            "C": "Crear un objeto con variables.",
+            "D": "Usar un objeto para almacenar valores"
+        },
+        "respuesta": "A",
+        "explicacion": "Una variable en PHP se define utilizando el símbolo `=`.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué significa `declare` en PHP?",
+        "opciones": {
+            "A": "Definir una variable sin asignar un valor.",
+            "B": "Asignar un valor a una variable sin definirla.",
+            "C": "Crear un objeto con variables y atributos.",
+            "D": "Usar el símbolo `declare` para cambiar la tipo de variable"
+        },
+        "respuesta": "A",
+        "explicacion": "El comando `declare` se utiliza para definir una variable sin asignar un valor.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cómo se define y se utiliza la función `print()`?",
+        "opciones": {
+            "A": "Asignar el texto al objeto.",
+            "B": "Definir una función que imprime los datos del objeto.",
+            "C": "Usar la función `print()` para mostrar los datos de un objeto.",
+            "D": "Pasar los datos del objeto a otro método de PHP."
+        },
+        "respuesta": "C",
+        "explicacion": "La función `print()` se utiliza para mostrar texto en pantalla.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es el valor por defecto para la variable $GLOBALS['var']?",
+        "opciones": {
+            "A": "0",
+            "B": "null",
+            "C": "$GLOBALS['var']",
+            "D": "undefined"
+        },
+        "respuesta": "A",
+        "explicacion": "La variable $GLOBALS['var'] no tiene un valor por defecto. El valor por defecto es 0.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué operador de arreglos se utiliza para agrupar elementos en una lista?",
+        "opciones": {
+            "A": "Función de array",
+            "B": "Objeto de array",
+            "C": "Array",
+            "D": "Operador de arreglos"
+        },
+        "respuesta": "A",
+        "explicacion": "El operador de arreglos se utiliza para agrupar elementos en una lista.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la sintaxis básica para declarar una variable en PHP?",
+        "opciones": {
+            "A": " declaring variables sin comillas o al inicio de línea",
+            "B": " declaring variables con comillas dobles y al final de línea",
+            "C": " declare variables con comillas simples y al final de bloque de código",
+            "D": " declarar variables con paréntesis"
+        },
+        "respuesta": "A",
+        "explicacion": "La sintaxis básica para declarar una variable en PHP es declararla sin comillas o al inicio de línea. Esto significa que puedes declarar una variable como `var $nombre;` o simplemente `$nombre;`. Este tipo de declaración se utiliza para asignar un valor a una variable.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la sintaxis básica de variables en PHP?",
+        "opciones": {
+            "A": "variable declarada con la palabra definición (var) o mediante el valor de concatenación (\"x=5\")",
+            "B": "variable de tipo entero (int)",
+            "C": "variable de tipo float (float)",
+            "D": "variable de tipo string (str)"
+        },
+        "respuesta": "A",
+        "explicacion": "La sintaxis básica de variables en PHP es declarar una variable con la palabra definición (var) o mediante el valor de concatenación (\"). Por ejemplo, $x = 5; o x = \"hola\"\", donde $x es una variable.\nEl tipo de la variable puede ser entero, float o string.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué tipo de variable en PHP se puede definir utilizando la sintaxis de variables estándar?",
+        "opciones": {
+            "A": "Árbol de incluir",
+            "B": "Sintáctica de punto y coma",
+            "C": "Variable por valor asignado",
+            "D": "Árbol de objeto"
+        },
+        "respuesta": "B",
+        "explicacion": "La variable en PHP se puede definir utilizando la sintaxis de variables estándar, que incluye el uso de símbolos como & (ampersand), $ (dollar signa) y () para definir las variables. La opción correcta es la B.",
+        "dificultad": "facil"
+    }
+]

@@ -1,0 +1,37 @@
+{
+  "tema": "python",
+  "subtema": "Programación Orientada a Objetos",
+  "dificultad": "dificil",
+  "contenido": {
+    "introduccion": "\\n\n    Una de las características fundamentales de la programación orientada a objetos en Python es su capacidad para simular la estructura de clases y objetos en el lenguaje.\\n\nEn este curso, exploraremos los conceptos clave de POO, ejemplos prácticos de implementación, errores comunes y buenas prácticas.\n",
+    "conceptos_clave": [
+      "clases y objetos",
+      "instancias de objetos"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "\\n\n      class Persona: \\n\n  def __init__(self, nombre, edad): \\n\\n  self.nombre = nombre \\n  self.edad = edad \\n\\n"
+      },
+      {
+        "codigo": "\\n\n      persona = Persona('Juan', 25) \\n\\n  print(persona.nombre + ' es ' + str(persona.edad))"
+      }
+    ],
+    "errores_comunes": [
+      "No se debe utilizar el tipo de variable incorrecto",
+      "El tipo de variable no coincide con la clase correspondiente"
+    ],
+    "buenas_practicas": [
+      "Usar nombres de clases y objetos claros",
+      "Utilizar métodos por defecto en las clases"
+    ],
+    "aplicaciones": [
+      "Crear un juego de adivinanza con un personaje que puede responder preguntas",
+      "Desarrollar una función que almacene y retorne datos de un formulario web"
+    ],
+    "ejemplos_extra_texto": [
+      "\n\n          El tipo string en Python es como un texto en otras lenguajes. Es como si estuvierais escribiendo 18 // 5 = 3  (división entera en Python),\\n",
+      "\n\n          Los módulos son como carpetas, donde se encuentran las funciones y variables útiles para la programación.",
+      "\n\n          Puedes crear objetos que tengan propiedades y métodos. Por ejemplo, puedes crear un objeto llamado jugador con propiedad \"nombre\" y método \"darte_energia()\"."
+    ]
+  }
+}

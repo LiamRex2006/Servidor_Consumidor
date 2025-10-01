@@ -1,0 +1,122 @@
+[
+    {
+        "pregunta": "¿Cuál es la función principal de un decorator en Python?",
+        "opciones": {
+            "A": "Definir métodos que no deben ser llamados directamente",
+            "B": "Incrementar el valor de una variable por cada llamada a un método",
+            "C": "Crear objetos adicionales a partir de los objetos que los contienen",
+            "D": "Reducir la complejidad del código mediante la reutilización de funciones"
+        },
+        "respuesta": "A",
+        "explicacion": "Un decorator es una función que se puede aplicar a un objeto para alterar sus comportamientos o propiedades sin afectar su estructura interna. La función principal de un decorator es definir métodos que no deben ser llamados directamente, como por ejemplo incrementar el valor de una variable por cada llamada a un método.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de un decorator en Python?",
+        "opciones": {
+            "A": "Proporcionar información adicional al objeto.",
+            "B": "Ejecutar una serie de instrucciones antes de ejecutar el código base del método.",
+            "C": "Crear un nuevo objeto que encapsula las propiedades y métodos de otro objeto.",
+            "D": "Enviar un mensaje a un cliente."
+        },
+        "respuesta": "B",
+        "explicacion": "El decorator es una función que se ejecuta sobre el código base del método, y su función principal es proporcionar información adicional al objeto o reescribir una serie de instrucciones.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la característica principal de los decoradores en Python?",
+        "opciones": {
+            "A": "Proporcionar métodos y funciones adicionales a una clase o función.",
+            "B": "Permitir la reutilización de código reemplazando bloques de código repetitivo.",
+            "C": "Implementar lógica personalizable para un conjunto específico de objetos.",
+            "D": "Crear interfaces para facilitar el acceso a recursos compartidos entre diferentes subrutas."
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta, B, es la característica principal de los decoradores en Python. Permitir la reutilización de código reemplazando bloques de código repetitivo.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Qué es un decorator en Python?",
+        "opciones": {
+            "A": "Un decorador es una función que se aplica sobre otra función para agregar nuevas características o comportamientos.",
+            "B": "Un decorador es una función que modifya la salida de otra función.",
+            "C": "Un decorador es un tipo de variable en Python que puede ser asignado a otra variable.",
+            "D": "Un decorador es una clase que se puede crear y utilizar."
+        },
+        "respuesta": "A",
+        "explicacion": "Esta respuesta correcta porque los decoradores son funciones que se pueden aplicar sobre otras funciones para agregar nuevas características o comportamientos. Por ejemplo, la función `@função1` se aplica a la función principal `funcion1`.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de un decorator en Python?",
+        "opciones": {
+            "A": "Definir métodos o funciones para evitar repetición",
+            "B": "Evaluar el comportamiento de una función antes de ejecutarla",
+            "C": "Crear objetos que imitan los comportamientos de otros objetos",
+            "D": "Mejorar la legibilidad de código a través de la documentación"
+        },
+        "respuesta": "A",
+        "explicacion": "Un decorator es una función que se ejecuta antes o después de una función. Su función principal es definir métodos o funciones para evitar repetición, evaluar el comportamiento de una función antes de ejecutarla o crear objetos que imitan los comportamientos de otros objetos.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es el propósito principal de una función decoradora en Python?",
+        "opciones": {
+            "A": "Generar funciones personalizadas para las clases",
+            "B": "Implementar patrones de diseño como la lógica inversa o la herencia",
+            "C": "Crear mecanismos de reutilización y modularidad",
+            "D": "Definir métodos estáticos"
+        },
+        "respuesta": "A",
+        "explicacion": "Explique el propósito principal de una función decoradora en Python, que es utilizar para crear funciones personalizadas para las clases.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Qué es un decorador en Python?",
+        "opciones": {
+            "A": "Un decorador es una función que se puede utilizar para aplicar estilos o temas a objetos de manera flexible.",
+            "B": "Un decorador es una clase que se utiliza para agregar características adicionales a objetos.",
+            "C": "Un decorador es un módulo que permite personalizar la apariencia de objetos",
+            "D": "No hay decoradores en Python."
+        },
+        "respuesta": "A",
+        "explicacion": "Un decorador es una función o clase que se puede utilizar para aplicar estilos o temas a objetos de manera flexible. Estos pueden ser utilizados para personalizar la apariencia de objetos, mejorar su legibilidad y reutilizarse en diferentes contextos.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de un decorator en Python?",
+        "opciones": {
+            "A": "Definir metodos de acceso privados",
+            "B": "Generar claves primas",
+            "C": "Combinar funciones",
+            "D": "Crear funciones temporales"
+        },
+        "respuesta": "C",
+        "explicacion": "Un decorator es una función que se aplica a otra función para cambiar su comportamiento, como definir metodos de acceso privados, generar claves primas o combinar funciones. La respuesta correcta es C porque un decorator puede modificar laBehavior de una función.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es la principal función de los decoradores en Python?",
+        "opciones": {
+            "A": "Permitir que un módulo utilice funciones o métodos",
+            "B": "Crear objetos nuevos mediante las clases",
+            "C": "Implementar patrones de diseño",
+            "D": "Proporcionar una interfaz para la implementación de otros decoradores"
+        },
+        "respuesta": "A",
+        "explicacion": "La función principal de los decoradores es permitir que un módulo utilice funciones o métodos, lo que puede mejorar la claridad y la facilidad de uso del código.",
+        "dificultad": "dificil"
+    },
+    {
+        "pregunta": "¿Cuál es el objetivo principal de utilizar una decorador en Python?",
+        "opciones": {
+            "A": "Crear un nuevo método personalizado para cada clase",
+            "B": "Mejorar la legibilidad y la mantenibilidad de los código",
+            "C": "Integrar nuevas funciones o características a un código existente",
+            "D": "Permitir el uso de diferentes plantillas de código"
+        },
+        "respuesta": "B",
+        "explicacion": "Una decoradora en Python es una función que se utiliza para agregar funcionalidades adicionales a otro código, sin modificar su estructura original. El objetivo principal es mejorar la legibilidad y la mantenibilidad del código.",
+        "dificultad": "dificil"
+    }
+]

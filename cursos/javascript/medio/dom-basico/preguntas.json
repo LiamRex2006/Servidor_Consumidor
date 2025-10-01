@@ -1,0 +1,121 @@
+[
+    {
+        "pregunta": "¿Qué propiedad es responsabilidad del objeto documento?",
+        "opciones": {
+            "A": "id",
+            "B": "class",
+            "C": "style",
+            "D": "innerHTML"
+        },
+        "respuesta": "A",
+        "explicacion": "La propiedad `id` es una identificación única para el objeto documento, mientras que las otras opciones no tienen esta propiedad.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función de la función `querySelectorAll()` en JavaScript?",
+        "opciones": {
+            "A": "Un método para seleccionar todos los elementos que satisfagan una condición específica.",
+            "B": "Una función que permite seleccionar un elemento específico utilizando el atributo `id`.",
+            "C": "Un método que permite seleccionar elementos en base a su clase o tag.",
+            "D": "Un método para seleccionar todos los elementos que satisfagan una condición de atributo `href`."
+        },
+        "respuesta": "A",
+        "explicacion": "La función `querySelectorAll()` es utilizada para seleccionar todos los elementos en el documento que satisfagan una condición específica. Este tipo de método permite realizar una selección más amplia y eficiente que el método `querySelector()`, ya que puede seleccionar elementos que satisfagan múltiples condiciones al mismo tiempo.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia principal entre un Elemento y un Attribute en JavaScript?",
+        "opciones": {
+            "A": "Ambos son utilizados para agregar información al elemento.",
+            "B": "Un Elemento es una estructura que contiene otros elementos o atributos, mientras que un Attribute es un valor único asociado a un elemento.",
+            "C": "Un Elemento puede tener muchos atributos y no todos los atributos están asociados con él.",
+            "D": "Un Attribute puede ser utilizado para agregar información adicional al elemento."
+        },
+        "respuesta": "B",
+        "explicacion": "El elemento es una estructura que contiene otros elementos o atributos, mientras que un attribute es un valor único asociado a un elemento. Esto diferencia el comportamiento y la capacidad de un elemento en comparación con un atributo.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Qué es el evento 'click' en JavaScript?",
+        "opciones": {
+            "A": "Un evento que se produce cuando un elemento interactúa con el usuario",
+            "B": "Una variable que almacena la información actual de un objeto o arreglo",
+            "C": "Una función que devuelve una nueva secuencia de elementos a partir de otra secuencia",
+            "D": "Un tipo de error que ocurre cuando se intenta realizar una operación con un valor no válido"
+        },
+        "respuesta": "A",
+        "explicacion": "El evento 'click' es una propiedad del objeto elemento que indica que ha sido interactado por el usuario. Se utiliza para capturar la acción realizada al hacer clic en uno de los elementos.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre el método `addEventListener` y el método `attachEvent`?",
+        "opciones": {
+            "A": "El método `addEventListener` se utiliza para agregar eventos a elementos HTML, mientras que el método `attachEvent` lo hace en JavaScript.",
+            "B": "El método `addEventListener` es más flexible que el método `attachEvent`, ya que puede ser utilizado con cualquier tipo de evento.",
+            "C": "El método `addEventListener` es más rápido que el método `attachEvent`, ya que utiliza la memoria más eficiente.",
+            "D": "Ambos métodos se utilizan para agregar eventos a elementos HTML, pero el método `addEventListener` está disponible en JavaScript, mientras que el método `attachEvent` lo está en PHP."
+        },
+        "respuesta": "A",
+        "explicacion": "El método `addEventListener` es una forma más eficiente y flexible de agregar eventos a elementos HTML, mientras que el método `attachEvent` es solo disponible en PHP.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre un elemento y un atributo en el DOM?",
+        "opciones": {
+            "A": "Un atributo es una propiedad que se asigna a un elemento, mientras que un elemento es una estructura dentro del documento HTML.",
+            "B": "Un atributo no tiene valor, mientras que un elemento tiene un valor asociado.",
+            "C": "Un atributo se utiliza para definir propiedades de un elemento, mientras que un elemento se utiliza para contener contenido."
+        },
+        "respuesta": "A",
+        "explicacion": "La respuesta correcta es la opción A porque los elementos son estructuras dentro del documento HTML, mientras que los atributos no tienen valor.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Qué tipo de elemento HTML es el que se representa como <form>?",
+        "opciones": {
+            "A": "<div>",
+            "B": "<input>",
+            "C": "<select>",
+            "D": "<button>"
+        },
+        "respuesta": "B",
+        "explicacion": "La respuesta correcta es B, porque el elemento HTML que se representa como <form> es un objeto de tipo form.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es el método para seleccionar elementos en un documento de texto HTML mediante JavaScript?",
+        "opciones": {
+            "A": "document.querySelector",
+            "B": "document.querySelectorAll",
+            "C": "document.getElementById",
+            "D": "document.getElementsByClassName"
+        },
+        "respuesta": "A",
+        "explicacion": "El método document.querySelector es utilizado para seleccionar elementos en un documento de texto HTML utilizando el selector de elemento. Por ejemplo: document.querySelector('#miElemento').innerHTML.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de la propiedad `src` en una etiqueta `<img>`?",
+        "opciones": {
+            "A": "Proporcionar el archivo de imagen",
+            "B": "Establecer el tamaño del imagen",
+            "C": "Producir un anuncio adicional para los navegadores que no se cargan correctamente",
+            "D": "Aplicar estilos CSS al elemento"
+        },
+        "respuesta": "A",
+        "explicacion": "La propiedad `src` en una etiqueta `<img>` permite especificar el archivo de imagen que se utiliza como fuente de la imagen.",
+        "dificultad": "medio"
+    },
+    {
+        "pregunta": "¿Cuál es la función principal de la instrucción `document.write()` en el contexto del DOM Básico?",
+        "opciones": {
+            "A": "Crear un elemento HTML",
+            "B": "Imprimir una cadena de texto",
+            "C": "Modificar la estructura del documento XML",
+            "D": "Crear un objeto JavaScript"
+        },
+        "respuesta": "B",
+        "explicacion": "La función `document.write()` es utilizada para escribir contenido en el documento DOM, como textos o imágenes.",
+        "dificultad": "medio"
+    }
+]

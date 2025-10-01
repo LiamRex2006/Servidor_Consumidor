@@ -1,0 +1,54 @@
+{
+  "tema": "javascript",
+  "subtema": "Arrays",
+  "dificultad": "facil",
+  "contenido": {
+    "introduccion": "\\n\n        Las llaves de arreglos son una forma de almacenar y manipular datos en un elemento que tiene forma de arreglo.\\n\n        Los arreglos son útiles cuando queremos organizar información en una estructura jerárquica o cuando deseamos acceder a elementos específicos de una lista de datos.\\n\n        Un objeto es otro tipo de llave de arreglos, pero no todos los objetos tienen forma de arreglo.",
+    "conceptos_clave": [
+      "Array",
+      "Elemento",
+      "Manipulación"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "var miArreglo = [1, 2, 3];\n",
+        "explicacion": "\\n\n            Objetivamente, podemos agregar nuevos elementos al arreglo mediante el método push.\n\n            Tambien, podemos acceder a los elementos de manera normal utilizando su index.\\n\n            Por ejemplo, miArreglo[0] = 10;\n"
+      },
+      {
+        "codigo": "var miArr = [1, 2, 3];\n",
+        "explicacion": "\\n\n            Podemos obtener el tamaño del arreglo utilizando la propiedad length.\n\\n",
+        "buenas_practicas": [
+          "Podríamos utilizar un bucle para mostrar todos los elementos en el arreglo.\\n"
+        ]
+      }
+    ],
+    "errores_comunes": [
+      "E1",
+      "E2"
+    ],
+    "buenas_practicas": [
+      {
+        "codigo": "\n  var miArreglo = [1, 2, 3];\n  console.log(miArreglo);\n",
+        "explicacion": "\\n\n            Objetivamente, la función `console.log()` mostrará el arreglo en la pantalla.\\n"
+      },
+      {
+        "codigo": "\n  var miArr = [1, 2, 3];\n  console.log(miArr);\n",
+        "explicacion": "\\n\n            Objetivamente, la función `console.log()` mostrará el arreglo en la pantalla.\\n"
+      }
+    ],
+    "aplicaciones": [
+      {
+        "nombre": "Caja de frutas",
+        "descripción": "\n  Cuando un cliente pide una caja de frutas, podemos generar una lista de frutas seleccionadas y mostrarla al cliente.\n  También podemos calcular el peso total de las frutas y mostrarlo al cliente."
+      },
+      {
+        "nombre": "Almacen de productos",
+        "descripción": "\n  Podemos almacenar los productos en un arreglo que nos permita organizarlos por nombre o por fecha de empaque.\\n"
+      }
+    ],
+    "ejemplos_extra_texto": [
+      "\\n\n          Los objetos pueden tener atributos adicionales, como el tipo de dato, la función `toString()` y el método `valueOf()`.\\n",
+      "type(\"Hola\") = str  (tipo de dato string) \\n"
+    ]
+  }
+}

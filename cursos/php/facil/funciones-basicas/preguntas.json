@@ -1,0 +1,123 @@
+[
+    {
+        "pregunta": "¿Cuál es el nombre del método que se utiliza para cambiar el estado de una variable en PHP?",
+        "opciones": {
+            "A": "unset",
+            "B": "unset($a)",
+            "C": "$a =",
+            "D": "$a =",
+            "Respuesta correcta": "B"
+        },
+        "respuesta": "B",
+        "explicacion": "El método para cambiar el estado de una variable es unset, que se utiliza en PHP.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué es un parámetro de función en PHP?",
+        "opciones": {
+            "A": "variable global",
+            "B": "variable local",
+            "C": "variable pasada por parámetro",
+            "D": "variable no definida"
+        },
+        "respuesta": "C",
+        "explicacion": "Un parámetro de función es un valor que se pasa a la función para hacerla funcionar correctamente.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es el nombre del tipo de variable en PHP?",
+        "opciones": {
+            "A": "int",
+            "B": "float",
+            "C": "str",
+            "D": "boolean"
+        },
+        "respuesta": "A",
+        "explicacion": "El tipo de variable más común en PHP es int.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué es un bloque de código en PHP?",
+        "opciones": {
+            "A": "Función",
+            "B": "Variable",
+            "C": "Variable pasada por parámetro",
+            "D": "Punto de interrupción"
+        },
+        "respuesta": "C",
+        "explicacion": "Un bloque de código en PHP es un conjunto de instrucciones que se ejecutan dentro de una función o en un escenario determinado.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la sintaxis básica para declarar variables en PHP?",
+        "opciones": {
+            "A": "$a = 5",
+            "B": "$b = 10",
+            "C": "$c =",
+            "D": "un nuevo parámetro"
+        },
+        "respuesta": "A",
+        "explicacion": "Las variables en PHP se declaran usando el símbolo $, seguido del nombre de la variable.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es el tipo de variable en PHP?",
+        "opciones": {
+            "A": "Variable declarativa",
+            "B": "Variable dinámica",
+            "C": "Variable estática",
+            "D": "Variable mutable"
+        },
+        "respuesta": "A",
+        "explicacion": "Una variable en PHP puede ser una variable definida directamente dentro del código o un objeto que almacena valores.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cómo se define una función en PHP?",
+        "opciones": {
+            "A": "Definirla usando la palabra reservada function",
+            "B": "Usar paréntesis y alifonema para definirla",
+            "C": "Crearla directamente utilizando el simbolo de función",
+            "D": "No tener forma de definirla en PHP"
+        },
+        "respuesta": "A",
+        "explicacion": "Una función en PHP es un concepto que permite crear y utilizar funciones de manera modular.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la función básica de la clase `array` en PHP?",
+        "opciones": {
+            "A": "Crear una lista vacía",
+            "B": "Obtener el elemento más pequeño de una lista",
+            "C": "Crear un objeto que almacene datos",
+            "D": "Obtener todos los elementos de una lista"
+        },
+        "respuesta": "B",
+        "explicacion": "La función básica de la clase `array` en PHP es obtener el elemento más pequeño de una lista.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Cuál es la diferencia entre funciones staticas y dinamicas en PHP?",
+        "opciones": {
+            "A": "Las funciones sin parámetros son más lentas que las con parámetros.",
+            "B": "Las funciones sin parámetros tienen una longitud de código menor que las con parámetros.",
+            "C": "Las funciones dinamicas se pueden reutilizar en múltiples partes del programa.",
+            "D": "Las funciones staticas no dependen de la instancia del objeto."
+        },
+        "respuesta": "B",
+        "explicacion": "Las funciones sin parámetros son más lentas que las con parámetros porque requieren un llamado a la función y pasar el resultado como argumento. Las funciones dinamicas se pueden reutilizar en múltiples partes del programa, lo que les permite ahorrar tiempo.",
+        "dificultad": "facil"
+    },
+    {
+        "pregunta": "¿Qué tipo de función se utiliza para pasar valores en parámetros?",
+        "opciones": {
+            "A": "Asignación directa",
+            "B": "Función a la que el valor se le pasa como parámetro",
+            "C": "Estructura de control para condicionales",
+            "D": "Modulo de estructuras"
+        },
+        "respuesta": "B",
+        "explicacion": "La función B es una asignación directa, es decir, permite pasar el valor del parámetro en lugar de la dirección del parámetro.",
+        "dificultad": "facil"
+    }
+]

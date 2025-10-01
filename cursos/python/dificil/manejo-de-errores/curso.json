@@ -1,0 +1,37 @@
+{
+  "tema": "python",
+  "subtema": "Manejo de Errores",
+  "dificultad": "dificil",
+  "contenido": {
+    "introduccion": "\n\nEl manejo de errores es un tema fundamental en el lenguaje Python, ya que nos permite escribir código más seguro y eficiente.",
+    "conceptos_clave": [
+      "try-except-finally",
+      "raise",
+      "raise-except"
+    ],
+    "ejemplos_practicos": [
+      {
+        "codigo": "(try: x = 5; except: print(x); finally: print(\"Fin del bloque\")",
+        "explicacion": "\n\nEn este ejemplo, intentamos asignar un valor a la variable x. Si el valor no es int, Python nos imprime x."
+      },
+      {
+        "codigo": "(try: y = 5 / 0; except: print(y); finally: print(\"Fin del bloque\")",
+        "explicacion": "\n\nEn este ejemplo, intentamos dividir un valor por cero. Si el valor no es float, Python nos imprime la variable x."
+      }
+    ],
+    "errores_comunes": [
+      "TypeError",
+      "ValueError"
+    ],
+    "buenas_practicas": [
+      "try-except-finally",
+      "assert"
+    ],
+    "aplicaciones": [
+      "programación web",
+      "generar informes",
+      "gestión de errores en aplicaciones",
+      "analisis de datos para detectar errores"
+    ]
+  }
+}
